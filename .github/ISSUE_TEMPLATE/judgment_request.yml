@@ -1,0 +1,72 @@
+name: 主张包提交
+description: 提交可机判主张，申请判词工厂造包
+title: "[JF] "
+labels: ["intake"]
+body:
+  - type: textarea
+    id: claim_statement
+    attributes:
+      label: 形式陈述 (claim_statement)
+      description: 数学对象语言，禁自然语言含糊谓词
+      placeholder: |
+        For all n in {1,2,3,4,5}, n^2 <= 25
+    validations:
+      required: true
+
+  - type: input
+    id: formalism
+    attributes:
+      label: 形式基础 (formalism)
+      description: 依赖的逻辑基础/系统（Lean4/mathlib 版本等）
+      placeholder: Lean4/mathlib
+    validations:
+      required: true
+
+  - type: input
+    id: checker_proposal
+    attributes:
+      label: 检查器提案 (checker_proposal)
+      description: 自提检查器 repo/commit 链接，或填 BARE（委托工厂造）
+      placeholder: BARE
+    validations:
+      required: true
+
+  - type: textarea
+    id: decidability_note
+    attributes:
+      label: 可判定性注记 (decidability_note)
+      description: 委托方自证可判定性的一句话（判定算法存在？资源可及？）
+      placeholder: Finite enumeration over 5 elements, < 1 sec
+    validations:
+      required: true
+
+  - type: textarea
+    id: boundary_cases
+    attributes:
+      label: 边界样例 (boundary_cases)
+      description: 委托方自供的边界样例 ≥2 个（可选，工厂会补）
+      placeholder: |
+        - n=0
+        - n=6
+    validations:
+      required: false
+
+  - type: textarea
+    id: prior_attempts
+    attributes:
+      label: 先前尝试 (prior_attempts)
+      description: 此前人工/机器验证记录（可选）
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: acceptance
+    attributes:
+      label: 接受条款
+      options:
+        - label: 同意条款 D（无 equivalence_evidence 的交付即 FAIL）
+          required: true
+        - label: 同意零货币（报酬=产权行+VERIFIED背书+收据链）
+          required: true
+        - label: 同意拒收 taxonomy（拒收理由照 Γ 规矩标"模型内充分，非真值裁判"）
+          required: true
