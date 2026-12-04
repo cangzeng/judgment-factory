@@ -1,0 +1,32 @@
+{
+  "ledger_version": "0.1",
+  "frozen_at": "2026-12-04T21:00:00Z",
+  "description": "判词工厂 ε 账本 — 记录每次造包跑测的假过率/假拒率，供判词1 ε* 定理标定",
+  "rules": [
+    "金丝雀假过率 > 0 即该包回炉不上架",
+    "账本只增不改（E 类勘误走追加条目）",
+    "每季度从账本出一份 ε 年报"
+  ],
+  "entries": [
+    {
+      "run_id": "b6ede898-0bfb-40ac-8c6f-e2069162afc4",
+      "package_id": "JF-2026-0001",
+      "claimant": "test_user",
+      "canary_set": [
+        "PT-01",
+        "PT-02"
+      ],
+      "boundary_set": [
+        "B-01"
+      ],
+      "false_pass": 0,
+      "false_reject": 0,
+      "trials": {
+        "canary": 33,
+        "boundary": 8
+      },
+      "environment_tag": "v0.3-checker@0af104fe",
+      "timestamp": "2026-12-04T13:20:10.855663+00:00"
+    }
+  ]
+}
