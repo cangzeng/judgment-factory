@@ -5,8 +5,12 @@
   "rules": [
     "金丝雀假过率 > 0 即该包回炉不上架",
     "账本只增不改（E 类勘误走追加条目）",
-    "每季度从账本出一份 ε 年报"
+    "每季度从账本出一份 ε 年报",
+    "evidence_status = non_evidence_test_record 的条目不进年报分母（分类字段，不改任何历史数值）"
   ],
+  "evidence_status_legend": {
+    "non_evidence_test_record": "写入时是演示/正控数据，claimant 非真实委托方。保留原值以满足只增不改，但排除在 ε 标定分母之外。"
+  },
   "entries": [
     {
       "run_id": "b6ede898-0bfb-40ac-8c6f-e2069162afc4",
@@ -26,7 +30,9 @@
         "boundary": 8
       },
       "environment_tag": "v0.3-checker@0af104fe",
-      "timestamp": "2026-12-04T13:20:10.855663+00:00"
+      "timestamp": "2026-12-04T13:20:10.855663+00:00",
+      "evidence_status": "non_evidence_test_record",
+      "evidence_status_note": "2026-12-12 事后归类。claimant=test_user，是账本骨架搭建时的演示条目，不是一次真实造包跑测。原值一个字节未改；本字段只决定它是否进 ε 年报分母。此条若计入，会让'工厂迄今 0 假过'这个读数建立在一条虚构跑测上——那正是本仓要防的病。"
     }
   ]
 }
