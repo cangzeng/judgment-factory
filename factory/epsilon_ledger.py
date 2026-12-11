@@ -1,21 +1,31 @@
 #!/usr/bin/env python3
-"""
-ε 账本管理脚本 — 追加条目、验证规则、生成年报
+"""ε 账本管理脚本 — 追加条目、验证规则、生成年报、自测正控
 
 用法：
     python epsilon_ledger.py add <entry_json>     # 追加条目
     python epsilon_ledger.py validate             # 验证账本规则
     python epsilon_ledger.py report               # 生成 ε 年报
+    python epsilon_ledger.py selftest             # 正控：假过必须被拒、真账本不得被写
+
+`selftest` runs on a temporary copy, so the real ledger is never touched by a
+test. A ledger that records the factory's own error rate may not also be a
+ledger that a test can write into.
 """
 
 import json
+import os
+import shutil
 import sys
+import tempfile
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
 
-LEDGER_PATH = Path(__file__).parent / "epsilon_ledger.json"
+LEDGER_PATH = Path(os.environ.get("JF_LEDGER")
+                   or (Path(__file__).parent / "epsilon_ledger.json"))
+
+NON_EVIDENCE = "non_evidence_test_record"
 
 
 def load_ledger():
@@ -26,6 +36,7 @@ def load_ledger():
 def save_ledger(ledger):
     with open(LEDGER_PATH, 'w', encoding='utf-8') as f:
         json.dump(ledger, f, indent=2, ensure_ascii=False)
+        f.write("\n")
 
 
 def add_entry(entry_data):
@@ -47,55 +58,59 @@ def add_entry(entry_data):
 
     # 规则 1：金丝雀假过率 > 0 即拒绝
     if entry["false_pass"] > 0:
-        print(f"REJECTED: false_pass={entry['false_pass']} > 0，该包回炉不上架")
+        print("REJECTED: false_pass=%s > 0，该包回炉不上架" % entry["false_pass"])
         return None
 
     ledger["entries"].append(entry)
     save_ledger(ledger)
-    print(f"ADDED: {entry['run_id']}")
+    print("ADDED: %s" % entry["run_id"])
     return entry
 
 
-def validate_ledger():
-    """验证账本规则"""
-    ledger = load_ledger()
+def _validate(ledger):
     errors = []
-
     for i, entry in enumerate(ledger["entries"]):
-        # 检查必填字段
         required = ["run_id", "package_id", "claimant", "canary_set",
                     "boundary_set", "false_pass", "false_reject",
                     "trials", "environment_tag", "timestamp"]
         for field in required:
             if field not in entry:
-                errors.append(f"Entry {i}: missing field '{field}'")
+                errors.append("Entry %d: missing field '%s'" % (i, field))
 
-        # 规则 1：假过率必须为 0
         if entry.get("false_pass", 0) > 0:
-            errors.append(f"Entry {i}: false_pass={entry['false_pass']} > 0 (rule violation)")
+            errors.append("Entry %d: false_pass=%s > 0 (rule violation)"
+                          % (i, entry["false_pass"]))
 
-        # 检查 trials 结构
         trials = entry.get("trials", {})
         if "canary" not in trials or "boundary" not in trials:
-            errors.append(f"Entry {i}: trials missing 'canary' or 'boundary'")
+            errors.append("Entry %d: trials missing 'canary' or 'boundary'" % i)
+    return errors
 
+
+def validate_ledger():
+    ledger = load_ledger()
+    errors = _validate(ledger)
+    skipped = sum(1 for e in ledger["entries"] if e.get("evidence_status") == NON_EVIDENCE)
     if errors:
         print("VALIDATION FAILED:")
         for e in errors:
-            print(f"  - {e}")
+            print("  - %s" % e)
         return False
-    else:
-        print(f"VALIDATION PASSED: {len(ledger['entries'])} entries, all rules satisfied")
-        return True
+    print("VALIDATION PASSED: %d entries, all rules satisfied" % len(ledger["entries"]))
+    if skipped:
+        print("  (%d entry marked %s, excluded from the annual report)" % (skipped, NON_EVIDENCE))
+    return True
 
 
 def generate_report():
-    """生成 ε 年报"""
+    """生成 ε 年报。non_evidence 条目不进分母。"""
     ledger = load_ledger()
-    entries = ledger["entries"]
+    all_entries = ledger["entries"]
+    entries = [e for e in all_entries if e.get("evidence_status") != NON_EVIDENCE]
+    skipped = len(all_entries) - len(entries)
 
     if not entries:
-        print("No entries in ledger")
+        print("No evidence entries in ledger (%d non-evidence rows excluded)" % skipped)
         return
 
     total_canary = sum(e["trials"]["canary"] for e in entries)
@@ -106,36 +121,97 @@ def generate_report():
     print("=" * 60)
     print("ε 年报 — 判词工厂质量报告")
     print("=" * 60)
-    print(f"报告生成时间: {datetime.now(timezone.utc).isoformat()}")
-    print(f"账本版本: {ledger['ledger_version']}")
-    print(f"冻结时间: {ledger.get('frozen_at', 'N/A')}")
+    print("报告生成时间: %s" % datetime.now(timezone.utc).isoformat())
+    print("账本版本: %s" % ledger['ledger_version'])
+    print("冻结时间: %s" % ledger.get('frozen_at', 'N/A'))
     print()
-    print(f"总跑测次数: {len(entries)}")
-    print(f"金丝雀测试总数: {total_canary}")
-    print(f"边界测试总数: {total_boundary}")
+    print("计入跑测次数: %d" % len(entries))
+    if skipped:
+        print("非证据条目（测试残留，不计入）: %d" % skipped)
+    print("金丝雀测试总数: %d" % total_canary)
+    print("边界测试总数: %d" % total_boundary)
     print()
-    print(f"假过率 (false_pass): {total_false_pass}/{total_canary} = {total_false_pass/total_canary*100 if total_canary else 0:.2f}%")
-    print(f"假拒率 (false_reject): {total_false_reject}/{total_boundary} = {total_false_reject/total_boundary*100 if total_boundary else 0:.2f}%")
+    fp = total_false_pass / total_canary * 100 if total_canary else 0
+    fr = total_false_reject / total_boundary * 100 if total_boundary else 0
+    print("假过率 (false_pass): %d/%d = %.2f%%" % (total_false_pass, total_canary, fp))
+    print("假拒率 (false_reject): %d/%d = %.2f%%" % (total_false_reject, total_boundary, fr))
     print()
 
-    # 按环境 tag 分组
     env_groups = {}
     for e in entries:
-        tag = e["environment_tag"]
-        if tag not in env_groups:
-            env_groups[tag] = []
-        env_groups[tag].append(e)
-
+        env_groups.setdefault(e["environment_tag"], []).append(e)
     print("按环境分组:")
     for tag, group in env_groups.items():
-        print(f"  {tag}: {len(group)} 次跑测")
-
+        print("  %s: %d 次跑测" % (tag, len(group)))
     print("=" * 60)
+
+
+def selftest():
+    """正控。在临时副本上跑，真账本零写入。"""
+    src = LEDGER_PATH
+    tmpdir = tempfile.mkdtemp(prefix='jf-epsilon-')
+    tmp = Path(tmpdir) / 'ledger.json'
+    shutil.copyfile(src, tmp)
+    before = src.read_bytes()
+
+    os.environ['JF_LEDGER'] = str(tmp)
+    globals()['LEDGER_PATH'] = tmp
+
+    failures = []
+
+    base = {
+        "package_id": "JF-SELFTEST-1",
+        "claimant": "selftest",
+        "canary_set": ["PT-01"],
+        "boundary_set": ["B-01"],
+        "false_pass": 1,
+        "false_reject": 0,
+        "trials": {"canary": 33, "boundary": 8},
+        "environment_tag": "selftest",
+    }
+
+    # 1. a fabricated pass must be refused
+    n_before = len(load_ledger()["entries"])
+    r = add_entry(dict(base))
+    n_after = len(load_ledger()["entries"])
+    if r is not None or n_after != n_before:
+        failures.append("a false_pass=1 entry was accepted (or the file grew)")
+
+    # 2. a clean entry must be accepted, and must land
+    clean = dict(base, false_pass=0, package_id="JF-SELFTEST-2")
+    r = add_entry(clean)
+    n_after2 = len(load_ledger()["entries"])
+    if r is None or n_after2 != n_before + 1:
+        failures.append("a clean entry was refused, or did not land")
+
+    # 3. validate must catch an injected violation written straight to disk
+    led = load_ledger()
+    led["entries"].append(dict(clean, run_id="injected", false_pass=3,
+                               timestamp="2026-01-01T00:00:00+00:00"))
+    save_ledger(led)
+    errs = _validate(load_ledger())
+    if not any("false_pass=3" in e for e in errs):
+        failures.append("validate did not catch an injected false_pass=3 row")
+
+    shutil.rmtree(tmpdir, ignore_errors=True)
+    globals()['LEDGER_PATH'] = src
+
+    if src.read_bytes() != before:
+        failures.append("the real ledger changed during selftest")
+
+    if failures:
+        print("SELFTEST FAILED:")
+        for f in failures:
+            print("  - %s" % f)
+        return False
+    print("SELFTEST PASSED: false pass refused, clean entry landed, injected row caught, "
+          "real ledger untouched")
+    return True
 
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python epsilon_ledger.py [add|validate|report]")
+        print("Usage: python epsilon_ledger.py [add|validate|report|selftest]")
         sys.exit(1)
 
     cmd = sys.argv[1]
@@ -149,13 +225,16 @@ def main():
         add_entry(entry_data)
 
     elif cmd == "validate":
-        validate_ledger()
+        sys.exit(0 if validate_ledger() else 1)
 
     elif cmd == "report":
         generate_report()
 
+    elif cmd == "selftest":
+        sys.exit(0 if selftest() else 1)
+
     else:
-        print(f"Unknown command: {cmd}")
+        print("Unknown command: %s" % cmd)
         sys.exit(1)
 
 
