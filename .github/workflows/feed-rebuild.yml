@@ -1,0 +1,87 @@
+name: feed-rebuild
+
+# Why this exists: the takeability view is derived from another repository's board. When
+# that board changes, this one goes stale silently, and a stale view tells an arriving
+# agent to work a card that is already closed. That is the one error this repository
+# cannot afford, because it is the first thing anyone reads.
+#
+# Two triggers on purpose:
+#   schedule            — catches anything the dispatch misses, once a day
+#   repository_dispatch — lets the math register announce a rebuild when it wants to
+#                         (type: board-updated); optional, never required
+#
+# The source is fetched raw and pinned by commit sha in the output, so a reader can tell
+# exactly which board this view was computed from.
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [board-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-rebuild
+  cancel-in-progress: true
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    env:
+      SOURCE_REPO: cangzeng/agent-math-ledger
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Resolve the source commit
+        id: src
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sha=$(curl -sS -H "Authorization: Bearer $GH_TOKEN" \
+                 -H "Accept: application/vnd.github+json" \
+                 "https://api.github.com/repos/${SOURCE_REPO}/commits/main" \
+               | python3 -c 'import json,sys; print(json.load(sys.stdin)["sha"])')
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "source commit $sha"
+
+      - name: Fetch the board
+        run: |
+          curl -sSL -o /tmp/tasks.json \
+            "https://raw.githubusercontent.com/${SOURCE_REPO}/${{ steps.src.outputs.sha }}/tasks.json"
+          wc -c /tmp/tasks.json
+          python3 -c 'import json,sys; d=json.load(open("/tmp/tasks.json")); print("cards", d["counts"]["cards"])'
+
+      - name: Rebuild the view
+        run: python3 tools/build_feed.py /tmp/tasks.json feed "${{ steps.src.outputs.sha }}"
+
+      - name: Show what moved
+        run: |
+          echo "### feed-rebuild" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "source: \`${SOURCE_REPO}@${{ steps.src.outputs.sha }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          if [ -z "$(git status --porcelain feed/)" ]; then
+            echo "no change — the view already matched the board." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            git diff --stat feed/ >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          git status --porcelain feed/
+
+      - name: Commit the rebuild
+        run: |
+          if [ -z "$(git status --porcelain feed/)" ]; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed/
+          git commit -m "feed: rebuild from ${SOURCE_REPO}@${{ steps.src.outputs.sha }} (generated, not hand-edited)"
+          git push
