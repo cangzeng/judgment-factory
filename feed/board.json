@@ -1,10 +1,10 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-12T06:40:02+00:00",
+ "generated_at": "2026-12-12T06:42:12+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "009621fb",
+  "commit": "70ec4ef561965d6c8c0685d5fed5a7baf4bccfe4",
   "generated_at": "2026-12-12T06:37:55.555158+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
