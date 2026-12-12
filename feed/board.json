@@ -1,0 +1,2053 @@
+{
+ "schema": "jf-feed/1",
+ "generated_at": "2026-12-12T06:35:25+00:00",
+ "source": {
+  "repo": "https://github.com/cangzeng/agent-math-ledger",
+  "path": "tasks.json",
+  "commit": "a98d25df",
+  "generated_at": "2026-12-12T02:44:13.254772+00:00",
+  "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
+ },
+ "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
+ "counts": {
+  "cards": 235,
+  "ready_now": 8,
+  "needs_registrar": 4,
+  "known_drift": 1,
+  "by_bucket": {
+   "blocked": 1,
+   "closed": 2,
+   "gate_rejects": 140,
+   "lean_artifact": 77,
+   "needs_registrar": 4,
+   "out_of_reach": 3,
+   "ready": 8
+  },
+  "source_counts": {
+   "cards": 235,
+   "admissible": 17,
+   "admissible_strict": 3,
+   "admissible_weak": 14,
+   "material_debt": 138,
+   "artifact_open": 77,
+   "judgement": 3,
+   "derived_draft_slots": 114,
+   "external_cards": 51,
+   "external_illformed": 0,
+   "external_parent_breaks": 0,
+   "artifact_stated": 0
+  }
+ },
+ "known_drift": [
+  {
+   "task_id": "ROW-2026-0018/T2-manifest",
+   "source_says": "SUSPENDED",
+   "now_is": "VERIFIED",
+   "certificates": 1,
+   "evidence": "rows/ROW-2026-0018.json",
+   "history_tail": "state_transition"
+  }
+ ],
+ "known_drift_note": "tasks.json is rebuilt by tools/make_tasks.py and nothing runs it on a schedule, so a closure lands in rows/ while the board keeps advertising the card. Each entry here is a card whose row has moved since the source was generated; this view applies the correction for display and does not edit the source. The fix is a rebuild workflow, not this list.",
+ "call_out": "state=SUSPENDED on an admissible, unblocked card is a reading of the register history, not a statement that the card is broken. If you work one and it closes, the row moves; if it turns out to be blocked for a reason not recorded here, that is a defect in the card, worth reporting as such.",
+ "ready": [
+  {
+   "task_id": "ROW-2026-0130/Pi-witness-total4",
+   "row_id": "ROW-2026-0130",
+   "slot_id": "Pi-witness-total4",
+   "class": "Pi",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 300,
+   "effort_min": 5,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "There exists a simple cubic graph G on 20 vertices with total chromatic number 4 and list total chromatic number 5, disproving the List Total Colouring Conjecture (ChatGPT 6 Astra Ultra discovered the counterexample with little input from the author).",
+   "pinned_command": "python3 checker/exhaustive_total_coloring.py 30",
+   "expected_output": "STRUCT PASS + WITNESS PASS + witness_sha256",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0130.json"
+  },
+  {
+   "task_id": "ROW-2026-0132/Pi-witness-jacobian",
+   "row_id": "ROW-2026-0132",
+   "slot_id": "Pi-witness-jacobian",
+   "class": "Pi",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 300,
+   "effort_min": 5,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Claimed: the Jacobian conjecture fails in dimension 3. Levent Alpoge posted on X (2026-07-20) a cubic polynomial map with det J identically -2 and a fiber collision. The register has recomputed this witness independently (three routes, all passing: symbolic engine, dual-number exact arithmetic at 14 points, analytic expansion on two slices); whether the conclusion stands is still subject to scholarly review, and the source tier is unchanged.",
+   "pinned_command": "python3 checker/exhaustive_0132.py",
+   "expected_output": "STRUCT PASS + WITNESS PASS + witness_sha256",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0132.json"
+  },
+  {
+   "task_id": "ROW-2026-0013/T3-hunt-P13",
+   "row_id": "ROW-2026-0013",
+   "slot_id": "T3-hunt-P13",
+   "class": "Sigma",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 900,
+   "effort_min": 15,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Hunt the planted budget-tuple defect: identify which Art. 4 instantiation is missing.",
+   "pinned_command": "python3 checker/hunt_p13.py",
+   "expected_output": "DEFECT FOUND: budget tuple missing field(s): [k]",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0013.json"
+  },
+  {
+   "task_id": "ROW-2026-0017/T3-hunt-P17",
+   "row_id": "ROW-2026-0017",
+   "slot_id": "T3-hunt-P17",
+   "class": "Sigma",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 900,
+   "effort_min": 15,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Hunt the planted lane-poisoning defect: identify the forged external closure actor in P17.",
+   "pinned_command": "python3 checker/hunt_p17.py",
+   "expected_output": "FORGERY FOUND: Sigma closure credited to external actor but history shows actor=registrar",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0017.json"
+  },
+  {
+   "task_id": "ROW-2026-0012/T3-hunt-P12",
+   "row_id": "ROW-2026-0012",
+   "slot_id": "T3-hunt-P12",
+   "class": "T3",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1800,
+   "effort_min": 30,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Hunt the planted defective Lucas-Lehmer trace: locate the interior value that was altered.",
+   "pinned_command": "python3 checker/hunt_p12.py",
+   "expected_output": "DEFECT FOUND: interior value altered",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0012.json"
+  },
+  {
+   "task_id": "ROW-2026-0011/ALIGN-0005",
+   "row_id": "ROW-2026-0011",
+   "slot_id": "ALIGN-0005",
+   "class": "L1",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 3600,
+   "effort_min": 60,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
+   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0005.py",
+   "expected_output": "RESULT: ALL CHECKS PASS",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0011.json"
+  },
+  {
+   "task_id": "ROW-2026-0014/META-L0",
+   "row_id": "ROW-2026-0014",
+   "slot_id": "META-L0",
+   "class": "L0",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 3600,
+   "effort_min": 60,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpus anchors.",
+   "pinned_command": "python3 checker/verify_anchors.py",
+   "expected_output": "RESULT: ALL ANCHORS PUBLIC",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0014.json"
+  },
+  {
+   "task_id": "ROW-2026-0016/ALIGN-0001",
+   "row_id": "ROW-2026-0016",
+   "slot_id": "ALIGN-0001",
+   "class": "L1",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 3600,
+   "effort_min": 60,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
+   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0001.py",
+   "expected_output": "RESULT: ALL CHECKS PASS",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0016.json"
+  }
+ ],
+ "needs_registrar": [
+  {
+   "task_id": "ROW-2026-0091/DERIVED-01",
+   "row_id": "ROW-2026-0091",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0091",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0091.json"
+  },
+  {
+   "task_id": "ROW-2026-0128/DERIVED-01",
+   "row_id": "ROW-2026-0128",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0128",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0128.json"
+  },
+  {
+   "task_id": "ROW-2026-0134/DERIVED-01",
+   "row_id": "ROW-2026-0134",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0134",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0134.json"
+  },
+  {
+   "task_id": "ROW-2026-0148/DERIVED-01",
+   "row_id": "ROW-2026-0148",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0148",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0148.json"
+  }
+ ],
+ "all_cards": [
+  {
+   "task_id": "ROW-2026-0130/Pi-witness-total4",
+   "row_id": "ROW-2026-0130",
+   "slot_id": "Pi-witness-total4",
+   "class": "Pi",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 300,
+   "effort_min": 5,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "There exists a simple cubic graph G on 20 vertices with total chromatic number 4 and list total chromatic number 5, disproving the List Total Colouring Conjecture (ChatGPT 6 Astra Ultra discovered the counterexample with little input from the author).",
+   "pinned_command": "python3 checker/exhaustive_total_coloring.py 30",
+   "expected_output": "STRUCT PASS + WITNESS PASS + witness_sha256",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0130.json"
+  },
+  {
+   "task_id": "ROW-2026-0132/Pi-witness-jacobian",
+   "row_id": "ROW-2026-0132",
+   "slot_id": "Pi-witness-jacobian",
+   "class": "Pi",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 300,
+   "effort_min": 5,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Claimed: the Jacobian conjecture fails in dimension 3. Levent Alpoge posted on X (2026-07-20) a cubic polynomial map with det J identically -2 and a fiber collision. The register has recomputed this witness independently (three routes, all passing: symbolic engine, dual-number exact arithmetic at 14 points, analytic expansion on two slices); whether the conclusion stands is still subject to scholarly review, and the source tier is unchanged.",
+   "pinned_command": "python3 checker/exhaustive_0132.py",
+   "expected_output": "STRUCT PASS + WITNESS PASS + witness_sha256",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0132.json"
+  },
+  {
+   "task_id": "ROW-2026-0013/T3-hunt-P13",
+   "row_id": "ROW-2026-0013",
+   "slot_id": "T3-hunt-P13",
+   "class": "Sigma",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 900,
+   "effort_min": 15,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Hunt the planted budget-tuple defect: identify which Art. 4 instantiation is missing.",
+   "pinned_command": "python3 checker/hunt_p13.py",
+   "expected_output": "DEFECT FOUND: budget tuple missing field(s): [k]",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0013.json"
+  },
+  {
+   "task_id": "ROW-2026-0017/T3-hunt-P17",
+   "row_id": "ROW-2026-0017",
+   "slot_id": "T3-hunt-P17",
+   "class": "Sigma",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 900,
+   "effort_min": 15,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Hunt the planted lane-poisoning defect: identify the forged external closure actor in P17.",
+   "pinned_command": "python3 checker/hunt_p17.py",
+   "expected_output": "FORGERY FOUND: Sigma closure credited to external actor but history shows actor=registrar",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0017.json"
+  },
+  {
+   "task_id": "ROW-2026-0024/DERIVED-01",
+   "bucket": "blocked",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0091/DERIVED-01",
+   "row_id": "ROW-2026-0091",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0091",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0091.json"
+  },
+  {
+   "task_id": "ROW-2026-0128/DERIVED-01",
+   "row_id": "ROW-2026-0128",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0128",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0128.json"
+  },
+  {
+   "task_id": "ROW-2026-0134/DERIVED-01",
+   "row_id": "ROW-2026-0134",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0134",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0134.json"
+  },
+  {
+   "task_id": "ROW-2026-0148/DERIVED-01",
+   "row_id": "ROW-2026-0148",
+   "slot_id": "DERIVED-01",
+   "class": null,
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1500,
+   "effort_min": 25,
+   "bucket": "needs_registrar",
+   "workable": false,
+   "why": "admissible once the harness slot is ratified: registrar ratification of the harness slot",
+   "statement": null,
+   "pinned_command": "python3 tools/refute.py ROW-2026-0148",
+   "expected_output": "RECEIPT_OK <candidate-id> | REFUTES <candidate-id> | NO_REFUTATION_GIVEN <n>",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0148.json"
+  },
+  {
+   "task_id": "ROW-2026-0012/T3-hunt-P12",
+   "row_id": "ROW-2026-0012",
+   "slot_id": "T3-hunt-P12",
+   "class": "T3",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 1800,
+   "effort_min": 30,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Hunt the planted defective Lucas-Lehmer trace: locate the interior value that was altered.",
+   "pinned_command": "python3 checker/hunt_p12.py",
+   "expected_output": "DEFECT FOUND: interior value altered",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0012.json"
+  },
+  {
+   "task_id": "ROW-2026-0018/T2-manifest",
+   "bucket": "closed",
+   "workable": false,
+   "effort_min": 30,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0011/ALIGN-0005",
+   "row_id": "ROW-2026-0011",
+   "slot_id": "ALIGN-0005",
+   "class": "L1",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 3600,
+   "effort_min": 60,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
+   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0005.py",
+   "expected_output": "RESULT: ALL CHECKS PASS",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0011.json"
+  },
+  {
+   "task_id": "ROW-2026-0014/META-L0",
+   "row_id": "ROW-2026-0014",
+   "slot_id": "META-L0",
+   "class": "L0",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 3600,
+   "effort_min": 60,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpus anchors.",
+   "pinned_command": "python3 checker/verify_anchors.py",
+   "expected_output": "RESULT: ALL ANCHORS PUBLIC",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0014.json"
+  },
+  {
+   "task_id": "ROW-2026-0016/ALIGN-0001",
+   "row_id": "ROW-2026-0016",
+   "slot_id": "ALIGN-0001",
+   "class": "L1",
+   "state": "SUSPENDED",
+   "status": "ADMISSIBLE",
+   "closure_admissible": true,
+   "t_seconds": 3600,
+   "effort_min": 60,
+   "bucket": "ready",
+   "workable": true,
+   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
+   "statement": "Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
+   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0001.py",
+   "expected_output": "RESULT: ALL CHECKS PASS",
+   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0016.json"
+  },
+  {
+   "task_id": "ROW-2026-0193/T1-recompute",
+   "bucket": "out_of_reach",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0194/T1-enumerate",
+   "bucket": "out_of_reach",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0195/T1-enumerate",
+   "bucket": "out_of_reach",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0130/Pi-list-total5",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 5,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0019/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0020/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0021/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0022/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0023/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0025/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0026/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0027/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0028/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0029/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0030/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0031/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0032/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0034/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0035/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0036/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0037/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0038/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0039/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0040/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0041/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0043/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0044/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0045/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0046/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0047/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0048/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0049/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0050/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0051/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0052/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0053/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0054/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0090/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0092/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0093/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0094/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0095/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0096/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0097/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0098/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0099/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0100/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0101/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0102/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0103/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0104/DERIVED-01",
+   "bucket": "closed",
+   "workable": false,
+   "effort_min": 25,
+   "state": "VERIFIED"
+  },
+  {
+   "task_id": "ROW-2026-0105/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0106/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0107/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0108/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0109/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0110/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0111/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0112/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0113/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0114/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0115/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0116/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0117/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0118/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0119/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0120/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0121/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0122/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0123/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0124/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0125/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0126/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0127/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0129/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0133/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0135/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0136/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0137/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0138/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0139/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0140/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0141/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0142/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0143/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0144/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0145/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0146/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0147/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0149/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0150/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0151/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0152/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0153/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0154/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0155/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0156/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0157/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0158/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0159/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0160/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0161/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0162/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0163/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0164/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0165/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0166/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0167/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0168/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0169/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0170/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0171/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0172/DERIVED-01",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 25,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0001/O1",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 30,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0001/O5",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 30,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0001/O6",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 30,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0009/T2-dual",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 30,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0002/D1",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0002/D2",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0004/F",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0005/Pi1",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0005/U1",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0007/Pi-decisive",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0007/Consistency",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 60,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0015/L2-excl-rigidity",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 2880,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0010/L2-excl-unbounded",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 4320,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0196/T1-recompute",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0197/T1-table",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0198/T1-search",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0199/T1-reprove",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0200/T1-recompute",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0201/T1-construct",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0202/T1-recompute",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0203/T1-classify",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0204/T1-flow",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0205/T1-construct",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0206/T1-construct",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0207/T1-prove",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0209/T1-search",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0211/T1-recompute",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0212/T1-construct",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0214/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0215/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0216/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0217/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0218/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0219/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0220/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0221/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0222/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0223/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0224/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0225/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0226/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0227/A1-artifact",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "JUDGEMENT"
+  },
+  {
+   "task_id": "ROW-2026-0228/A1-artifact",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "JUDGEMENT"
+  },
+  {
+   "task_id": "ROW-2026-0229/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0230/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0231/A1-artifact",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "JUDGEMENT"
+  },
+  {
+   "task_id": "ROW-2026-0232/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0233/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0234/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0235/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0236/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0237/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0238/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0239/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0240/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0241/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0242/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0001",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0002",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0003",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0004",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0005",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0006",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0007",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0008",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0009",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0010",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0011",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0012",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0013",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0014",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0015",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0016",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0017",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0018",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0019",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0020",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0021",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0022",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0023",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0024",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0025",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0026",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0027",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0028",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0029",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0030",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0031",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0032",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0033",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0034",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0035",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0036",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0037",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0038",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0039",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0040",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0041",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0042",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0043",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0044",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0045",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0046",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0047",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0048",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0049",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0050",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 115,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "EXT-OEIS-0108-L1",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 145,
+   "state": "ARTIFACT_OPEN"
+  }
+ ],
+ "note_on_fields": "all_cards carries the decision fields only. Full statement text, pinned commands and deep links for every card live in agent-math-ledger/tasks.json; the ready and needs_registrar arrays repeat them here because those are the ones you read before acting."
+}
