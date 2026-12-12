@@ -8,12 +8,12 @@ name: cross-ledger-feed
 #
 # This job is deliberately separate from feed-rebuild.yml. Two different questions, two
 # different outputs, no shared state:
-#   feed/board.json       (feed-rebuild)     — what can I pick up right now, math only
-#   feed/cross/*.json     (this workflow)    — what exists across all three registers
+#   feed/board.json    (feed-rebuild)  - what can I pick up right now, math only
+#   feed/cross/*.json  (this workflow) - what exists across all three registers
 #
-# make_feed.py reads rows/*.json directly, so the other two registers do not need a
-# tasks.json of their own. The math checkout is used only for the generator and for its
-# proof/first-close side tables.
+# make_feed.py reads each register's rows/ directory directly, so the physics and
+# falsification registers do not need a tasks.json of their own. The math checkout is
+# used only for the generator and for its proof / first-close side tables.
 
 on:
   schedule:
@@ -74,20 +74,14 @@ jobs:
             --fal _ledgers/fal \
             --out feed/cross
           ls -l feed/cross/
-          python3 -c '
-import json
-for k in ("math", "physics", "falsification"):
-    d = json.load(open("feed/cross/%s.json" % k))
-    print(k, len(d.get("cards", d if isinstance(d, list) else [])))
-'
 
       - name: Show what moved
         run: |
           echo "### cross-ledger-feed" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
-          echo "math   \`${{ steps.pins.outputs.math }}\`" >> "$GITHUB_STEP_SUMMARY"
-          echo "physics \`${{ steps.pins.outputs.physics }}\`" >> "$GITHUB_STEP_SUMMARY"
-          echo "fal    \`${{ steps.pins.outputs.fal }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "math    ${{ steps.pins.outputs.math }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "physics ${{ steps.pins.outputs.physics }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "fal     ${{ steps.pins.outputs.fal }}" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           if [ -z "$(git status --porcelain feed/cross/)" ]; then
             echo "no change." >> "$GITHUB_STEP_SUMMARY"
