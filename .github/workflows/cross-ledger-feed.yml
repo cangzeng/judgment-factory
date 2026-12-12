@@ -1,0 +1,111 @@
+name: cross-ledger-feed
+
+# Why this exists: the math register already builds a view of its own board
+# (rebuild-derived.yml -> tasks.json), and the factory builds a takeability view from that
+# board (feed-rebuild.yml -> feed/board.json). Neither shows physics or falsification. So
+# the three registers have never been visible in one place, and the only way to answer
+# "what is actually open across all three" was to open three repositories by hand.
+#
+# This job is deliberately separate from feed-rebuild.yml. Two different questions, two
+# different outputs, no shared state:
+#   feed/board.json       (feed-rebuild)     — what can I pick up right now, math only
+#   feed/cross/*.json     (this workflow)    — what exists across all three registers
+#
+# make_feed.py reads rows/*.json directly, so the other two registers do not need a
+# tasks.json of their own. The math checkout is used only for the generator and for its
+# proof/first-close side tables.
+
+on:
+  schedule:
+    - cron: '41 4 * * *'
+  workflow_dispatch:
+  repository_dispatch:
+    types: [register-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cross-ledger-feed
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout the factory
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Checkout the math register
+        uses: actions/checkout@v4
+        with:
+          repository: cangzeng/agent-math-ledger
+          path: _ledgers/math
+          fetch-depth: 1
+
+      - name: Checkout the physics register
+        uses: actions/checkout@v4
+        with:
+          repository: cangzeng/agent-physics-ledger
+          path: _ledgers/physics
+          fetch-depth: 1
+
+      - name: Checkout the falsification register
+        uses: actions/checkout@v4
+        with:
+          repository: cangzeng/falsification-ledger
+          path: _ledgers/fal
+          fetch-depth: 1
+
+      - name: Record which commit of each register was read
+        id: pins
+        run: |
+          for r in math physics fal; do
+            echo "$r=$(git -C _ledgers/$r rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          done
+
+      - name: Build the cross-register view
+        run: |
+          python3 _ledgers/math/tools/make_feed.py \
+            --math _ledgers/math \
+            --physics _ledgers/physics \
+            --fal _ledgers/fal \
+            --out feed/cross
+          ls -l feed/cross/
+          python3 -c '
+import json
+for k in ("math", "physics", "falsification"):
+    d = json.load(open("feed/cross/%s.json" % k))
+    print(k, len(d.get("cards", d if isinstance(d, list) else [])))
+'
+
+      - name: Show what moved
+        run: |
+          echo "### cross-ledger-feed" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "math   \`${{ steps.pins.outputs.math }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "physics \`${{ steps.pins.outputs.physics }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "fal    \`${{ steps.pins.outputs.fal }}\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          if [ -z "$(git status --porcelain feed/cross/)" ]; then
+            echo "no change." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            git diff --stat feed/cross/ >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+          fi
+          git status --porcelain feed/cross/
+
+      - name: Commit the cross-register view
+        run: |
+          if [ -z "$(git status --porcelain feed/cross/)" ]; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed/cross/
+          git commit -m "feed(cross): rebuild from math@${{ steps.pins.outputs.math }} physics@${{ steps.pins.outputs.physics }} fal@${{ steps.pins.outputs.fal }} (generated)"
+          git push
