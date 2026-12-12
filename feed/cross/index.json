@@ -1,0 +1,52 @@
+{
+  "schema": "ledger-feed/v2",
+  "generated_at": "2026-12-12T07:03:46.740329+00:00",
+  "registers": {
+    "math": {
+      "cards": 206,
+      "states": {
+        "ADMISSIBLE": 16,
+        "ARTIFACT_OPEN": 26,
+        "JUDGEMENT": 3,
+        "MATERIAL_DEBT": 82,
+        "BACKEND_LIMITED": 0,
+        "AWAITING_DATA": 0,
+        "NOT_A_TASK": 76,
+        "CLOSED": 3
+      }
+    },
+    "physics": {
+      "cards": 47,
+      "states": {
+        "ADMISSIBLE": 2,
+        "ARTIFACT_OPEN": 0,
+        "JUDGEMENT": 0,
+        "MATERIAL_DEBT": 2,
+        "BACKEND_LIMITED": 0,
+        "AWAITING_DATA": 0,
+        "NOT_A_TASK": 43,
+        "CLOSED": 0
+      }
+    },
+    "falsification": {
+      "cards": 13,
+      "states": {
+        "ADMISSIBLE": 0,
+        "ARTIFACT_OPEN": 0,
+        "JUDGEMENT": 0,
+        "MATERIAL_DEBT": 0,
+        "BACKEND_LIMITED": 0,
+        "AWAITING_DATA": 13,
+        "NOT_A_TASK": 0,
+        "CLOSED": 0
+      }
+    }
+  },
+  "total_cards": 266,
+  "definition": {
+    "on_the_table": "a row has a card naming what would settle it",
+    "runnable": "ADMISSIBLE and the command passes on a clean clone",
+    "artifact_open": "the answer is unknown, but the artifact form and a machine-checkable acceptance predicate are declared and hashed; never counted as runnable",
+    "judgement": "acceptance is a defended reading, not a certificate; outside the task denominator"
+  }
+}

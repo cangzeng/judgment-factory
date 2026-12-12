@@ -1,0 +1,1295 @@
+{
+  "register": "physics",
+  "entry_ladder": [],
+  "cards": [
+    {
+      "card_id": "PHY-0001/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0001",
+      "title": "Fano direction asymmetry on a frozen Bernoulli sample family",
+      "statement_en": "For U uniform on {0,1}^n and candidate C a deterministic function of U with anchor error rate p on a frozen window, the Fano-type lower bound I(C;U) >= 1-h2(p) is symmetric under p -> 1-p; therefore the bound alone cannot distinguish agreement from reversal.",
+      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+      "tolerance_band": "±1e-12 on the binary entropy evaluation (exact rational arithmetic)",
+      "direction_rule": "agreement = candidate equals reference within tolerance on frozen samples; p>1/2 counts as reversal, not agreement",
+      "cut_grid": "all binary strings of length n in {8,16,32}",
+      "backend": "python-exact-rational",
+      "n_supplied": 1,
+      "command": "python checker/test_fano_direction.py --pinned-env v01",
+      "expected_output": "OK fano-symmetry points=189 worst_abs_diff<=1e-12",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK fano-symmetry points",
+        "seconds": 0.5,
+        "trace_sha256": "ece3730714b8d68edd7b25dc80dae4a6df372a0d2531cc768e5d0b5e7cf24de0"
+      },
+      "refutation_shape": [
+        "a frozen sample of length n where the measured I(C;U) falls below 1-h2(p) outside the registered band => FALSIFIED",
+        "a source retraction of the symmetry claim in Judgment 0 4.4 => overturn via new certificate"
+      ],
+      "read": "rows/PHY-0001.json",
+      "residual_code": null
+    },
+    {
+      "card_id": "PHY-0002/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0002",
+      "title": "Mixed-court admission predicate on a frozen finite sample grid",
+      "statement_en": "A claim is admit-able to the mixed court iff its satisfaction condition was fixed before the observation window opened and the referred object was frozen within that window (Judgment 0 section 6 second point). On a frozen finite grid this predicate is machine-decidable.",
+      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+      "tolerance_band": "exact equality on boolean predicate (no tolerance)",
+      "direction_rule": "agreement = predicate output equals registered label; no direction code needed for boolean",
+      "cut_grid": "64 enumerated grid instances with condition_time and window_open fields",
+      "backend": "python-exact-finite-grid",
+      "n_supplied": 1,
+      "command": "python checker/test_mixed_court_admission.py --pinned-env v01",
+      "expected_output": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK mixed-court-admission instances",
+        "seconds": 0.5,
+        "trace_sha256": "8fee7972405d6c092debfdcae0e9ef23fdb7f7dd5032683ff0303b14a8159498"
+      },
+      "refutation_shape": [
+        "a frozen grid instance admitted by the predicate whose condition was in fact fixed after the window opened => FALSIFIED",
+        "a source retraction of the section 6 two-condition admission rule => overturn via new certificate"
+      ],
+      "read": "rows/PHY-0002.json",
+      "residual_code": null
+    },
+    {
+      "card_id": "PHY-0003/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0003",
+      "title": "Independent-implementation agreement on a pinned binary entropy schedule",
+      "statement_en": "Two implementations with no shared arithmetic path, evaluated on the frozen binary entropy schedule h2(p) for p in a registered finite rational grid, agree within the registered tolerance; disagreement is an implementation-layer leak (Judgment 0 section 4.3 second layer).",
+      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
+      "tolerance_band": "0 (exact rational equality at registered grid points)",
+      "direction_rule": "agreement = both implementations return the same rational at each frozen grid point",
+      "cut_grid": "p = k/1000 for k=1..999 (all rational points)",
+      "backend": "python-fraction-vs-integer-log-rational",
+      "n_supplied": 2,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "tolerance_band: '0 exact rational equality at registered grid points' conflicts with h2(p) being irrational for generic rational p; a finite declared band must be fixed before either implementation is written",
+        "checker/test_independent_entropy.py does not exist in the tree",
+        "second independent arithmetic path not vendored: n_supplied=2 declared, both paths absent from this repository"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "any p on the frozen rational grid where the two implementations differ beyond tolerance => FALSIFIED",
+        "a source retraction of the independent-implementation discipline => overturn via new certificate"
+      ],
+      "read": "rows/PHY-0003.json",
+      "residual_code": "TRANSPORT"
+    },
+    {
+      "card_id": "PHY-0004/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0004",
+      "title": "Causal-set continuum limit and the Hauptvermutung",
+      "statement_en": "Causal-set continuum limit: does a manifold-like causal set uniquely determine conformal geometry in the continuum limit up to conformal isometry; plus faithful embeddings and manifold-likeness (C:7-Hauptvermutung).",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（开放问题登记；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a manifold-like causal set with two non-conformal continuum limits",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0004.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0005/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0005",
+      "title": "Freedom of η and entropy-bound saturation",
+      "statement_en": "Determine η from first principles and derive entropy-bound saturation as the threshold for layer splitting; the threshold shifts with η (C:7-Jacobson-eta).",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（开放问题登记；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a derivation that fixes η but changes the Einstein-equation output outside the registered convention",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0005.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0006/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0006",
+      "title": "Interpretation dependence of the Bekenstein bound",
+      "statement_en": "Whether the Bekenstein bound is universal or interpretation-dependent in its notions of system, radius R and energy E; whether layer-language use inherits an unstated convention (C:7-Bekenstein).",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（开放问题登记；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "two convention assignments yielding opposite verdicts on the same physical configuration",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0006.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0007/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0007",
+      "title": "ROW-2026-0003",
+      "statement_en": "Yang-Mills theory; the axiom profile E_YM is not yet fixed.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a registered physical model/reading contradicting the migrated statement",
+        "source retraction or replacement of the cited passage => new certificate path"
+      ],
+      "read": "rows/PHY-0007.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0008/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0008",
+      "title": "ROW-2026-0008",
+      "statement_en": "The emergent-gravity advocacy claim as worded in the author's Gravity-is-Not-a-Fundamental-Force repository.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a registered physical model/reading contradicting the migrated statement",
+        "source retraction or replacement of the cited passage => new certificate path"
+      ],
+      "read": "rows/PHY-0008.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0009/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0009",
+      "title": "NI-08: three conditional cosmological predictions",
+      "statement_en": "Three conditional observational predictions (fine-structure anisotropy, CMB large-angle power deficit, Hubble-step evolution) registered with observational falsifiers. Closure = the measurement arrives; the refuter is nature itself.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "the observation itself: any of the three measurements landing outside its registered band refutes the conditional framework",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0009.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0010/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0010",
+      "title": "GR-G-Q0: non-emptiness of the joint domain of validity",
+      "statement_en": "The structural gap of paper G: whether the condition set of the spectral reconstruction theorem and that of the Lovelock-type bridging hypothesis have a non-empty joint domain of validity (Djoint). The Q0 scan supplies partial evidence only; D3 is a registration hypothesis, not a proven proposition, and an empty Djoint leaves every downstream conclusion without a reading.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a constraint family for which Djoint can be proved empty (the framework is then silent on every downstream item), OR an explicit family whose Q0 scan returns a non-empty window with the scan trace attached, and the D3 tier-switch record; either one settles the row",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0010.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0011/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0011",
+      "title": "GR-G-C: closed form of the compatibility constant C",
+      "statement_en": "The constant C of paper G's compatibility theorem: its uniqueness is jointly fixed by the Weyl asymptotic coefficients and the spectral action functional of D, but no closed-form expression is given; Section 5.7 registers the closed form as an open problem. What is missing is a recomputable closed form, not the uniqueness claim.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "two inequivalent closed forms both consistent with the Weyl coefficients and the spectral action (C is then not unique, falsifying the premise), OR one closed form plus a re-run of the compatibility theorem with it substituted (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0011.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0012/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0012",
+      "title": "GR-H-kappa: identifiability of kappa once the scaling freedom s is fixed",
+      "statement_en": "Paper H's self-correction in Chapter 7: the existence of channel Q is necessary but not sufficient, and kappa remains unidentifiable unless the overall scaling freedom s is fixed. The open item is whether kappa becomes identifiable once s is pinned down by an independent route.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "two configurations with different kappa but identical values of every registered observable once s is fixed (falsifies the claim as stated), OR s pinned by an independent route plus a kappa readout reproducible from the registered data (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0012.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0013/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0013",
+      "title": "GR-I-gate: non-emptiness of the joint model-realisability gate",
+      "statement_en": "Paper I's structural gap: the joint model-realisability gate has not been passed, because no non-trivial constraint family has been shown to satisfy all five premises at once (MC non-empty, psi non-constant, non-zero area-law constant, and the rest). The paper itself registers the failure of that construction as the master falsification channel.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a non-trivial constraint family that passes all five premises with the joint-compatibility table filled in (receipt), OR a proof that the five premises are jointly unsatisfiable, which is the paper's own master falsification channel (refutation with the no-go derivation attached)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0013.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0014/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0014",
+      "title": "GR-N-r2: closed form of the argmin count for the residue class r = 2",
+      "statement_en": "Paper N, Appendix H.4: the fibre count of the minimum zero-mode count follows a low-degree polynomial readout over the observation window N<=22 for the residue classes r=1 and r=3, while no closed form has been identified for r=2. The paper tags this a [Programmatic] numerical pattern, not a theorem, and lists its general proof as an open problem.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "an N > 22 at which the r=1 or r=3 polynomial readout fails (the whole readout is then falsified, not just r=2), OR a closed form for r=2 checked against the value-by-value master table of Appendix H (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0014.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0015/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0015",
+      "title": "GR-A-eta: whether the entropy-density constant eta is fixed by a microscopic theory",
+      "statement_en": "Paper A's own potential-defect entry: eta is not fixed by a microscopic theory, P4 fails in strongly curved regions, and the entropic-force form is selected by P1 rather than holding unconditionally. The open item is whether a microscopic model family derives eta instead of back-selecting eta = 1 by matching Einstein's equation.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "two microscopic implementations that both satisfy P1-P4 but yield different eta, with no independent selection principle between them (this turns eta = 1 into a convention), OR one model family whose eta is computed rather than fitted (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0015.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0016/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0016",
+      "title": "GR-A-realize: realisability of the axiom set P1-P4 by concrete microscopic models",
+      "statement_en": "Paper A lists as awaiting verification the claim that P1-P4 can be realized by concrete microscopic models. This is an existence assertion, not a derivation: the open item is a model whose boundary degrees of freedom are counted from its own microscopic states rather than inferred backwards from the area law.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a proof that P1-P4 are jointly unsatisfiable, OR a model that satisfies them only because its degree count was reverse-engineered from the area law (which makes P1 vacuous)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0016.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0017/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0017",
+      "title": "GR-B-graviton: whether the graviton is a fundamental degree of freedom is left open by construction",
+      "statement_en": "Paper B retains three claims; the third states that whether the graviton is a fundamental degree of freedom remains open, and forbids smuggling an answer out of the first two: the question must go through A6' and its testable consequences. The open item is whether condition (iii) of A6' can actually be decided.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a case that satisfies (i) and (ii) but can only answer (iii) with 'a suitable carrier has not yet been constructed' - the post hoc risk the paper itself names - OR a theory in which (iii) is decided (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0017.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0018/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0018",
+      "title": "GR-B-cond3: microscopic realization of condition (iii) is what remains open",
+      "statement_en": "At the end of chapter 3 the paper fixes its own tone: what is established is ultraviolet failure and area-counting pressure, what is reasonably adopted is the A6' decision framework, what remains open is the microscopic realization of condition (iii). The open item is to construct, or refute, a carrier realizing the graviton as a collective excitation of spacetime microstructure.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a no-go argument that no carrier can satisfy (iii) under (i)-(ii), OR an explicit carrier with its excitation spectrum computed (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0018.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0019/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0019",
+      "title": "GR-C-tier-b: ontological non-fundamentality is retained as an open problem, not a result",
+      "statement_en": "Paper C pins its strongest assertion at tier (a), epistemic emergence; tier (b), ontological non-fundamentality, is explicitly retained as an open problem, and evidence at (a) may not be used to support (b). The open item is whether (b) has any derivation channel that does not add premises.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a derivation of (b) from (a) that adds no premise (this would close the row against the paper's own claim), OR a proof that every such derivation needs a new premise (receipt for the paper's position)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0019.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0020/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0020",
+      "title": "GR-C-discrim: no current test distinguishes classical general relativity from an effective theory",
+      "statement_en": "Paper C concedes that ringdown and similar tests cannot yet distinguish classical general relativity from an effective theory. The open item is a discriminating observable executable on current or near-future data, with its threshold fixed in advance.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a computed discrimination curve showing the two hypotheses are indistinguishable at the declared precision (refutation of the existence claim for that class), OR a threshold-fixed test executed on public data with the separation realised (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0020.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0021/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0021",
+      "title": "GR-D-q: the counting-dilution argument carries an undetermined constant q",
+      "statement_en": "Paper D's outlook promotes the counting-dilution argument from an order-of-magnitude estimate to an explicit ensemble average containing q, aiming at a structural relation between G and microscopic parameters; it states that the coefficient contains an undetermined constant q and makes no claim to derive G's numerical value from first principles. The open item is q.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "an ensemble average in which q remains a free fit (the 'structural relation' then reduces to a dimensional one), OR a computation fixing q from the microscopic ensemble (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0021.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0022/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0022",
+      "title": "GR-D-alpha: the O(1) magnitude of alpha rests on a heuristic conjecture",
+      "statement_en": "In the scaling discussion of alpha the paper states that the scaling is a heuristic conjecture and that the O(1) magnitude of alpha is not computed. The open item is whether alpha's magnitude can be produced by a computation inside the framework rather than inferred from 'dimensionally it can only be O(1)'.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "two models satisfying the framework's premises that yield alpha differing by orders of magnitude (refutation of the O(1) claim), OR a computation of alpha with its inputs listed (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0022.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0023/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0023",
+      "title": "GR-E-eq5: whether the correspondence of Eq. (5) holds in concrete models",
+      "statement_en": "Paper E lists three items awaiting verification at the end of chapter 2; the first is whether the correspondence of Eq. (5) holds in concrete models. The whole variational formulation presumes Eq. (5) plus the non-degeneracy of the Jacobian, so this item decides whether the framework has any instance at all.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a concrete model in which Eq. (5) fails, or in which the Jacobian degenerates exactly where the framework needs it (refutation), OR a worked model with the correspondence verified and the Jacobian's rank computed (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0023.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0024/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0024",
+      "title": "GR-E-measure: whether the choice of measure for Iq changes downstream numbers",
+      "statement_en": "Paper E's second item awaiting verification: whether the choice of measure for Iq affects downstream numerical values. This is a reproducibility question rather than a physics one: if the downstream numbers move with the measure, every numerical claim in the chapter has to carry a measure label.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a downstream number that changes beyond the declared precision when the measure changes, with both numbers attached (refutation of measure-independence), OR a sensitivity table over at least two measures (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0024.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0025/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0025",
+      "title": "GR-F-closure: the structural gap is the absence of an explicit condition-theorem-prediction closure table",
+      "statement_en": "Paper F names its structural gap as the absence of an explicit closure table linking the condition set to the theorems and the predictions. Chapter 4 supplies a four-column table and chapter 8 adds three open-circuit checks (back-reference, constant, falsification). The open item is whether those circuits are actually closed rather than declared as checks.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "one failure criterion that cannot be traced to a row index, or one constant with no registered source, or one prediction with no falsification entry (refutation), OR a machine check that walks the three circuits and reports zero open ends (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0025.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0026/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0026",
+      "title": "GR-J-n9: the escalation gap N9 is the only channel that could promote S1 to a theorem",
+      "statement_en": "Paper J writes the two sides of the bridging hypothesis S1 as N8 (falsification interface) and N9 (escalation channel), and states that N9 is the only channel by which S1 could be promoted from bridging hypothesis to theorem; the paper does not claim to have such a proof. The open item is N9 itself: convergence of the spectral dimension of active graphs under three-body Boolean constraints to four-dimensional hyperbolic behaviour.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a counterexample graph family whose spectral dimension converges to a value other than 4 under the frozen rule (refutation of N9), OR a proof of convergence with the frozen rule's version pinned (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0026.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0027/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0027",
+      "title": "GR-J-mc: all seven pre-registered machine checks N1-N7 stand at not_run",
+      "statement_en": "Paper J's master table registers seven machine checks (N1-N7: zero-mode density scan, finite-size scaling of the success-event probability, growth curve of the structural entropy ratio, decay fit of the autonomy function, CMB non-Gaussianity template, gravitational-wave background template, truncation detection in large-scale structure), all at status not_run. The open item is that these seven are executable under the frozen rule and return numbers.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "any of the seven that cannot be run under the frozen rule (missing data window, undefined estimator), OR seven runs with outputs and uncertainties attached (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0027.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0028/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0028",
+      "title": "GR-K-b2: the logarithmic lower bound on the spectral gap is the most fragile hypothesis in K",
+      "statement_en": "Among paper K's six bridging hypotheses, B2 (the logarithmic lower bound on the limiting spectral gap) is called by the paper the most fragile item in the whole list: heuristic argument, no proof, and Appendix A itself is registered as unfinished heuristic material. The open item is a proof, or a power-law counterexample.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a family with spectral gap decaying faster than logarithmically (triggers the first falsification criterion of Section 2.4), OR a proof of the logarithmic bound (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0028.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0029/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0029",
+      "title": "GR-K-b3: existence of a discrete dense subgroup sequence recovering the target Lie algebra",
+      "statement_en": "Paper K's B3 asserts that there exists a sequence of finite subgroups of SU(3)xSU(2)xU(1) whose group orbits are dense in the target Lie group and whose lattice models recover the target Lie algebra in the continuum limit. This is the existence premise for gauge-group emergence; the paper cites it only as a conditional assumption. The open item is a construction or a no-go.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a no-go showing no such sequence exists for the target group (refutation), OR an explicit sequence with the density and continuum-limit checks computed (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0029.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0030/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0030",
+      "title": "GR-L-debt24: twenty-four first-layer debts are registered and none is executed",
+      "statement_en": "Paper L's chapter 7 aggregates the pending items of chapters 3-6 into a 24-entry first-layer table and states explicitly that it performs only registration and debt tagging, not the computation, simulation or proof corresponding to the items. The open item is that the 24 entries can be settled one by one without changing any theorem statement.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "one debt whose settlement changes a theorem statement (it was a defect, not a debt), OR per-entry settlements with the affected theorem named and unchanged (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0030.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0031/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0031",
+      "title": "GR-L-dl: recalculation of dL after switching the ternary hypergraph",
+      "statement_en": "Entry 3-1 of paper L's first-layer table: after switching the ternary hypergraph, dL has to be recalculated, and the entry's own falsification criterion is that the exponential behaviour does not match the original dL. It is singled out because it is the one entry that directly threatens the exponential form itself.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a recomputed dL whose growth is not exponential, or exponential with a different exponent that no longer matches the registered value (refutation, as the entry's own criterion states), OR a recomputation table at two or more hypergraph arities (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0031.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0032/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0032",
+      "title": "GR-M-eta: the physical definition of eta is not frozen, so the |t|^4 derivation has no starting point",
+      "statement_en": "Paper M states that the physical definition of eta is not yet frozen: Betti-number density per unit volume, total Betti number of the giant cluster, and information-compression efficiency give different scalings, and Setup 8.1 does not say which is adopted, so the derivation of eta scaling as |t|^4 lacks a starting point. The open item is to freeze the definition and recompute.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "three definitions yielding three different scalings with no selection principle (the state the paper describes), OR one definition frozen plus a recomputation of the exponent (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0032.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0033/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0033",
+      "title": "GR-M-indep: the independence tension among P1, P2, P3 is unresolved",
+      "statement_en": "A row of paper M's status table: P1, P2, P3 are frozen, state not_run, and the independence tension is unresolved. If the three premises are not independent, the framework has fewer degrees of freedom than declared and the constraining power of the whole derivation must be recounted. The open item is a proof of independence or a counterexample.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a derivation of one premise from the other two (refutation: that premise was redundant), OR three independence witnesses, one per pair (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0033.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0034/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0034",
+      "title": "QDF-A-notrun: the ex ante prediction list stands not_run, awaiting external adjudication",
+      "statement_en": "Paper A closes its prediction chapter by registering every numerical target in ex ante form and stating that the valid content stops at conditional mathematics, labelled conjectures, and the not_run prediction list awaiting adjudication by external agents. The open item is that this list be executed under the frozen rule and adjudicated.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "an entry that cannot be executed under the frozen rule (undefined estimator, missing window), OR executed entries with verdicts and artifacts attached (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0034.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0035/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0035",
+      "title": "QDF-B-deff: the category assignment of deff is undetermined",
+      "statement_en": "Paper B's appendix entry D.3-5 registers that deff is currently booked as a statistic, but whether it should instead be classified as a spectral function of a representation object is not yet determined; this assignment decides whether the fractional-power dimension of D.2-4 can be made rigorous. The open item is a decision with its consequences propagated.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a proof that deff satisfies the defining properties of a spectral function of the representation object, OR a proof that it cannot (receipt for the demotion branch), OR an example showing the two readings give different D.2-4 (refutation of consistency)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0035.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0036/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0036",
+      "title": "QDF-C-action: the complete dimension-corrected action has not been written down",
+      "statement_en": "Paper C's section 9.2 lists the complete variational structure first among unclosed constructions: the energy-momentum tensor under the second-order ansatz is given, but the complete dimension-corrected action has not been written down and the full formalization of the variational principle remains to be established; the current Noether identity is on-shell and Lagrangian-independent. The open item is the action plus the variational formalization.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a proof that no local action reproduces the registered energy-momentum tensor (refutation of the construction programme), OR an explicit action whose variation yields the registered tensor (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0036.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0037/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0037",
+      "title": "QDF-D-holo: the holographic functor is a conjectured equivalence without a general proof",
+      "statement_en": "Paper D's appendix entry D.3.5 registers the holographic functor (bulk bundle category to boundary holographic-surface category) as a conjectured categorical equivalence for which a general proof is not yet complete; the coarse-graining functor in the same appendix is marked [Proved]. The open item is a general proof or a counterexample.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a pair of bulk objects the functor fails to relate as an equivalence requires (refutation), OR the equivalence proved with its unit and counit constructed (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0037.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0038/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0038",
+      "title": "QDF-E-exceptional: whether the exceptional set of the transversality theorem is empty",
+      "statement_en": "Paper E's Remark 3.1 states that the theorem gives almost all parameters, that an explicit characterization of the exceptional set is an open problem, and that the paper does not claim the exceptional set is empty; Statement 10.4.5 puts whether the exceptional set is empty first among the remaining problems. That is the open item.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "an explicit parameter in the exceptional set (refutation of emptiness), OR a proof that the exceptional set is empty (receipt), OR an explicit parametrization of the set (receipt in the weaker, characterization form)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0038.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0039/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0039",
+      "title": "QDF-F-weyl: the Weyl counting and regularization invariance behind the spectral-dimension correspondence are unproved",
+      "statement_en": "Paper F's section 9.2 lists the analytic spectral-theory debt first: the Weyl asymptotic counting formula for eigenvalues of the dynamic dimension operator (prerequisite W1) and regularization invariance (prerequisite W2) are not fully proved, and the precise correspondence with the spectral dimension remains a programmatic conjecture. The open item is W1, W2, and a decision on the correspondence.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a regularization under which the counting law changes (refutation of W2), OR proofs of W1 and W2 with the correspondence decided either way (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0039.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0040/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0040",
+      "title": "QDF-G-higher: rigorous error bounds for the higher differentials are missing",
+      "statement_en": "At the boundary of its spectral-sequence collapse theorem, paper G states that rigorous error-bound derivation for higher differentials remains an open problem and that the current conclusion rests on the order-closure assumption of the three deformation conditions; if the Bianchi identity does not annihilate the image of d2(1,1), collapse fails at the first step. The open item is the error bound, or the failure.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a deformation satisfying the three conditions whose d2(1,1) image is not annihilated (refutation), OR the error bound derived with its constants explicit (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0040.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0041/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0041",
+      "title": "QDF-H-functor: the functoriality of the morphism layer has not passed a complete type check",
+      "statement_en": "Paper H lists the functoriality of the dimension response functor among its Level-3 conditional frameworks, and states earlier that the functoriality of its morphism layer has not yet passed a complete type check. The open item is to complete that type check, or to locate the failure.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a morphism composition for which the functor fails to preserve structure (refutation with the composition attached), OR a complete type check with every composition verified (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0041.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0042/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0042",
+      "title": "QDF-I-o2: the boundary-manifold treatment is open problem O-2",
+      "statement_en": "Paper I's section 12.2 registers that with a boundary the Chern-Weil theorem needs correction terms, N(A) is no longer a strict topological invariant, and the topological assumptions of Theorems 1, 2 and 4 all fail; the candidate treatments (adiabatic closure, boundary sectorization) lack rigorous formulation, standing conditions and error bounds, and are registered as open problem O-2, with the explicit statement that before O-2 closes, any extension to open systems lacks theoretical legitimacy.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a boundary example on which both candidate paths fail their own error bounds (refutation), OR one path fully formulated with conditions and bounds (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0042.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0043/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0043",
+      "title": "QDF-J-higher-d: the higher-dimensional sampling threshold is a programme with an expected exponential rate",
+      "statement_en": "Paper J's Proposition 10.1 registers that the one-dimensional sampling-uniqueness and rigidity-threshold conclusions are expected to extend to d-dimensional bounded closed domains via tensor-product constructions and anisotropic smoothness analysis, with the critical sampling rate expected to depend exponentially on d; the paper states the conclusion is not fully proved and may not be cited downstream. The open item is a proof, or a refutation of the exponential rate.",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-12-06T00:00:00Z",
+      "tolerance_band": "不涉及（开放问题库存；尚无定量候选）",
+      "direction_rule": "尚未确定；本行只登记问题，不判 agreement",
+      "cut_grid": "不涉及（库存登记；无冻结样本）",
+      "backend": "none (bulk physics inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a domain family whose critical rate grows slower than any exponential (refutation of the rate), OR the extension proved with the tensor-product construction explicit (receipt)",
+        "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0043.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0044/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0044",
+      "title": "Deployment-scale leave-one-out validation of discovery capacity",
+      "statement_en": "At deployment scale, remove one bridge from a frozen archive, run the generator without that bridge, and require recovery of the blind bridge with zero false registrations; the calibration layer does not certify this (TC4 Boundary Six).",
+      "frozen_window": "2026-12-06T00:00:00Z/2027-06-30T23:59:59Z",
+      "tolerance_band": "exact: recovered set equals blind set; zero false registrations; no numeric tolerance",
+      "direction_rule": "pass = all blind bridges recovered AND zero false registrations; fail otherwise",
+      "cut_grid": "four blind-test bridges from TC5 + calibration ledger 144 -> 30 -> 24 -> 20 -> 12",
+      "backend": "leave-one-out validation harness",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "tools/leave_one_out_validation.py harness not implemented",
+        "blind set FS-4 fixture not vendored; input_bytes cites theoretical-cartography-corpus@b56d34b5d2ba1b687e26ef7b1ec4962b8e333563",
+        "deployment-scale archive not supplied; leave-one-out run cannot be reproduced from this tree"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "any blind bridge not recovered at deployment scale => FALSIFIED for that fixture",
+        "any false registration on the frozen blind set => FALSIFIED",
+        "source protocol retraction or window shift => REVERSAL"
+      ],
+      "read": "rows/PHY-0044.json",
+      "residual_code": "TRANSPORT"
+    },
+    {
+      "card_id": "PHY-0045/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0045",
+      "title": "Drift-rate calibration of identity (sealed slice)",
+      "statement_en": "A:§9.3 item five: the exponential decay is used as a shape only; the actual decay of identity in a given instrument is an empirical parameter. This row seals the restart condition as a finite slice: one instrument, one stable artefact, fixed cadence.",
+      "frozen_window": "2027-01-01T00:00:00Z/2027-12-31T23:59:59Z",
+      "tolerance_band": "fitted decay constant within +/-5% of the reference instrument's",
+      "direction_rule": "agreement = fitted constant inside the band AND the one-parameter exponential fit is not improved by a two-parameter Weibull fit at the same cadence",
+      "cut_grid": "one instrument type, one artefact, monthly cadence, 13 points",
+      "backend": "pending harness",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "the frozen slice returns a reading outside the tolerance band => FALSIFIED for that slice",
+        "the frozen slice returns a reading inside the band => SURVIVED receipt, not proof of the surrounding claim",
+        "source retraction or window switch after data => REVERSAL"
+      ],
+      "read": "rows/PHY-0045.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0046/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0046",
+      "title": "The light-cone lateness term in the leakage bound (sealed slice)",
+      "statement_en": "A:§5.7 port three and Prop. 5.2: evidence about a distant state carries a timestamp gap. The port is proved structurally and no quantitative term is given anywhere in the series. The cell asks what the port costs in the same units as A's information-theoretic anchor.",
+      "frozen_window": "2027-01-01T00:00:00Z/2027-06-30T23:59:59Z",
+      "tolerance_band": "measured gap minus d/c within +/-10% of d/c",
+      "direction_rule": "agreement = the fitted latency term is positive and of the same order as A Lemma 6.2's anchor in its registered units",
+      "cut_grid": "two sites, GNSS-disciplined clocks, one artefact, fixed query cadence, plus a zero-separation control pair",
+      "backend": "pending harness",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "the frozen slice returns a reading outside the tolerance band => FALSIFIED for that slice",
+        "the frozen slice returns a reading inside the band => SURVIVED receipt, not proof of the surrounding claim",
+        "source retraction or window switch after data => REVERSAL"
+      ],
+      "read": "rows/PHY-0046.json",
+      "residual_code": "J_LAYER"
+    },
+    {
+      "card_id": "PHY-0047/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0047",
+      "title": "AS-14: full fit of the neutrino mass matrix (the record refutes one ratio only)",
+      "statement_en": "- Source: volume H, the measured record on the neutrino ratio (squared mass differences about 7.4e-5 over 2.5e-3, i.e. about 0.030; the predicted value is about 2.5 times the observation and outside the usual error band). The volume states the opportunity cost explicitly: a full fit of the neutrino mass matrix was not done, so the record refutes that single ratio only, not the whole mass mechanism. - Currently decidable: the full fit, as a registered and unperformed task. - Receipt: the mass-matrix fit with its parameter count, the predicted-versus-observed table, and a verdict stated per ratio rather than per mechanism. - Certificate class: L2 + numerical. - Failure branch pays: a fit that ",
+      "frozen_window": "2027-01-01T00:00:00Z/2027-12-31T23:59:59Z",
+      "tolerance_band": "fit tension within the published 1-sigma band of the oscillation parameters",
+      "direction_rule": "agreement = the matrix fit does not worsen the single-ratio tension beyond the band",
+      "cut_grid": "published oscillation parameters plus one mass ordering, fixed before fitting",
+      "backend": "pending dataset",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "the frozen fit returns a tension outside the registered band => FALSIFIED for that slice",
+        "the frozen fit stays inside the band => SURVIVED receipt, not proof of the surrounding claim",
+        "source retraction or window switch after data => REVERSAL"
+      ],
+      "read": "rows/PHY-0047.json",
+      "residual_code": "J_LAYER"
+    }
+  ],
+  "count": 47
+}
