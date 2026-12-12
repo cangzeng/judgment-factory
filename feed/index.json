@@ -1,0 +1,31 @@
+{
+ "schema": "jf-feed-index/1",
+ "generated_at": "2026-12-12T05:11:16+00:00",
+ "entries": [
+  {
+   "path": "feed/board.json",
+   "for": "machines",
+   "what": "every card with a derived workable flag and its reason"
+  },
+  {
+   "path": "feed/ON-THE-TABLE.md",
+   "for": "humans",
+   "what": "the takeable set, sorted by effort"
+  },
+  {
+   "path": "factory/tasks.json",
+   "for": "machines",
+   "what": "the submission board: what to submit, and what proves it"
+  },
+  {
+   "path": "factory/AGENT-API.md",
+   "for": "agents",
+   "what": "how to submit without talking to anyone"
+  },
+  {
+   "path": "AGENTS.md",
+   "for": "agents",
+   "what": "the one-page entry: read this, then board.json, then submit"
+  }
+ ]
+}
