@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-12T06:42:12+00:00 from `agent-math-ledger/tasks.json` @ `70ec4ef561965d6c8c0685d5fed5a7baf4bccfe4`.
+Derived 2026-12-13T17:50:27+00:00 from `agent-math-ledger/tasks.json` @ `f04e6c4d0efb8097c7d40e9f9cc8a409216ef617`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version
@@ -9,20 +9,19 @@ Source wins on any disagreement. Nothing here edits a row.
 |---|---|
 | `blocked` | 1 |
 | `closed` | 1 |
-| `gate_rejects` | 140 |
+| `gate_rejects` | 139 |
 | `lean_artifact` | 77 |
 | `needs_registrar` | 4 |
 | `out_of_reach` | 3 |
-| `ready` | 8 |
-| **total cards** | **234** |
+| `ready` | 7 |
+| **total cards** | **232** |
 
 `ready` means: closure is admissible, effort is bounded, and no blocker is recorded against the card. It does **not** mean the statement is true — the register never says that. It means a certificate, if you produce one, will be accepted at merge.
 
-## Takeable now, no toolchain (8)
+## Takeable now, no toolchain (7)
 
 | effort | task | what follows from it | command |
 |---|---|---|---|
-| 5 min | `ROW-2026-0130/Pi-witness-total4` | There exists a simple cubic graph G on 20 vertices with total chromatic number 4 and list total chro | `python3 checker/exhaustive_total_coloring.py 30` |
 | 5 min | `ROW-2026-0132/Pi-witness-jacobian` | Claimed: the Jacobian conjecture fails in dimension 3. Levent Alpoge posted on X (2026-07-20) a cubi | `python3 checker/exhaustive_0132.py` |
 | 15 min | `ROW-2026-0013/T3-hunt-P13` | Hunt the planted budget-tuple defect: identify which Art. 4 instantiation is missing. | `python3 checker/hunt_p13.py` |
 | 15 min | `ROW-2026-0017/T3-hunt-P17` | Hunt the planted lane-poisoning defect: identify the forged external closure actor in P17. | `python3 checker/hunt_p17.py` |
