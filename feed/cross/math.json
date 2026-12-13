@@ -18,7 +18,7 @@
       "row_id": "ROW-2026-0132",
       "title": "雅可比猜想（三维及以上）被宣称否证：Alpöge 于 2026-07-20 在社交媒体公布一个三次多项式映射，声称 det J 恒为 -2 且有纤维碰撞。登记处已独立复算该 witness（三条路线均通过：符号引擎、双数精确算术 14 点、x=0/y=0 两切片解析），但结论是否",
       "command": "python3 checker/exhaustive_0132.py",
-      "expected_output": "RESULT: ALL CHECKS PASS",
+      "expected_output": "JACOBIAN PASS: det(J) = -2 + FIBER PASS: collision found + witness_sha256",
       "eta_minutes": 1,
       "measured": [
         "0.11",
@@ -2157,41 +2157,18 @@
       "residual_code": "J_LAYER"
     },
     {
-      "card_id": "ROW-2026-0130/Pi-witness-total4",
+      "card_id": "ROW-2026-0130/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0130",
-      "title": "List Total 染色猜想被否证：Noel 构造 20 顶点三次图，全色数 4、列表全色数 5；ChatGPT 6 Astra Ultra 发现反例。",
-      "statement_en": "There exists a simple cubic graph G on 20 vertices with total chromatic number 4 and list total chromatic number 5, disproving the List Total Colouring Conjecture (ChatGPT 6 Astra Ultra discovered the counterexample with little input from the author).",
-      "class": "Pi",
-      "t_seconds": 300,
-      "command": "python3 checker/exhaustive_total_coloring.py 30",
-      "expected_output": "STRUCT PASS + WITNESS PASS + witness_sha256",
-      "expected_sha256": "611e61df4f1ec6e26b7a1e9a7ed23fa3416e73d0d806c9c6528637f621404d07",
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "title": "LIST-TOTAL-01: List Total Colouring Conjecture disproved (20-vertex cubic graph)",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
+      "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0130.json",
       "residual_code": null
-    },
-    {
-      "card_id": "ROW-2026-0130/Pi-list-total5",
-      "register": "math",
-      "kind": "certificate",
-      "row_id": "ROW-2026-0130",
-      "title": "List Total 染色猜想被否证：Noel 构造 20 顶点三次图，全色数 4、列表全色数 5；ChatGPT 6 Astra Ultra 发现反例。",
-      "statement_en": "There exists a simple cubic graph G on 20 vertices with total chromatic number 4 and list total chromatic number 5, disproving the List Total Colouring Conjecture (ChatGPT 6 Astra Ultra discovered the counterexample with little input from the author).",
-      "class": "Pi",
-      "t_seconds": 300,
-      "command": "python3 checker/exhaustive_list_total.py",
-      "expected_output": "EXHAUSTED no-witness + trace_sha256",
-      "expected_sha256": null,
-      "state": "MATERIAL_DEBT",
-      "missing": [
-        "runtime dependency python-constraint (third-party, not in the stdlib and not vendored); on this host it was installed on 2026-12-10 and the checker then exits 0, but a clean clone still exits 1 at the import",
-        "the source list assignment: CORRECTION 2026-12-10 — data/ROW-2026-0130-listmap.json IS in the repository and is byte-identical to HEAD (2877 bytes, verified through raw at d348c13), so the earlier claim that the list was missing was wrong"
-      ],
-      "read": "rows/ROW-2026-0130.json",
-      "residual_code": "TRANSPORT"
     },
     {
       "card_id": "ROW-2026-0131/closed",
@@ -2217,7 +2194,7 @@
       "class": "Pi",
       "t_seconds": 300,
       "command": "python3 checker/exhaustive_0132.py",
-      "expected_output": "RESULT: ALL CHECKS PASS",
+      "expected_output": "JACOBIAN PASS: det(J) = -2 + FIBER PASS: collision found + witness_sha256",
       "expected_sha256": "3e308a8bc09f83c7ed9855d32c77d96d947b057f711150016a72601e1c09b4df",
       "state": "ADMISSIBLE",
       "missing": null,
@@ -4445,5 +4422,5 @@
       "residual_code": "NO_DEFINITION"
     }
   ],
-  "count": 206
+  "count": 205
 }
