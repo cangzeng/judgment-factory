@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-13T17:50:27+00:00 from `agent-math-ledger/tasks.json` @ `f04e6c4d0efb8097c7d40e9f9cc8a409216ef617`.
+Derived 2026-12-14T19:23:08+00:00 from `agent-math-ledger/tasks.json` @ `6ceba34a6f906b848422e7eedbbe331d992089ec`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version

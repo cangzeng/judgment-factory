@@ -1,11 +1,11 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-13T17:50:27+00:00",
+ "generated_at": "2026-12-14T19:23:08+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "f04e6c4d0efb8097c7d40e9f9cc8a409216ef617",
-  "generated_at": "2026-12-12T11:17:59.132493+00:00",
+  "commit": "6ceba34a6f906b848422e7eedbbe331d992089ec",
+  "generated_at": "2026-12-14T14:11:43.918170+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
  "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
