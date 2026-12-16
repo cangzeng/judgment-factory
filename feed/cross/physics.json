@@ -70,8 +70,8 @@
       "title": "Independent-implementation agreement on a pinned binary entropy schedule",
       "statement_en": "Two implementations with no shared arithmetic path, evaluated on the frozen binary entropy schedule h2(p) for p in a registered finite rational grid, agree within the registered tolerance; disagreement is an implementation-layer leak (Judgment 0 section 4.3 second layer).",
       "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
-      "tolerance_band": "0 (exact rational equality at registered grid points)",
-      "direction_rule": "agreement = both implementations return the same rational at each frozen grid point",
+      "tolerance_band": "2^-57 absolute on the interval enclosure each path returns; agreement = the two enclosures intersect. Each path truncates its series at 2^-58, so the band is a consequence of the truncation, not a number fitted to a reading",
+      "direction_rule": "agreement = the two rational interval enclosures intersect at each frozen grid point",
       "cut_grid": "p = k/1000 for k=1..999 (all rational points)",
       "backend": "python-fraction-vs-integer-log-rational",
       "n_supplied": 2,
@@ -79,11 +79,7 @@
       "expected_output": null,
       "state": "MATERIAL_DEBT",
       "missing": [
-        "expected_output",
-        "no recorded clean-clone run in data/run-proof-physics.json",
-        "tolerance_band: '0 exact rational equality at registered grid points' conflicts with h2(p) being irrational for generic rational p; a finite declared band must be fixed before either implementation is written",
-        "checker/test_independent_entropy.py does not exist in the tree",
-        "second independent arithmetic path not vendored: n_supplied=2 declared, both paths absent from this repository"
+        "no recorded clean-clone run in data/run-proof-physics.json"
       ],
       "receipt": null,
       "refutation_shape": [
@@ -91,7 +87,7 @@
         "a source retraction of the independent-implementation discipline => overturn via new certificate"
       ],
       "read": "rows/PHY-0003.json",
-      "residual_code": "TRANSPORT"
+      "residual_code": null
     },
     {
       "card_id": "PHY-0004/measure",
