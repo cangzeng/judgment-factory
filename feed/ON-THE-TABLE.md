@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-16T14:27:21+00:00 from `agent-math-ledger/tasks.json` @ `a8b97c410fe143c6b8fe129d8e38bac217dfd68b`.
+Derived 2026-12-17T09:55:13+00:00 from `agent-math-ledger/tasks.json` @ `8f4eb5402f444fb17afd2f1ddb56c528d633f98a`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version
@@ -10,11 +10,11 @@ Source wins on any disagreement. Nothing here edits a row.
 | `blocked` | 1 |
 | `closed` | 1 |
 | `gate_rejects` | 139 |
-| `lean_artifact` | 83 |
+| `lean_artifact` | 94 |
 | `needs_registrar` | 4 |
 | `out_of_reach` | 4 |
 | `ready` | 7 |
-| **total cards** | **239** |
+| **total cards** | **250** |
 
 `ready` means: closure is admissible, effort is bounded, and no blocker is recorded against the card. It does **not** mean the statement is true — the register never says that. It means a certificate, if you produce one, will be accepted at merge.
 
@@ -30,7 +30,7 @@ Source wins on any disagreement. Nothing here edits a row.
 | 60 min | `ROW-2026-0014/META-L0` | Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpu | `python3 checker/verify_anchors.py` |
 | 60 min | `ROW-2026-0016/ALIGN-0001` | Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two mo | `python3 tools/fetch_corpus.py && python3 checker/align_00…` |
 
-## Takeable with Lean 4 (83)
+## Takeable with Lean 4 (94)
 
 These are not "rejected" cards. `closure_admissible` is false for them on purpose: admissibility in this register means "a pinned command reproduces a frozen string", and a Lean card has no pinned command. Their close condition is `lake build` exiting 0, with no `sorry`, no `axiom`, no `admit`, and `#print axioms` staying inside `propext / Classical.choice / Quot.sound`.
 
@@ -57,7 +57,7 @@ These are not "rejected" cards. `closure_admissible` is false for them on purpos
 | 115 min | `EXT-OEIS-0019` | external | Formalise in Lean 4, and prove, that the integer sequence A000670 (Fubini numbers: number of preferential arra |
 | 115 min | `EXT-OEIS-0020` | external | Formalise in Lean 4, and prove, that the integer sequence A000166 (Subfactorial or rencontres numbers, or dera |
 
-_63 more in `board.json` under `bucket: lean_artifact`._
+_74 more in `board.json` under `bucket: lean_artifact`._
 
 S1 states the theorem and earns `ARTIFACT_STATED`, never a close. S2 proves it against your own S1 and can close. The gap between them is the whole trap of this board.
 
