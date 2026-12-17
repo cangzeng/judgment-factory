@@ -30,7 +30,20 @@
         "a source retraction of the symmetry claim in Judgment 0 4.4 => overturn via new certificate"
       ],
       "read": "rows/PHY-0001.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0002/measure",
@@ -60,7 +73,20 @@
         "a source retraction of the section 6 two-condition admission rule => overturn via new certificate"
       ],
       "read": "rows/PHY-0002.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0003/measure",
@@ -87,7 +113,20 @@
         "a source retraction of the independent-implementation discipline => overturn via new certificate"
       ],
       "read": "rows/PHY-0003.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0004/measure",
@@ -114,7 +153,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0004.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0005/measure",
@@ -141,7 +193,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0005.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0006/measure",
@@ -168,7 +233,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0006.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0007/measure",
@@ -195,7 +273,20 @@
         "source retraction or replacement of the cited passage => new certificate path"
       ],
       "read": "rows/PHY-0007.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0008/measure",
@@ -222,7 +313,20 @@
         "source retraction or replacement of the cited passage => new certificate path"
       ],
       "read": "rows/PHY-0008.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0009/measure",
@@ -249,7 +353,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0009.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0010/measure",
@@ -276,7 +393,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0010.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0011/measure",
@@ -303,7 +433,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0011.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0012/measure",
@@ -330,7 +473,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0012.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0013/measure",
@@ -357,7 +513,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0013.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0014/measure",
@@ -384,7 +553,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0014.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0015/measure",
@@ -411,7 +593,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0015.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0016/measure",
@@ -438,7 +633,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0016.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0017/measure",
@@ -465,7 +673,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0017.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0018/measure",
@@ -492,7 +713,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0018.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0019/measure",
@@ -519,7 +753,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0019.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0020/measure",
@@ -546,7 +793,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0020.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0021/measure",
@@ -573,7 +833,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0021.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0022/measure",
@@ -600,7 +873,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0022.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0023/measure",
@@ -627,7 +913,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0023.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0024/measure",
@@ -654,7 +953,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0024.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0025/measure",
@@ -681,7 +993,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0025.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0026/measure",
@@ -708,7 +1033,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0026.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0027/measure",
@@ -735,7 +1073,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0027.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0028/measure",
@@ -762,7 +1113,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0028.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0029/measure",
@@ -789,7 +1153,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0029.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0030/measure",
@@ -816,7 +1193,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0030.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0031/measure",
@@ -843,7 +1233,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0031.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0032/measure",
@@ -870,7 +1273,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0032.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0033/measure",
@@ -897,7 +1313,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0033.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0034/measure",
@@ -924,7 +1353,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0034.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0035/measure",
@@ -951,7 +1393,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0035.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0036/measure",
@@ -978,7 +1433,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0036.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0037/measure",
@@ -1005,7 +1473,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0037.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0038/measure",
@@ -1032,7 +1513,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0038.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0039/measure",
@@ -1059,7 +1553,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0039.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0040/measure",
@@ -1086,7 +1593,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0040.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0041/measure",
@@ -1113,7 +1633,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0041.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0042/measure",
@@ -1140,7 +1673,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0042.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0043/measure",
@@ -1167,7 +1713,20 @@
         "source retraction or replacement of the cited passage => new certificate path, never a silent edit"
       ],
       "read": "rows/PHY-0043.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0044/measure",
@@ -1200,7 +1759,20 @@
         "source protocol retraction or window shift => REVERSAL"
       ],
       "read": "rows/PHY-0044.json",
-      "residual_code": "TRANSPORT"
+      "residual_code": "TRANSPORT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0045/measure",
@@ -1228,7 +1800,20 @@
         "source retraction or window switch after data => REVERSAL"
       ],
       "read": "rows/PHY-0045.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0046/measure",
@@ -1256,7 +1841,20 @@
         "source retraction or window switch after data => REVERSAL"
       ],
       "read": "rows/PHY-0046.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "PHY-0047/measure",
@@ -1284,7 +1882,20 @@
         "source retraction or window switch after data => REVERSAL"
       ],
       "read": "rows/PHY-0047.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
   "count": 47

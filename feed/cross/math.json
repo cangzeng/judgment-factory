@@ -45,7 +45,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0001.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 1800,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0001/O5",
@@ -65,7 +78,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0001.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 1800,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0001/O6",
@@ -85,7 +111,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0001.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 1800,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0002/D1",
@@ -105,7 +144,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0002.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0002/D2",
@@ -125,7 +177,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0002.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0004/F",
@@ -145,7 +210,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0004.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0005/Pi1",
@@ -165,7 +243,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0005.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "Π⁰₂-hard",
+        "based_on": "Batch 4: MATERIAL_DEBT; card statement explicitly says TOT is Π₂-complete and undecidable (author marks it proved); strength class set to Π⁰₂-hard."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0005/U1",
@@ -185,7 +276,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0005.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "Π⁰₂-hard",
+        "based_on": "Batch 4: MATERIAL_DEBT; card carries the same statement TOT is Π₂-complete and undecidable; strength class set to Π⁰₂-hard."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0006/closed",
@@ -199,7 +303,20 @@
       "missing": [],
       "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0006.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0007/Pi-decisive",
@@ -219,7 +336,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0007.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0007/Consistency",
@@ -239,7 +369,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0007.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0009/T2-dual",
@@ -258,7 +401,20 @@
         "no recorded clean-clone run in data/run-proof.json: exit 1: FAIL: could not resolve v0.1-rulebook tag"
       ],
       "read": "rows/ROW-2026-0009.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 1800,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 5: MATERIAL_DEBT; card statement is a recomputation of the dual-lane scoreboard under rulebook v0.1 and v0.2; task pins cloning both tags and running checker/check_register.py with --rulebook-tag on the same rows/ with unedited outputs."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0010/L2-excl-unbounded",
@@ -278,7 +434,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0010.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 259200,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0011/ALIGN-0005",
@@ -297,7 +466,20 @@
       "read": "rows/ROW-2026-0011.json",
       "residual_code": null,
       "first_close": true,
-      "eta_minutes": 1
+      "eta_minutes": 1,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": 1
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite text-alignment checker/align_0005.py with pinned checks."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0012/T3-hunt-P12",
@@ -314,7 +496,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0012.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 1800,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite trace-defect locator checker/hunt_p12.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0013/T3-hunt-P13",
@@ -331,7 +526,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0013.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 900,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite defect hunt checker/hunt_p13.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0014/META-L0",
@@ -348,7 +556,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0014.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite anchor verifier checker/verify_anchors.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0015/L2-excl-rigidity",
@@ -368,7 +589,20 @@
         "expected_output"
       ],
       "read": "rows/ROW-2026-0015.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 172800,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0016/ALIGN-0001",
@@ -385,7 +619,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0016.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 3600,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite text-alignment checker/align_0001.py with pinned checks."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0017/T3-hunt-P17",
@@ -402,7 +649,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0017.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 900,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite defect hunt checker/hunt_p17.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0018/closed",
@@ -416,7 +676,20 @@
       "missing": [],
       "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0018.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0019/DERIVED-01",
@@ -438,7 +711,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0019.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0020/DERIVED-01",
@@ -460,7 +746,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0020.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0021/DERIVED-01",
@@ -482,7 +781,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0021.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0022/DERIVED-01",
@@ -504,7 +816,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0022.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0023/DERIVED-01",
@@ -526,7 +851,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0023.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0024/DERIVED-01",
@@ -548,7 +886,20 @@
       "missing": [],
       "surface": "task",
       "read": "rows/ROW-2026-0024.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; declared harness tools/refute.py with pinned expected output."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0025/DERIVED-01",
@@ -573,7 +924,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0025.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0026/DERIVED-01",
@@ -599,7 +963,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0026.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0027/DERIVED-01",
@@ -621,7 +998,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0027.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0028/DERIVED-01",
@@ -643,7 +1033,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0028.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0029/DERIVED-01",
@@ -668,7 +1071,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0029.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0030/DERIVED-01",
@@ -690,7 +1106,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0030.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0031/DERIVED-01",
@@ -716,7 +1145,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0031.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0032/DERIVED-01",
@@ -738,7 +1180,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0032.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0034/DERIVED-01",
@@ -760,7 +1215,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0034.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0035/DERIVED-01",
@@ -782,7 +1250,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0035.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0036/DERIVED-01",
@@ -804,7 +1285,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0036.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0037/DERIVED-01",
@@ -830,7 +1324,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0037.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0038/DERIVED-01",
@@ -852,7 +1359,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0038.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0039/DERIVED-01",
@@ -874,7 +1394,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0039.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0040/DERIVED-01",
@@ -896,7 +1429,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0040.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0041/DERIVED-01",
@@ -918,7 +1464,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0041.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0043/DERIVED-01",
@@ -944,7 +1503,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0043.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0044/DERIVED-01",
@@ -966,7 +1538,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0044.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0045/DERIVED-01",
@@ -992,7 +1577,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0045.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0046/DERIVED-01",
@@ -1014,7 +1612,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0046.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0047/DERIVED-01",
@@ -1036,7 +1647,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0047.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0048/DERIVED-01",
@@ -1058,7 +1682,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0048.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0049/DERIVED-01",
@@ -1084,7 +1721,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0049.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0050/DERIVED-01",
@@ -1106,7 +1756,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0050.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0051/DERIVED-01",
@@ -1128,7 +1791,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0051.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0052/DERIVED-01",
@@ -1150,7 +1826,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0052.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0053/DERIVED-01",
@@ -1176,7 +1865,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0053.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0054/DERIVED-01",
@@ -1198,7 +1900,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0054.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0090/DERIVED-01",
@@ -1224,7 +1939,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0090.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0091/DERIVED-01",
@@ -1246,7 +1974,20 @@
       "missing": [],
       "surface": "task",
       "read": "rows/ROW-2026-0091.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; declared harness tools/refute.py with pinned expected output."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0092/DERIVED-01",
@@ -1272,7 +2013,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0092.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0093/DERIVED-01",
@@ -1298,7 +2052,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0093.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0094/DERIVED-01",
@@ -1324,7 +2091,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0094.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0095/DERIVED-01",
@@ -1350,7 +2130,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0095.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0096/DERIVED-01",
@@ -1376,7 +2169,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0096.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0097/DERIVED-01",
@@ -1402,7 +2208,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0097.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0098/DERIVED-01",
@@ -1428,7 +2247,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0098.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0099/DERIVED-01",
@@ -1454,7 +2286,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0099.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0100/DERIVED-01",
@@ -1480,7 +2325,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0100.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0101/DERIVED-01",
@@ -1506,7 +2364,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0101.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0102/DERIVED-01",
@@ -1532,7 +2403,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0102.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0103/DERIVED-01",
@@ -1558,7 +2442,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0103.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0104/DERIVED-01",
@@ -1580,7 +2477,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0104.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0105/DERIVED-01",
@@ -1606,7 +2516,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0105.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0106/DERIVED-01",
@@ -1632,7 +2555,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0106.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0107/DERIVED-01",
@@ -1658,7 +2594,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0107.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0108/DERIVED-01",
@@ -1680,7 +2629,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0108.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0109/DERIVED-01",
@@ -1702,7 +2664,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0109.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0110/DERIVED-01",
@@ -1728,7 +2703,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0110.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0111/DERIVED-01",
@@ -1750,7 +2738,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0111.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0112/DERIVED-01",
@@ -1772,7 +2773,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0112.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0113/DERIVED-01",
@@ -1794,7 +2808,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0113.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0114/DERIVED-01",
@@ -1816,7 +2843,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0114.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0115/DERIVED-01",
@@ -1838,7 +2878,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0115.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0116/DERIVED-01",
@@ -1864,7 +2917,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0116.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0117/DERIVED-01",
@@ -1886,7 +2952,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0117.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0118/DERIVED-01",
@@ -1908,7 +2987,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0118.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0119/DERIVED-01",
@@ -1930,7 +3022,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0119.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0120/DERIVED-01",
@@ -1952,7 +3057,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0120.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0121/DERIVED-01",
@@ -1974,7 +3092,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0121.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0122/DERIVED-01",
@@ -1996,7 +3127,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0122.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0123/DERIVED-01",
@@ -2018,7 +3162,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0123.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0124/DERIVED-01",
@@ -2040,7 +3197,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0124.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0125/DERIVED-01",
@@ -2062,7 +3232,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0125.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0126/DERIVED-01",
@@ -2084,7 +3267,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0126.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0127/DERIVED-01",
@@ -2110,7 +3306,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0127.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0128/DERIVED-01",
@@ -2132,7 +3341,20 @@
       "missing": [],
       "surface": "task",
       "read": "rows/ROW-2026-0128.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; declared harness tools/refute.py with pinned expected output."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0129/DERIVED-01",
@@ -2154,7 +3376,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0129.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0130/closed",
@@ -2168,7 +3403,20 @@
       "missing": [],
       "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0130.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0131/closed",
@@ -2182,7 +3430,20 @@
       "missing": [],
       "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0131.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0132/Pi-witness-jacobian",
@@ -2201,7 +3462,20 @@
       "read": "rows/ROW-2026-0132.json",
       "residual_code": null,
       "first_close": true,
-      "eta_minutes": 1
+      "eta_minutes": 1,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": 300,
+        "eta_minutes": 1
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; pinned finite witness checker checker/exhaustive_0132.py (symbolic/double arithmetic verification)."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0133/DERIVED-01",
@@ -2223,7 +3497,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0133.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0134/DERIVED-01",
@@ -2245,7 +3532,20 @@
       "missing": [],
       "surface": "task",
       "read": "rows/ROW-2026-0134.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; declared harness tools/refute.py with pinned expected output."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0135/DERIVED-01",
@@ -2270,7 +3570,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0135.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0136/DERIVED-01",
@@ -2292,7 +3605,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0136.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0137/DERIVED-01",
@@ -2314,7 +3640,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0137.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0138/DERIVED-01",
@@ -2336,7 +3675,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0138.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0139/DERIVED-01",
@@ -2361,7 +3713,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0139.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0140/DERIVED-01",
@@ -2383,7 +3748,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0140.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0141/DERIVED-01",
@@ -2405,7 +3783,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0141.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0142/DERIVED-01",
@@ -2427,7 +3818,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0142.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0143/DERIVED-01",
@@ -2449,7 +3853,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0143.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0144/DERIVED-01",
@@ -2471,7 +3888,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0144.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0145/DERIVED-01",
@@ -2493,7 +3923,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0145.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0146/DERIVED-01",
@@ -2515,7 +3958,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0146.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0147/DERIVED-01",
@@ -2537,7 +3993,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0147.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0148/DERIVED-01",
@@ -2559,7 +4028,20 @@
       "missing": [],
       "surface": "task",
       "read": "rows/ROW-2026-0148.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; declared harness tools/refute.py with pinned expected output."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0149/DERIVED-01",
@@ -2584,7 +4066,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0149.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0150/DERIVED-01",
@@ -2606,7 +4101,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0150.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0151/DERIVED-01",
@@ -2628,7 +4136,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0151.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0152/DERIVED-01",
@@ -2650,7 +4171,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0152.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0153/DERIVED-01",
@@ -2672,7 +4206,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0153.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0154/DERIVED-01",
@@ -2694,7 +4241,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0154.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0155/DERIVED-01",
@@ -2716,7 +4276,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0155.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0156/DERIVED-01",
@@ -2738,7 +4311,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0156.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0157/DERIVED-01",
@@ -2760,7 +4346,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0157.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0158/DERIVED-01",
@@ -2782,7 +4381,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0158.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0159/DERIVED-01",
@@ -2804,7 +4416,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0159.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0160/DERIVED-01",
@@ -2826,7 +4451,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0160.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0161/DERIVED-01",
@@ -2852,7 +4490,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0161.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0162/DERIVED-01",
@@ -2874,7 +4525,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0162.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0163/DERIVED-01",
@@ -2896,7 +4560,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0163.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0164/DERIVED-01",
@@ -2918,7 +4595,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0164.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0165/DERIVED-01",
@@ -2940,7 +4630,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0165.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0166/DERIVED-01",
@@ -2962,7 +4665,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0166.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0167/DERIVED-01",
@@ -2984,7 +4700,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0167.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0168/DERIVED-01",
@@ -3006,7 +4735,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0168.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0169/DERIVED-01",
@@ -3028,7 +4770,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0169.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0170/DERIVED-01",
@@ -3050,7 +4805,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0170.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0171/DERIVED-01",
@@ -3072,7 +4840,20 @@
       "missing": [],
       "surface": "judgement",
       "read": "rows/ROW-2026-0171.json",
-      "residual_code": "J_LAYER"
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0172/DERIVED-01",
@@ -3098,7 +4879,20 @@
       ],
       "surface": "task",
       "read": "rows/ROW-2026-0172.json",
-      "residual_code": "DERIVED_DRAFT"
+      "residual_code": "DERIVED_DRAFT",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0173/prose",
@@ -3116,7 +4910,20 @@
       "surface": "task",
       "refutation_shape": "a closed form that reproduces 14/122/4960 and 8/90/4542 exactly and predicts the next term; or an exact recount disagreeing with any printed count on the stated convention",
       "read": "rows/ROW-2026-0173.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0174/prose",
@@ -3134,7 +4941,20 @@
       "surface": "task",
       "refutation_shape": "a registered family whose minimal register size exceeds 1/eps* while the theorem's antecedent holds; or a family whose minimal size is not attained",
       "read": "rows/ROW-2026-0174.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0175/prose",
@@ -3152,7 +4972,20 @@
       "surface": "task",
       "refutation_shape": "a chain of 3, 4 or 5 courts whose measured whole-chain false acceptance exceeds the claimed bound; or a proof that no bound exists on the stated model class",
       "read": "rows/ROW-2026-0175.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0176/prose",
@@ -3170,7 +5003,20 @@
       "surface": "task",
       "refutation_shape": "a dimension-2 monotone system with two coexisting thresholds at one parameter point; or a classification theorem covering dimension >= 2",
       "read": "rows/ROW-2026-0176.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0177/prose",
@@ -3188,7 +5034,20 @@
       "surface": "task",
       "refutation_shape": "a legal compression family driving the residual to zero (no-go); or an explicit positive lower bound as a function of compression depth",
       "read": "rows/ROW-2026-0177.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0178/prose",
@@ -3206,7 +5065,20 @@
       "surface": "task",
       "refutation_shape": "a restricted class with a strictly smaller equivalent decision datum plus its decision procedure; or a proof that none exists inside the classes Thm 9.1 covers",
       "read": "rows/ROW-2026-0178.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0179/prose",
@@ -3224,7 +5096,20 @@
       "surface": "task",
       "refutation_shape": "a registered payoff family with no threshold (pass rate non-monotone in the mutation fraction); or a threshold table whose one-actor limit disagrees with K2's theta*",
       "read": "rows/ROW-2026-0179.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0180/prose",
@@ -3242,7 +5127,20 @@
       "surface": "task",
       "refutation_shape": "a general easy set whose reachable mass cannot be reproduced on the registered n = 3, 4, 5 fixtures, or a proof that no closed form is reachable at desktop scale",
       "read": "rows/ROW-2026-0180.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0181/prose",
@@ -3260,7 +5158,20 @@
       "surface": "task",
       "refutation_shape": "a family where indication degree and mass decouple against every proposed rule, showing no characterization holds on the model class",
       "read": "rows/ROW-2026-0181.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0182/prose",
@@ -3278,7 +5189,20 @@
       "surface": "task",
       "refutation_shape": "an instance inside the stated sufficient class that fails the bound, or proof that only the sufficient class is attainable",
       "read": "rows/ROW-2026-0182.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0183/prose",
@@ -3296,7 +5220,20 @@
       "surface": "task",
       "refutation_shape": "a zero set with two normal forms that cannot be reconciled, showing pseudo-products cannot be eliminated under the proposed order",
       "read": "rows/ROW-2026-0183.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0184/prose",
@@ -3314,7 +5251,20 @@
       "surface": "task",
       "refutation_shape": "a partition the criterion calls lossless with positive leakage, or a lossless partition whose cross block must be zero under the criterion",
       "read": "rows/ROW-2026-0184.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0185/prose",
@@ -3332,7 +5282,20 @@
       "surface": "task",
       "refutation_shape": "a network where the proposed existence condition and the existence of Impl disagree, with the graph attached",
       "read": "rows/ROW-2026-0185.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0186/prose",
@@ -3350,7 +5313,20 @@
       "surface": "task",
       "refutation_shape": "a residue whose reduced homology is nontrivial while global homology does not change, or vice versa, killing the criterion",
       "read": "rows/ROW-2026-0186.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0187/prose",
@@ -3368,7 +5344,20 @@
       "surface": "task",
       "refutation_shape": "a scheme change that cannot be expressed as a natural transformation, or a naturality square that fails to commute on a registered block",
       "read": "rows/ROW-2026-0187.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0188/prose",
@@ -3386,7 +5375,20 @@
       "surface": "task",
       "refutation_shape": "a no-go showing the bias cannot be removed by multi-height extrapolation, or a corrected reading that disagrees with the registered fixtures",
       "read": "rows/ROW-2026-0188.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0189/prose",
@@ -3404,7 +5406,20 @@
       "surface": "task",
       "refutation_shape": "a constructive dependent pair, refuting the independence declaration, or a per-pair correlation test covering every pair",
       "read": "rows/ROW-2026-0189.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0190/prose",
@@ -3422,7 +5437,20 @@
       "surface": "task",
       "refutation_shape": "an axiom model satisfying both axioms while failing the closure clause, or a derivation that uses an unstated premise",
       "read": "rows/ROW-2026-0190.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0191/prose",
@@ -3440,7 +5468,20 @@
       "surface": "task",
       "refutation_shape": "an object satisfying the two conditions but lacking an Euler product, or satisfying S1/S3 without an explicit generator, proving the equivalence one-way",
       "read": "rows/ROW-2026-0191.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0192/prose",
@@ -3458,7 +5499,20 @@
       "surface": "task",
       "refutation_shape": "a window where the rate law fails after the registered parameters are fixed, refuting the asymptotic conjecture at that model point",
       "read": "rows/ROW-2026-0192.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0193/T1-recompute",
@@ -3475,7 +5529,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0193.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite exact recomputation checker/fibonacci_multiplicity_0193.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0194/T1-enumerate",
@@ -3492,7 +5559,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0194.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite exact enumeration checker/solution_families_c1_0194.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0195/T1-enumerate",
@@ -3509,7 +5589,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0195.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite exact enumeration checker/window_variants_c2_0195.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0196/T1-recompute",
@@ -3531,7 +5624,20 @@
         "no expected s1 bound is stated as a number in the volume"
       ],
       "read": "rows/ROW-2026-0196.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 5: MATERIAL_DEBT; card marks Currently decidable; the pass criterion is a finite rank scan (first s1 with three consecutive equal ranks) with cost bound O(Nd^3). Missing Table 4.1 constants are data debt, not a noncomputable decision."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0197/T1-table",
@@ -3553,7 +5659,20 @@
         "the link class per table not enumerated"
       ],
       "read": "rows/ROW-2026-0197.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: MATERIAL_DEBT; card marks Currently decidable; finite character tables of three groups plus recomputation of library/extrema (symbolic finite check)."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0198/T1-search",
@@ -3575,7 +5694,20 @@
         "the search box (order, dimension) is not bounded numerically"
       ],
       "read": "rows/ROW-2026-0198.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: MATERIAL_DEBT; card marks Currently decidable via direct search over a finite bounded-order, bounded-dimension space; exhaustion argument closes the domain."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0199/T1-reprove",
@@ -3597,7 +5729,20 @@
         "no worked case exists in the series"
       ],
       "read": "rows/ROW-2026-0199.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0200/T1-recompute",
@@ -3619,7 +5764,20 @@
         "the background manifold in the flux case is not pinned"
       ],
       "read": "rows/ROW-2026-0200.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0201/T1-construct",
@@ -3641,7 +5799,20 @@
         "no worked example in the series"
       ],
       "read": "rows/ROW-2026-0201.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0202/T1-recompute",
@@ -3663,7 +5834,20 @@
         "the 2875 figure enters the volume as a citation"
       ],
       "read": "rows/ROW-2026-0202.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: MATERIAL_DEBT; card marks Currently decidable; finite recomputation of the recorded integer 2875 from the primary table with the DT/GW convention checked and named."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0203/T1-classify",
@@ -3685,7 +5869,20 @@
         "the volume registers the item without a route"
       ],
       "read": "rows/ROW-2026-0203.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0204/T1-flow",
@@ -3707,7 +5904,20 @@
         "singularity formation is not excluded in the volume"
       ],
       "read": "rows/ROW-2026-0204.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0205/T1-construct",
@@ -3729,7 +5939,20 @@
         "no family with the registered torsion growth is known"
       ],
       "read": "rows/ROW-2026-0205.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0206/T1-construct",
@@ -3751,7 +5974,20 @@
         "no Betti-bounded example is constructed"
       ],
       "read": "rows/ROW-2026-0206.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0207/T1-prove",
@@ -3773,7 +6009,20 @@
         "the rank r >= 2 equivalence is open on one side"
       ],
       "read": "rows/ROW-2026-0207.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0209/T1-search",
@@ -3795,7 +6044,20 @@
         "no search over small r is registered"
       ],
       "read": "rows/ROW-2026-0209.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0211/T1-recompute",
@@ -3817,7 +6079,20 @@
         "the restart rule is stated but no family is registered"
       ],
       "read": "rows/ROW-2026-0211.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0212/T1-construct",
@@ -3839,7 +6114,20 @@
         "in two dimensions the window is a polytopal region with no registered example"
       ],
       "read": "rows/ROW-2026-0212.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0214/A1-artifact",
@@ -3859,7 +6147,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0214.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0215/A1-artifact",
@@ -3879,7 +6180,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0215.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0216/A1-artifact",
@@ -3899,7 +6213,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0216.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0217/A1-artifact",
@@ -3919,7 +6246,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0217.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: ARTIFACT_OPEN; card marks Currently decidable; one specific singularity, index integer computed by two finite routes and compared term by term."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0218/A1-artifact",
@@ -3939,7 +6279,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0218.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0219/A1-artifact",
@@ -3959,7 +6312,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0219.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: ARTIFACT_OPEN; card marks Currently decidable; fixed-topology family: local dimension and branch count computed and compared with the deformation-theory prediction."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0220/A1-artifact",
@@ -3979,7 +6345,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0220.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: ARTIFACT_OPEN; card marks Currently decidable; row-by-row replay of the A2 classification table against the primary source."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0221/A1-artifact",
@@ -3999,7 +6378,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0221.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: ARTIFACT_OPEN; card marks Currently decidable; finite sign-tracked recomputation of the phase identity with orientation convention written down."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0222/A1-artifact",
@@ -4019,7 +6411,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0222.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: ARTIFACT_OPEN; card marks Currently decidable; static check rerun on a clean clone with the finite window and O(n^2) bound recomputed."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0223/A1-artifact",
@@ -4039,7 +6444,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0223.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 3: ARTIFACT_OPEN; card marks Currently decidable within the fixed census window of published compact G2 constructions; census table replayed with a primary locator per row."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0224/A1-artifact",
@@ -4059,7 +6477,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0224.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0225/A1-artifact",
@@ -4079,7 +6510,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0225.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 11: ARTIFACT_OPEN; Bounded attack card: state the ledger C2 counting conflict and check per object whether the singularity count and algebraic count count the same object; finite per-object verdict."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0226/A1-artifact",
@@ -4099,7 +6543,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0226.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 11: ARTIFACT_OPEN; Bounded attack card: test the monoid homomorphism explicitly on one family (card states one family is enough for a verdict); finite family check."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0227/A1-artifact",
@@ -4119,7 +6576,20 @@
       "state": "JUDGEMENT",
       "missing": [],
       "read": "rows/ROW-2026-0227.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0228/A1-artifact",
@@ -4139,7 +6609,20 @@
       "state": "JUDGEMENT",
       "missing": [],
       "read": "rows/ROW-2026-0228.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0229/A1-artifact",
@@ -4159,7 +6642,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0229.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0230/A1-artifact",
@@ -4179,7 +6675,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0230.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0231/A1-artifact",
@@ -4199,7 +6708,20 @@
       "state": "JUDGEMENT",
       "missing": [],
       "read": "rows/ROW-2026-0231.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0232/A1-artifact",
@@ -4219,7 +6741,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0232.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0233/A1-artifact",
@@ -4239,7 +6774,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0233.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0234/A1-artifact",
@@ -4259,7 +6807,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0234.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0235/A1-artifact",
@@ -4279,7 +6840,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0235.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0236/A1-artifact",
@@ -4299,7 +6873,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0236.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0237/A1-artifact",
@@ -4319,7 +6906,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0237.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0238/A1-artifact",
@@ -4339,7 +6939,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0238.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "pi",
+        "based_on": "Batch 4: ARTIFACT_OPEN; card statement explicitly declares Certificate class Pi (D1 conditional)."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0239/A1-artifact",
@@ -4359,7 +6972,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0239.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "pi",
+        "based_on": "Batch 4: ARTIFACT_OPEN; card statement explicitly declares Certificate class Pi (D0)."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0240/A1-artifact",
@@ -4379,7 +7005,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0240.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0241/A1-artifact",
@@ -4399,7 +7038,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0241.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "pi",
+        "based_on": "Batch 4: ARTIFACT_OPEN; card statement explicitly declares Certificate class Pi."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0242/A1-artifact",
@@ -4419,7 +7071,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0242.json",
-      "residual_code": "NO_DEFINITION"
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "pi",
+        "based_on": "Batch 4: ARTIFACT_OPEN; card statement explicitly declares the vanishing criterion is a Π₂ condition in first-order arithmetic; Certificate class Pi."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0243/A1-artifact",
@@ -4439,7 +7104,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0243.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0243/T1-enumerate",
@@ -4456,7 +7134,20 @@
       "state": "ADMISSIBLE",
       "missing": null,
       "read": "rows/ROW-2026-0243.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 1: ADMISSIBLE; finite exhaustive lattice computation checker/noncommuting_loss_0243.py."
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0244/A1-artifact",
@@ -4476,7 +7167,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0244.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0245/A1-artifact",
@@ -4496,7 +7200,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0245.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0246/A1-artifact",
@@ -4516,7 +7233,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0246.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0247/A1-artifact",
@@ -4536,7 +7266,20 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0247.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "ROW-2026-0248/A1-artifact",
@@ -4556,8 +7299,384 @@
       "state": "ARTIFACT_OPEN",
       "missing": [],
       "read": "rows/ROW-2026-0248.json",
-      "residual_code": null
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 5: ARTIFACT_OPEN; finite family of monotone contracting operators on finite lattices; asynchronous endpoint relation over a finite state space is decidable by finite-state model checking."
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0249/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0249",
+      "title": "A2 的三个接口（O 识别 oracle、带邻接表的 M、带区间承诺的 M+）在平均情形下的紧确查询复杂度分别是多少？原文只确定了最坏情形下的紧值 Θ(√N)、Θ(N)、Θ(log N)。",
+      "statement_en": "What are the average-case tight values of the three interfaces? The paper determines the worst-case tight values Θ(√N), Θ(N), Θ(log N), but leaves the average-case values as problem F1.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof determining the average-case tight query complexity of each of the three interfaces O, M and M+ under the paper's stated input model, or an explicit input-family witness showing a claimed average-case bound fails; acceptance checks that all three interfaces are covered in the same query model as the paper.",
+      "acceptance_sha256": "2465b78e41eb7bb427e44090aee1a1d79968c56465631167027948dacdcf56a4",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0249.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0250/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0250",
+      "title": "在有界参数解析函数族内，从有限观测识别参数（或指数）的最优方案是什么？这一问是原文 §5.6 的开放一半（F2）。",
+      "statement_en": "What is the optimal identification scheme from finite observation inside a bounded-parameter analytic family? This is the open half of Section 5.6 (F2).",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of the optimal identification scheme from finite observation inside a bounded-parameter analytic family, with matching upper and lower bounds on the observation budget, or an explicit bounded-parameter analytic family and finite observation witness on which the proposed scheme fails to identify the parameter; acceptance checks the exact bounded-parameter family and observation window.",
+      "acceptance_sha256": "1b60c7040bc0e3f60f205018eba1563db1fe4df74bdecbe4a2dc033518f5b8c8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0250.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0251/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0251",
+      "title": "若查询类型为不指定方向的区间交（interval intersection，不使用前缀/后缀方向），接口 M+ 的紧值是否仍为 Θ(log N)？这是原文 §4.4 简化掉的查询类型的补问题（F3）。",
+      "statement_en": "If the query type is interval intersection without a specified side, is the tight value of M+ still Θ(log N)? This is the natural complement of the query type simplified away in Section 4.4 (F3).",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that the tight value of M+ with interval-intersection queries is Θ(log N), or a proof that it differs, with matching upper and lower bounds for the stated interval-intersection query model; acceptance checks both query directions and the interval promise.",
+      "acceptance_sha256": "bbda9daf0911c3400c55752ff1c2b583b1b9d08b7bc9b315a18ace2c4d862dd4",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0251.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0252/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0252",
+      "title": "把界中的总量 N 替换为尾项数需要尾计数（tail count）；尾计数的明确公式或可计算界是什么？",
+      "statement_en": "Replacing N in the bound by the number of tail terms requires a tail count; what is the explicit tail count (or a proved bound for it)?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit tail count for the truncated modular S-matrix data (or a proved formula/bound for the number of tail terms), together with the resulting replacement of N in the stated bound; acceptance verifies the count against the paper's S-matrix definitions and reproduces any numerical substitution.",
+      "acceptance_sha256": "a6b9ab682823f511cbdfa789020feae5d68b1b02636b84ab0c52b3fcbcc35208",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0252.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 11: ARTIFACT_OPEN; card asks for an explicit tail count or a computable bound/formula for the number of tail terms and the resulting H2 bound."
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0253/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0253",
+      "title": "用谱间距得到因子 (1 − e^{−κδ})^{-1} 需要等距或近等距谱；哪些谱或模型满足该条件，界中的常数如何随谱间距显式变化？",
+      "statement_en": "Using the spectral spacing to gain a factor (1 − e^{−κδ})^{-1} requires an equidistant or nearly equidistant spectrum; which spectra or models satisfy this condition?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that the modular S-matrix spectrum is equidistant or nearly equidistant for a specified family (or an explicit counterexample spectrum), together with the resulting (1 − e^{−κδ})^{-1} factor analysis; acceptance checks the spectrum condition and the κ, δ definitions.",
+      "acceptance_sha256": "ddc2179db89b7db540dd75795bd1114a5179d2431f98ab88081dca581520fc5a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0253.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0254/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0254",
+      "title": "一般 Wess–Zumino–Witten 模型的 κ 显式值需要逐模型计算；能否给出一个具体模型的 κ 显式值或公式？",
+      "statement_en": "The explicit value of κ for a general Wess–Zumino–Witten model requires a model-by-model computation; what is the explicit value or formula for a named model?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit value or formula for κ for a specified general Wess–Zumino–Witten model, derived from its modular S-matrix data, and a reproducible check on at least one named model; acceptance verifies the model's level/central-charge data and the exact formula for κ.",
+      "acceptance_sha256": "10bc76746cc21b4939c0519c8e019a359f6d4b0f0aa2a2e5f6a82f1a8dcfac3f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0254.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 5: ARTIFACT_OPEN; explicit kappa value or formula for a named general Wess-Zumino-Witten model is a finite calculation from its modular S-matrix data."
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0255/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0255",
+      "title": "族情形下 Δ*(n, ε) 的渐近需要 S_{00}^{(n)} 的显式公式；该渐近公式或匹配上下界是什么？",
+      "statement_en": "The asymptotics of Δ*(n, ε) in the family case requires an explicit formula for S_{00}^{(n)}; what is the resulting asymptotic formula or matching bounds?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit formula for S_{00}^{(n)} and the resulting asymptotic expansion of Δ*(n, ε) in the family case, or a matching upper and lower bound; acceptance verifies the formula against the paper's S-matrix conventions and the ε, n limits.",
+      "acceptance_sha256": "3b183b5a5279dbf78693b7acdc0b4f87d62b5ecfd7b8b6b3dbacbbd684720915",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0255.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0256/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0256",
+      "title": "在 d ≥ 4、B = 1 时，子集和分离族的可达到最大规模是多少？原文未做枚举，d = 4 已有 80 个非零向量。",
+      "statement_en": "What is the attainable maximum number of subset-sum-separated vectors at d ≥ 4 and B = 1? The paper has not enumerated it; the d = 4 case already has 80 non-zero vectors.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact value or proved tight bound for the maximum number of subset-sum-separated vectors at d ≥ 4, B = 1, with a reproducible exhaustive search or SAT/ILP certificate for a specified range, or a general proof; acceptance checks the enumeration covers the claimed range and the separation predicate.",
+      "acceptance_sha256": "d8d4060f66146f58e499ad98fcb48a8efaf1b20ce788ac8ab7895988ee2aa849",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0256.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "computable",
+        "based_on": "Batch 11: ARTIFACT_OPEN; card asks for the maximum subset-sum-separated family at d>=4, B=1, starting with d=4 and requiring a reproducible certificate; finite enumeration certificate."
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0257/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0257",
+      "title": "超出一个盒计数的分离充分条件：能否利用被盒计数丢弃的结构信息给出更强的分离判据或上界改进？",
+      "statement_en": "What sufficient condition for subset-sum separation goes beyond the box count by using the structural information that the box count discards, and what refinement does it give?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A sufficient condition for subset-sum separation that uses structural information beyond coordinate box bounds, with a proof that the condition is sufficient and an explicit example where the box count is strictly weaker; acceptance verifies both the proof and the example.",
+      "acceptance_sha256": "116bf3e0d88d62e02add5c966eb48949137412bf0c3ac348d89a79b7f7d8c044",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0257.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0258/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0258",
+      "title": "比 h_K ≤ Σ_{m≤x} d(m) 更紧的类数界：能否用更深的解析或几何工具改进显式类数上界？",
+      "statement_en": "Can the explicit class-number bound h_K ≤ Σ_{m≤x} d(m) be sharpened with deeper analytic or geometric tools?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved explicit class-number bound sharper than Σ_{m≤x} d(m), together with the range of discriminants or fields and the analytic or geometric input used; acceptance checks the bound is explicit, substituted into at least one test value, and genuinely sharpens the divisor-sum bound.",
+      "acceptance_sha256": "90d37eddf65550a23d1384b718de02988fa83fdbb25a6db83abc51caba8c1802",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0258.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0259/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0259",
+      "title": "三种容量通道（算术类数、线性可分计数、组合子集和盒计数）是否有共同抽象，例如范畴化表述？原文未尝试。",
+      "statement_en": "Is there a common abstraction of the arithmetic, linear and combinatorial capacity channels (for example a categorical formulation)? The paper does not attempt it.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A formal common abstraction (for example a categorical or algebraic structure) into which the arithmetic, linear and combinatorial capacity channels each map, with the three bounds recovered as instances; acceptance checks the functor/mapping on all three channels and exact recovery of their stated bounds.",
+      "acceptance_sha256": "3fc7a48645c8da0e18b518bdab226b2a9ad60c110b0ee0a15fd1442e878613c2",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0259.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 212
+  "count": 223
 }

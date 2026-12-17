@@ -34,7 +34,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0001.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0002/verdict",
@@ -68,7 +81,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0002.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0003/verdict",
@@ -102,7 +128,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0003.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0004/verdict",
@@ -136,7 +175,20 @@
         "post-hoc window switch discovered => REVERSAL"
       ],
       "read": "rows/FAL-0004.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0005/verdict",
@@ -170,7 +222,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0005.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0006/verdict",
@@ -204,7 +269,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0006.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0007/verdict",
@@ -238,7 +316,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0007.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0008/verdict",
@@ -272,7 +363,20 @@
         "source withdrawal or post-hoc window switch => REVERSAL"
       ],
       "read": "rows/FAL-0008.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0009/verdict",
@@ -306,7 +410,20 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0009.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0010/verdict",
@@ -340,7 +457,20 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0010.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0011/verdict",
@@ -374,7 +504,20 @@
         "source withdrawal or a window chosen after data => REVERSAL"
       ],
       "read": "rows/FAL-0011.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0012/verdict",
@@ -408,7 +551,20 @@
         "rule R9 rewritten or the window moved after data => REVERSAL"
       ],
       "read": "rows/FAL-0012.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     },
     {
       "card_id": "FAL-0013/verdict",
@@ -442,7 +598,20 @@
         "the criterion rewritten after data => REVERSAL"
       ],
       "read": "rows/FAL-0013.json",
-      "residual_code": "NO_DATA"
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
   "count": 13
