@@ -3,32 +3,17 @@
   "entry_ladder": [],
   "cards": [
     {
-      "card_id": "PHY-0001/measure",
+      "card_id": "PHY-0001/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0001",
       "title": "Fano direction asymmetry on a frozen Bernoulli sample family",
       "statement_en": "For U uniform on {0,1}^n and candidate C a deterministic function of U with anchor error rate p on a frozen window, the Fano-type lower bound I(C;U) >= 1-h2(p) is symmetric under p -> 1-p; therefore the bound alone cannot distinguish agreement from reversal.",
-      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
-      "tolerance_band": "±1e-12 on the binary entropy evaluation (exact rational arithmetic)",
-      "direction_rule": "agreement = candidate equals reference within tolerance on frozen samples; p>1/2 counts as reversal, not agreement",
-      "cut_grid": "all binary strings of length n in {8,16,32}",
-      "backend": "python-exact-rational",
-      "n_supplied": 1,
-      "command": "python checker/test_fano_direction.py --pinned-env v01",
-      "expected_output": "OK fano-symmetry points=189 worst_abs_diff<=1e-12",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK fano-symmetry points",
-        "seconds": 0.5,
-        "trace_sha256": "ece3730714b8d68edd7b25dc80dae4a6df372a0d2531cc768e5d0b5e7cf24de0"
-      },
-      "refutation_shape": [
-        "a frozen sample of length n where the measured I(C;U) falls below 1-h2(p) outside the registered band => FALSIFIED",
-        "a source retraction of the symmetry claim in Judgment 0 4.4 => overturn via new certificate"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0001.json",
       "residual_code": null,
       "premise_account": {
@@ -46,32 +31,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0002/measure",
+      "card_id": "PHY-0002/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0002",
       "title": "Mixed-court admission predicate on a frozen finite sample grid",
       "statement_en": "A claim is admit-able to the mixed court iff its satisfaction condition was fixed before the observation window opened and the referred object was frozen within that window (Judgment 0 section 6 second point). On a frozen finite grid this predicate is machine-decidable.",
-      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
-      "tolerance_band": "exact equality on boolean predicate (no tolerance)",
-      "direction_rule": "agreement = predicate output equals registered label; no direction code needed for boolean",
-      "cut_grid": "64 enumerated grid instances with condition_time and window_open fields",
-      "backend": "python-exact-finite-grid",
-      "n_supplied": 1,
-      "command": "python checker/test_mixed_court_admission.py --pinned-env v01",
-      "expected_output": "OK mixed-court-admission instances=64 false_accept=0 false_reject=0",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK mixed-court-admission instances",
-        "seconds": 0.5,
-        "trace_sha256": "8fee7972405d6c092debfdcae0e9ef23fdb7f7dd5032683ff0303b14a8159498"
-      },
-      "refutation_shape": [
-        "a frozen grid instance admitted by the predicate whose condition was in fact fixed after the window opened => FALSIFIED",
-        "a source retraction of the section 6 two-condition admission rule => overturn via new certificate"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0002.json",
       "residual_code": null,
       "premise_account": {

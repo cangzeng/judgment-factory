@@ -1,35 +1,35 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-17T09:55:13+00:00",
+ "generated_at": "2026-12-18T02:50:19+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "8f4eb5402f444fb17afd2f1ddb56c528d633f98a",
-  "generated_at": "2026-12-17T06:45:41.644912+00:00",
+  "commit": "465220c0cb1a98abfca70197959f5cf91d088a54",
+  "generated_at": "2026-12-18T02:35:42.895998+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
  "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
  "counts": {
-  "cards": 250,
-  "ready_now": 7,
+  "cards": 243,
+  "ready_now": 4,
   "needs_registrar": 4,
   "known_drift": 0,
   "by_bucket": {
    "blocked": 1,
    "closed": 1,
    "gate_rejects": 139,
-   "lean_artifact": 94,
+   "lean_artifact": 93,
    "needs_registrar": 4,
-   "out_of_reach": 4,
-   "ready": 7
+   "out_of_reach": 1,
+   "ready": 4
   },
   "source_counts": {
-   "cards": 250,
-   "admissible": 16,
-   "admissible_strict": 4,
-   "admissible_weak": 12,
+   "cards": 243,
+   "admissible": 10,
+   "admissible_strict": 2,
+   "admissible_weak": 8,
    "material_debt": 137,
-   "artifact_open": 94,
+   "artifact_open": 93,
    "judgement": 3,
    "derived_draft_slots": 114,
    "external_cards": 51,
@@ -113,60 +113,6 @@
    "pinned_command": "python3 checker/hunt_p12.py",
    "expected_output": "DEFECT FOUND: interior value altered",
    "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0012.json"
-  },
-  {
-   "task_id": "ROW-2026-0011/ALIGN-0005",
-   "row_id": "ROW-2026-0011",
-   "slot_id": "ALIGN-0005",
-   "class": "L1",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 3600,
-   "effort_min": 60,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0005.py",
-   "expected_output": "RESULT: ALL CHECKS PASS",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0011.json"
-  },
-  {
-   "task_id": "ROW-2026-0014/META-L0",
-   "row_id": "ROW-2026-0014",
-   "slot_id": "META-L0",
-   "class": "L0",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 3600,
-   "effort_min": 60,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpus anchors.",
-   "pinned_command": "python3 checker/verify_anchors.py",
-   "expected_output": "RESULT: ALL ANCHORS PUBLIC",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0014.json"
-  },
-  {
-   "task_id": "ROW-2026-0016/ALIGN-0001",
-   "row_id": "ROW-2026-0016",
-   "slot_id": "ALIGN-0001",
-   "class": "L1",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 3600,
-   "effort_min": 60,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0001.py",
-   "expected_output": "RESULT: ALL CHECKS PASS",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0016.json"
   }
  ],
  "needs_registrar": [
@@ -396,86 +342,11 @@
    "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0012.json"
   },
   {
-   "task_id": "ROW-2026-0011/ALIGN-0005",
-   "row_id": "ROW-2026-0011",
-   "slot_id": "ALIGN-0005",
-   "class": "L1",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 3600,
-   "effort_min": 60,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0005.py",
-   "expected_output": "RESULT: ALL CHECKS PASS",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0011.json"
-  },
-  {
-   "task_id": "ROW-2026-0014/META-L0",
-   "row_id": "ROW-2026-0014",
-   "slot_id": "META-L0",
-   "class": "L0",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 3600,
-   "effort_min": 60,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpus anchors.",
-   "pinned_command": "python3 checker/verify_anchors.py",
-   "expected_output": "RESULT: ALL ANCHORS PUBLIC",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0014.json"
-  },
-  {
-   "task_id": "ROW-2026-0016/ALIGN-0001",
-   "row_id": "ROW-2026-0016",
-   "slot_id": "ALIGN-0001",
-   "class": "L1",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 3600,
-   "effort_min": 60,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-   "pinned_command": "python3 tools/fetch_corpus.py && python3 checker/align_0001.py",
-   "expected_output": "RESULT: ALL CHECKS PASS",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0016.json"
-  },
-  {
    "task_id": "ROW-2026-0193/T1-recompute",
    "bucket": "out_of_reach",
    "workable": false,
    "effort_min": 16666667,
    "state": "SUSPENDED"
-  },
-  {
-   "task_id": "ROW-2026-0194/T1-enumerate",
-   "bucket": "out_of_reach",
-   "workable": false,
-   "effort_min": 16666667,
-   "state": "SUSPENDED"
-  },
-  {
-   "task_id": "ROW-2026-0195/T1-enumerate",
-   "bucket": "out_of_reach",
-   "workable": false,
-   "effort_min": 16666667,
-   "state": "SUSPENDED"
-  },
-  {
-   "task_id": "ROW-2026-0243/T1-enumerate",
-   "bucket": "out_of_reach",
-   "workable": false,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
   },
   {
    "task_id": "ROW-2026-0019/DERIVED-01",
@@ -1640,20 +1511,6 @@
    "state": "ARTIFACT_OPEN"
   },
   {
-   "task_id": "ROW-2026-0243/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0244/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
    "task_id": "ROW-2026-0245/A1-artifact",
    "bucket": "lean_artifact",
    "workable": true,
@@ -1696,55 +1553,6 @@
    "state": "ARTIFACT_OPEN"
   },
   {
-   "task_id": "ROW-2026-0251/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0252/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0253/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0254/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0255/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0256/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0257/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
    "task_id": "ROW-2026-0258/A1-artifact",
    "bucket": "lean_artifact",
    "workable": true,
@@ -1753,6 +1561,62 @@
   },
   {
    "task_id": "ROW-2026-0259/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0260/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0261/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0262/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0263/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0265/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0266/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0267/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0268/A1-artifact",
    "bucket": "lean_artifact",
    "workable": true,
    "effort_min": 16666667,

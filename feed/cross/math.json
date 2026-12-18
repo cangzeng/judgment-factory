@@ -2,18 +2,6 @@
   "register": "math",
   "entry_ladder": [
     {
-      "card_id": "ROW-2026-0011/ALIGN-0005",
-      "row_id": "ROW-2026-0011",
-      "title": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-      "command": "python3 tools/fetch_corpus.py && python3 checker/align_0005.py",
-      "expected_output": "RESULT: ALL CHECKS PASS",
-      "eta_minutes": 1,
-      "measured": [
-        "0.28",
-        "0.26"
-      ]
-    },
-    {
       "card_id": "ROW-2026-0132/Pi-witness-jacobian",
       "row_id": "ROW-2026-0132",
       "title": "雅可比猜想（三维及以上）被宣称否证：Alpöge 于 2026-07-20 在社交媒体公布一个三次多项式映射，声称 det J 恒为 -2 且有纤维碰撞。登记处已独立复算该 witness（三条路线均通过：符号引擎、双数精确算术 14 点、x=0/y=0 两切片解析），但结论是否",
@@ -450,34 +438,33 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0011/ALIGN-0005",
+      "card_id": "ROW-2026-0011/prose",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0011",
       "title": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
       "statement_en": "Verify the English rendering of ROW-2026-0005 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-      "class": "",
-      "t_seconds": 3600,
-      "command": "python3 tools/fetch_corpus.py && python3 checker/align_0005.py",
-      "expected_output": "RESULT: ALL CHECKS PASS",
-      "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "structured protocol slot: present/missing is prose, no status field",
+        "pinned_command",
+        "expected_output"
+      ],
+      "surface": "task",
+      "refutation_shape": null,
       "read": "rows/ROW-2026-0011.json",
-      "residual_code": null,
-      "first_close": true,
-      "eta_minutes": 1,
+      "residual_code": "NO_HARNESS",
       "premise_account": {
         "tier": null,
         "closure_admissible": false
       },
       "length_account": {
-        "t_seconds": 3600,
-        "eta_minutes": 1
+        "t_seconds": null,
+        "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 1: ADMISSIBLE; finite text-alignment checker/align_0005.py with pinned checks."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
@@ -542,32 +529,33 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0014/META-L0",
+      "card_id": "ROW-2026-0014/prose",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0014",
       "title": "Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpus anchors.",
       "statement_en": "Upgrade the L0 anchors of the six legacy rows from machine-local paths to public commit-pinned corpus anchors.",
-      "class": "",
-      "t_seconds": 3600,
-      "command": "python3 checker/verify_anchors.py",
-      "expected_output": "RESULT: ALL ANCHORS PUBLIC",
-      "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "structured protocol slot: present/missing is prose, no status field",
+        "pinned_command",
+        "expected_output"
+      ],
+      "surface": "task",
+      "refutation_shape": null,
       "read": "rows/ROW-2026-0014.json",
-      "residual_code": null,
+      "residual_code": "NO_HARNESS",
       "premise_account": {
         "tier": null,
         "closure_admissible": false
       },
       "length_account": {
-        "t_seconds": 3600,
+        "t_seconds": null,
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 1: ADMISSIBLE; finite anchor verifier checker/verify_anchors.py."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
@@ -605,32 +593,33 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0016/ALIGN-0001",
+      "card_id": "ROW-2026-0016/prose",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0016",
       "title": "Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
       "statement_en": "Verify the English rendering of ROW-2026-0001 against its verbatim Chinese anchor and exclude two most plausible mistranslations.",
-      "class": "",
-      "t_seconds": 3600,
-      "command": "python3 tools/fetch_corpus.py && python3 checker/align_0001.py",
-      "expected_output": "RESULT: ALL CHECKS PASS",
-      "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "structured protocol slot: present/missing is prose, no status field",
+        "pinned_command",
+        "expected_output"
+      ],
+      "surface": "task",
+      "refutation_shape": null,
       "read": "rows/ROW-2026-0016.json",
-      "residual_code": null,
+      "residual_code": "NO_HARNESS",
       "premise_account": {
         "tier": null,
         "closure_admissible": false
       },
       "length_account": {
-        "t_seconds": 3600,
+        "t_seconds": null,
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 1: ADMISSIBLE; finite text-alignment checker/align_0001.py with pinned checks."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
@@ -5545,19 +5534,16 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0194/T1-enumerate",
+      "card_id": "ROW-2026-0194/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0194",
-      "title": "AS-06 Fifty solution families of the balance system：- Source: volume E §2.2, Record C1 (equations (r + N)b2 = N b3 and b2 + b3 = 98, ranges ",
-      "statement_en": "- Source: volume E §2.2, Record C1 (equations (r + N)b2 = N b3 and b2 + b3 = 98, ranges r, N ∈ [1, 30], b2 and b3 positive integers). - Currently decidable: exhaustive enumeration with counting after a divisibility test; the raw output recorded in the volume is fifty solution families. - Receipt: independent exact-integer enumeration; report the count and the full solution list (b2, b3, r, N) as a table. Divisibility test in integers, never in floats. - Certificate class: Sigma. - Failure branch pays: any count other than 50 refutes the record as printed; a count of 50 with a different solutio",
-      "class": "S",
-      "t_seconds": null,
-      "command": "python3 checker/solution_families_c1_0194.py",
-      "expected_output": "C1_COUNT=50",
-      "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "title": "AS-06",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
+      "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0194.json",
       "residual_code": null,
       "premise_account": {
@@ -5569,25 +5555,22 @@
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 1: ADMISSIBLE; finite exact enumeration checker/solution_families_c1_0194.py."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0195/T1-enumerate",
+      "card_id": "ROW-2026-0195/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0195",
-      "title": "AS-07 Provenance of the count \"seventy-three\"：- Source: volume E §2.2, Record C2 (same equations, five window variants: degenerate b2 = 0 ad",
-      "statement_en": "- Source: volume E §2.2, Record C2 (same equations, five window variants: degenerate b2 = 0 admitted; r, N ∈ [1, 35]; r, N ∈ [1, 40]; r ∈ [1, 30], N ∈ [1, 73]; r ∈ [1, 73], N ∈ [1, 30]). - Currently decidable: the counts recorded in the volume for those five variants are, in order, 50, 60, 78, 82, 96, and none of them equals 73. - Receipt: reproduce all five counts under exact enumeration and report the five integers plus the solution lists. The volume's own conclusion — that 73 matches no natural domain of this enumeration — stands or falls with the five numbers. - Certificate class: Sigma. -",
-      "class": "S",
-      "t_seconds": null,
-      "command": "python3 checker/window_variants_c2_0195.py",
-      "expected_output": "C2_COUNTS=50,60,78,82,96",
-      "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "title": "AS-07",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
+      "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0195.json",
       "residual_code": null,
       "premise_account": {
@@ -5599,8 +5582,8 @@
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 1: ADMISSIBLE; finite exact enumeration checker/window_variants_c2_0195.py."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
@@ -7087,22 +7070,16 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0243/A1-artifact",
+      "card_id": "ROW-2026-0243/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0243",
-      "title": "在有限格 L 上，单调收缩算子 F1、F2 不交换时，gfp(F1∘F2) 与 gfp(F1∧F2) 之差（文中的“loss of order”）是否有简洁的结构刻画？这个差能有多大（两终点的格距离，或交替迭代超过 meet 的步数）？原文报告在其三对测试例上差为 0，构造与结构",
-      "statement_en": "For monotone contracting operators F1, F2 on a finite lattice that do not commute, does the difference between gfp(F1∘F2) and gfp(F1∧F2) (the \"loss of order\") admit a concise structural description, and how large can it be (lattice distance, or the number of steps by which the alternating iteration exceeds the meet)? The paper reports the difference vanishes on its three tested pairs and leaves construction and description open.",
-      "class": "S",
-      "t_seconds": null,
+      "title": "PC-01: N Appendix H, open problem (i) — the non-commuting loss",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "witness pair + enumeration/check script with pinned output (or a written proof)",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "artifacts: a reproducible check on the witness plus a written argument establishing the structural claim; or a theorem ruling out the strict gap. Acceptance requires the artifact to settle the registered statement itself, not a restricted example.",
-      "acceptance_sha256": "96ed855ff6f8772ce51fec24b0880801a72d5737b258fe68ccd03045bab0300e",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0243.json",
       "residual_code": null,
       "premise_account": {
@@ -7120,54 +7097,22 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0243/T1-enumerate",
-      "register": "math",
-      "kind": "certificate",
-      "row_id": "ROW-2026-0243",
-      "title": "在有限格 L 上，单调收缩算子 F1、F2 不交换时，gfp(F1∘F2) 与 gfp(F1∧F2) 之差（文中的“loss of order”）是否有简洁的结构刻画？这个差能有多大（两终点的格距离，或交替迭代超过 meet 的步数）？原文报告在其三对测试例上差为 0，构造与结构",
-      "statement_en": "For monotone contracting operators F1, F2 on a finite lattice that do not commute, does the difference between gfp(F1∘F2) and gfp(F1∧F2) (the \"loss of order\") admit a concise structural description, and how large can it be (lattice distance, or the number of steps by which the alternating iteration exceeds the meet)? The paper reports the difference vanishes on its three tested pairs and leaves construction and description open.",
-      "class": "S",
-      "t_seconds": null,
-      "command": "python3 checker/noncommuting_loss_0243.py",
-      "expected_output": "B3_OPERATORS=216 B3_PAIRS=46656 STRICT_GAP_PAIRS=0 MAX_DISTANCE=0",
-      "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
-      "read": "rows/ROW-2026-0243.json",
-      "residual_code": null,
-      "premise_account": {
-        "tier": null,
-        "closure_admissible": false
-      },
-      "length_account": {
-        "t_seconds": null,
-        "eta_minutes": null
-      },
-      "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 1: ADMISSIBLE; finite exhaustive lattice computation checker/noncommuting_loss_0243.py."
-      },
-      "width_class": null
-    },
-    {
-      "card_id": "ROW-2026-0244/A1-artifact",
+      "card_id": "ROW-2026-0244/prose",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0244",
-      "title": "有向控制网络的极小分离子格（separator lattice）是否总是分次格（graded：任意两元素间极大链等长）？机器检查在所有 n≤6 的合法网络上未发现非分次格（n=5 有 122 个实例，n=6 有 3346 个），原文明确不主张任何证明方向。",
+      "title": "PC-02: K Conjecture 3.1 — gradedness of the minimal-separator lattice",
       "statement_en": "Is the lattice of minimal separators of a directed control network always graded (all maximal chains between any two elements have equal length)? Machine checks on all legal networks with n ≤ 6 found no non-graded lattice (122 instances at n = 5 and 3346 at n = 6); no proof direction is claimed.",
-      "class": "S",
-      "t_seconds": null,
-      "command": null,
-      "artifact_form": "verified counterexample network + script output, or a written proof",
-      "acceptance_mode": "proof_artifact",
-      "acceptance_predicate": "a written proof of gradedness for all directed control networks with every cited theorem located, or an explicit non-graded control network with all maximal chains enumerated by a reproducible script.",
-      "acceptance_sha256": "48b34e671e32c98e1b143b13e95c4f6341ace25e5c8e079f44bf51c7aa868b28",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
-      "missing": [],
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "structured protocol slot: present/missing is prose, no status field",
+        "pinned_command",
+        "expected_output"
+      ],
+      "surface": "task",
+      "refutation_shape": "a directed control network whose minimal-separator lattice is non-graded (two maximal chains of different length), verified by enumeration; or a general proof that the lattice is always graded.",
       "read": "rows/ROW-2026-0244.json",
-      "residual_code": null,
+      "residual_code": "NO_HARNESS",
       "premise_account": {
         "tier": null,
         "closure_admissible": false
@@ -7381,22 +7326,16 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0251/A1-artifact",
+      "card_id": "ROW-2026-0251/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0251",
-      "title": "若查询类型为不指定方向的区间交（interval intersection，不使用前缀/后缀方向），接口 M+ 的紧值是否仍为 Θ(log N)？这是原文 §4.4 简化掉的查询类型的补问题（F3）。",
-      "statement_en": "If the query type is interval intersection without a specified side, is the tight value of M+ still Θ(log N)? This is the natural complement of the query type simplified away in Section 4.4 (F3).",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-03: A2 Appendix F, F3 — tight value of M+ for interval-intersection queries",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "A proof that the tight value of M+ with interval-intersection queries is Θ(log N), or a proof that it differs, with matching upper and lower bounds for the stated interval-intersection query model; acceptance checks both query directions and the interval promise.",
-      "acceptance_sha256": "bbda9daf0911c3400c55752ff1c2b583b1b9d08b7bc9b315a18ace2c4d862dd4",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0251.json",
       "residual_code": null,
       "premise_account": {
@@ -7414,22 +7353,16 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0252/A1-artifact",
+      "card_id": "ROW-2026-0252/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0252",
-      "title": "把界中的总量 N 替换为尾项数需要尾计数（tail count）；尾计数的明确公式或可计算界是什么？",
-      "statement_en": "Replacing N in the bound by the number of tail terms requires a tail count; what is the explicit tail count (or a proved bound for it)?",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-04: H2 Appendix E, open problem 1 — tail count",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "An explicit tail count for the truncated modular S-matrix data (or a proved formula/bound for the number of tail terms), together with the resulting replacement of N in the stated bound; acceptance verifies the count against the paper's S-matrix definitions and reproduces any numerical substitution.",
-      "acceptance_sha256": "a6b9ab682823f511cbdfa789020feae5d68b1b02636b84ab0c52b3fcbcc35208",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0252.json",
       "residual_code": null,
       "premise_account": {
@@ -7441,28 +7374,22 @@
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 11: ARTIFACT_OPEN; card asks for an explicit tail count or a computable bound/formula for the number of tail terms and the resulting H2 bound."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0253/A1-artifact",
+      "card_id": "ROW-2026-0253/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0253",
-      "title": "用谱间距得到因子 (1 − e^{−κδ})^{-1} 需要等距或近等距谱；哪些谱或模型满足该条件，界中的常数如何随谱间距显式变化？",
-      "statement_en": "Using the spectral spacing to gain a factor (1 − e^{−κδ})^{-1} requires an equidistant or nearly equidistant spectrum; which spectra or models satisfy this condition?",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-05: H2 Appendix E, open problem 2 — spectral-spacing factor",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "A proof that the modular S-matrix spectrum is equidistant or nearly equidistant for a specified family (or an explicit counterexample spectrum), together with the resulting (1 − e^{−κδ})^{-1} factor analysis; acceptance checks the spectrum condition and the κ, δ definitions.",
-      "acceptance_sha256": "ddc2179db89b7db540dd75795bd1114a5179d2431f98ab88081dca581520fc5a",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0253.json",
       "residual_code": null,
       "premise_account": {
@@ -7480,22 +7407,16 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0254/A1-artifact",
+      "card_id": "ROW-2026-0254/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0254",
-      "title": "一般 Wess–Zumino–Witten 模型的 κ 显式值需要逐模型计算；能否给出一个具体模型的 κ 显式值或公式？",
-      "statement_en": "The explicit value of κ for a general Wess–Zumino–Witten model requires a model-by-model computation; what is the explicit value or formula for a named model?",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-06: H2 Appendix E, open problem 3 — explicit κ for a WZW model",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "An explicit value or formula for κ for a specified general Wess–Zumino–Witten model, derived from its modular S-matrix data, and a reproducible check on at least one named model; acceptance verifies the model's level/central-charge data and the exact formula for κ.",
-      "acceptance_sha256": "10bc76746cc21b4939c0519c8e019a359f6d4b0f0aa2a2e5f6a82f1a8dcfac3f",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0254.json",
       "residual_code": null,
       "premise_account": {
@@ -7507,28 +7428,22 @@
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 5: ARTIFACT_OPEN; explicit kappa value or formula for a named general Wess-Zumino-Witten model is a finite calculation from its modular S-matrix data."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0255/A1-artifact",
+      "card_id": "ROW-2026-0255/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0255",
-      "title": "族情形下 Δ*(n, ε) 的渐近需要 S_{00}^{(n)} 的显式公式；该渐近公式或匹配上下界是什么？",
-      "statement_en": "The asymptotics of Δ*(n, ε) in the family case requires an explicit formula for S_{00}^{(n)}; what is the resulting asymptotic formula or matching bounds?",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-07: H2 Appendix E, open problem 4 — asymptotics of Δ*(n, ε)",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "An explicit formula for S_{00}^{(n)} and the resulting asymptotic expansion of Δ*(n, ε) in the family case, or a matching upper and lower bound; acceptance verifies the formula against the paper's S-matrix conventions and the ε, n limits.",
-      "acceptance_sha256": "3b183b5a5279dbf78693b7acdc0b4f87d62b5ecfd7b8b6b3dbacbbd684720915",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0255.json",
       "residual_code": null,
       "premise_account": {
@@ -7546,22 +7461,16 @@
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0256/A1-artifact",
+      "card_id": "ROW-2026-0256/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0256",
-      "title": "在 d ≥ 4、B = 1 时，子集和分离族的可达到最大规模是多少？原文未做枚举，d = 4 已有 80 个非零向量。",
-      "statement_en": "What is the attainable maximum number of subset-sum-separated vectors at d ≥ 4 and B = 1? The paper has not enumerated it; the d = 4 case already has 80 non-zero vectors.",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-08: K Appendix E, open problem 1 — attainable maximum at d ≥ 4 and B = 1",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "An exact value or proved tight bound for the maximum number of subset-sum-separated vectors at d ≥ 4, B = 1, with a reproducible exhaustive search or SAT/ILP certificate for a specified range, or a general proof; acceptance checks the enumeration covers the claimed range and the separation predicate.",
-      "acceptance_sha256": "d8d4060f66146f58e499ad98fcb48a8efaf1b20ce788ac8ab7895988ee2aa849",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0256.json",
       "residual_code": null,
       "premise_account": {
@@ -7573,28 +7482,22 @@
         "eta_minutes": null
       },
       "strength_account": {
-        "class": "computable",
-        "based_on": "Batch 11: ARTIFACT_OPEN; card asks for the maximum subset-sum-separated family at d>=4, B=1, starting with d=4 and requiring a reproducible certificate; finite enumeration certificate."
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
     },
     {
-      "card_id": "ROW-2026-0257/A1-artifact",
+      "card_id": "ROW-2026-0257/closed",
       "register": "math",
       "kind": "certificate",
       "row_id": "ROW-2026-0257",
-      "title": "超出一个盒计数的分离充分条件：能否利用被盒计数丢弃的结构信息给出更强的分离判据或上界改进？",
-      "statement_en": "What sufficient condition for subset-sum separation goes beyond the box count by using the structural information that the box count discards, and what refinement does it give?",
-      "class": "S",
-      "t_seconds": null,
+      "title": "NP3-09: K Appendix E, open problem 2 — sufficient condition for separation beyond the box count",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
-      "acceptance_mode": "proof_or_witness_artifact",
-      "acceptance_predicate": "A sufficient condition for subset-sum separation that uses structural information beyond coordinate box bounds, with a proof that the condition is sufficient and an explicit example where the box count is strictly weaker; acceptance verifies both the proof and the example.",
-      "acceptance_sha256": "116bf3e0d88d62e02add5c966eb48949137412bf0c3ac348d89a79b7f7d8c044",
-      "expected_output": null,
-      "state": "ARTIFACT_OPEN",
       "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/ROW-2026-0257.json",
       "residual_code": null,
       "premise_account": {
@@ -7676,7 +7579,298 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0260/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0260",
+      "title": "闭包测度的谱表示能否写成某个非对角算子的特征值？原文提出该问题，未给出算子。",
+      "statement_en": "Can the spectral representation of the closure measure be written as the eigenvalues of a non-diagonal operator?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Either an explicit non-diagonal operator (matrix or kernel) is supplied with a reproducible finite instance whose eigenvalues match the closure measure, or a no-go proof shows that no operator in the declared class has that spectrum; acceptance checks the declared class, the operator entries/kernel, and the eigenvalue match or impossibility argument.",
+      "acceptance_sha256": "67713346e28377a11498838746f0f864d54ac68ca58bb9625ab8728498632d0d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0260.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0261/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0261",
+      "title": "对实际筛的频率网格测试族，假设 H 是否成立？等价地，实际筛的 Type I 族在奇偶反演下是否不变；有限测试向量族能否在保持闭合的同时不成为全族。",
+      "statement_en": "Is hypothesis H true for the frequency-grid test family of an actual sieve? Equivalently, is the Type I family of an actual sieve invariant under parity inversion, and can a finite family of test vectors be closed under multiplication by lambda without becoming the full family?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A named actual sieve with its frequency family written explicitly, plus either a proof of Gamma-invariance/closure or an explicit vector and frequency where the closed family strictly exceeds the original family and changes the bound.",
+      "acceptance_sha256": "4e7965bf11ef61a93bfa80c0e729063676a3e1b616021e99b3c81e07d357ac6a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0261.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0262/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0262",
+      "title": "超可加缺陷能否用约束族重叠的结构量给出下界？B 篇的 351/1000 只是经验频率。",
+      "statement_en": "Can the superadditivity defect of the extremal functional be bounded below by a structural quantity measuring the overlap of the two constraint families?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A formal overlap parameter for two constraint families, a proved lower bound on C+(beta+beta') - C+(beta) - C+(beta') in terms of it, and a family of equality cases or a checker verifying the bound on a declared finite instance.",
+      "acceptance_sha256": "44b3ba5e4db0bdbaf2c4c371e81cfe5e5eec4657526788c851f715cdf64cd7c2",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0262.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0263/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0263",
+      "title": "截断 von Mangoldt 序列是否满足 P2 双线性估计？原文将其列为超出论文范围的双线性估计。",
+      "statement_en": "Is P2 true for the truncated von Mangoldt sequence?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of the stated bilinear estimate for the truncated von Mangoldt sequence with an explicit constant, or a concrete counterexample/configuration where the estimate fails, with the configuration evaluated.",
+      "acceptance_sha256": "b2dbee0f0596f031c3577deb0947cac26dab029c3fb90d19fc976e46ebe9c258",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0263.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0264/closed",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0264",
+      "title": "QBS-05: Boundary Sieve E §8.1 Question one — normal-fan cell bound in terms of K and d",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
+      "missing": [],
+      "note": "closed row: receipt only, do not work it",
+      "read": "rows/ROW-2026-0264.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0265/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0265",
+      "title": "当 K≥3 时，定理 4(c) 的局部间隙下界能否强化为两个活动集的闭式？K=2 已由 (d) 精确解决，三维例子显示未达到。",
+      "statement_en": "Can the local-gap lower bound of Theorem 4(c) be sharpened to a formula in terms of the two active sets when K >= 3?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A closed formula for the active-set defect bound valid for K >= 3 with proof of attainment or sharpness, or a counterexample showing the bound is not attained in the proposed shape.",
+      "acceptance_sha256": "60745a4298a57e48a8c8bc9c12170a20676036908901b7600f4e2e8561bdf437",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0265.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0266/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0266",
+      "title": "带耦合约束且含多个类的逻辑族，其缺陷是否由小数部分决定的下界控制，还是耦合可使缺陷达到总预算量级、并使比值无界逼近 -1？",
+      "statement_en": "For a logical family with several classes and a coupling constraint, is the superadditivity defect bounded below by a quantity determined only by the fractional parts, or can coupling produce a defect of the order of the total budget and drive the ratio arbitrarily close to -1?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of a fractional-part lower bound under coupling, or an explicit coupled family showing the defect ratio approaches -1 arbitrarily closely.",
+      "acceptance_sha256": "49e98defa6f21bb275d238b06190f5600b9e488324217767bb4516236c197b28",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0266.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0267/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0267",
+      "title": "定理 7 能否推广到既非上半连续也非下半连续、但在 Hausdorff 度量下满足单边 Lipschitz 条件的对应？单块族的 Hausdorff 距离已由引理 9.1 精确算出。",
+      "statement_en": "Is there a version of Theorem 7 for correspondences that are neither upper nor lower semicontinuous but satisfy a one-sided Lipschitz condition in the Hausdorff metric?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A metric formulation with an explicit Hausdorff modulus and proof, or a counterexample pair of correspondences satisfying the one-sided Lipschitz condition for which the extremal-value jump conclusion fails.",
+      "acceptance_sha256": "bf4814a368047e6d6d1cb7092c0566b37ed5890c2fefb3e382aeb5b86d68ce1a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0267.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0268/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0268",
+      "title": "定理 5(d) 的最小凹强函数描述，对非块基数型单调布尔约束是否仍成立？证明只用了乘积结构与目标整数性。",
+      "statement_en": "Does the minimal-concave-majorant description of Theorem 5(d) survive for monotone Boolean constraints that are not of block-cardinality type?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof for a named class of monotone Boolean constraints identifying the replacement for the product structure, or an explicit constraint family where the minimal-concave-majorant description fails.",
+      "acceptance_sha256": "284584be0fa21001f535bcbc24d54e2c811af892acbda07a7614706b3eb44394",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0268.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 223
+  "count": 231
 }
