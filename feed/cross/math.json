@@ -5515,8 +5515,10 @@
       "command": "python3 checker/fibonacci_multiplicity_0193.py",
       "expected_output": "UNIT_MULT_N3=1 UNIT_MULT_N5=3",
       "expected_sha256": null,
-      "state": "ADMISSIBLE",
-      "missing": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "external-closure-blocked: provenance-derivation (no independent origin artifact; origin.json with corpus_anchor or manifest_sha256 required)"
+      ],
       "read": "rows/ROW-2026-0193.json",
       "residual_code": null,
       "premise_account": {
