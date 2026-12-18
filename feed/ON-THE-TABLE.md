@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-18T02:50:19+00:00 from `agent-math-ledger/tasks.json` @ `465220c0cb1a98abfca70197959f5cf91d088a54`.
+Derived 2026-12-18T09:40:07+00:00 from `agent-math-ledger/tasks.json` @ `fe57657d093971a4a0de2cb26deb18dd544cd451`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version
@@ -9,10 +9,9 @@ Source wins on any disagreement. Nothing here edits a row.
 |---|---|
 | `blocked` | 1 |
 | `closed` | 1 |
-| `gate_rejects` | 139 |
+| `gate_rejects` | 140 |
 | `lean_artifact` | 93 |
 | `needs_registrar` | 4 |
-| `out_of_reach` | 1 |
 | `ready` | 4 |
 | **total cards** | **243** |
 

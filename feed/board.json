@@ -1,11 +1,11 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-18T02:50:19+00:00",
+ "generated_at": "2026-12-18T09:40:07+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "465220c0cb1a98abfca70197959f5cf91d088a54",
-  "generated_at": "2026-12-18T02:35:42.895998+00:00",
+  "commit": "fe57657d093971a4a0de2cb26deb18dd544cd451",
+  "generated_at": "2026-12-18T03:26:00.841383+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
  "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
@@ -17,18 +17,17 @@
   "by_bucket": {
    "blocked": 1,
    "closed": 1,
-   "gate_rejects": 139,
+   "gate_rejects": 140,
    "lean_artifact": 93,
    "needs_registrar": 4,
-   "out_of_reach": 1,
    "ready": 4
   },
   "source_counts": {
    "cards": 243,
-   "admissible": 10,
-   "admissible_strict": 2,
+   "admissible": 9,
+   "admissible_strict": 1,
    "admissible_weak": 8,
-   "material_debt": 137,
+   "material_debt": 138,
    "artifact_open": 93,
    "judgement": 3,
    "derived_draft_slots": 114,
@@ -340,13 +339,6 @@
    "pinned_command": "python3 checker/hunt_p12.py",
    "expected_output": "DEFECT FOUND: interior value altered",
    "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0012.json"
-  },
-  {
-   "task_id": "ROW-2026-0193/T1-recompute",
-   "bucket": "out_of_reach",
-   "workable": false,
-   "effort_min": 16666667,
-   "state": "SUSPENDED"
   },
   {
    "task_id": "ROW-2026-0019/DERIVED-01",
@@ -1200,6 +1192,13 @@
    "bucket": "gate_rejects",
    "workable": false,
    "effort_min": 4320,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0193/T1-recompute",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
    "state": "SUSPENDED"
   },
   {
