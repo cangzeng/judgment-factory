@@ -1,0 +1,4 @@
+# Evidence pack: frozen snapshots, pinned manifests and checkers are byte-faithful.
+# No EOL normalization under cases/ — a MANIFEST sha256 must verify against the
+# stored bytes on any platform, not against a checkout-dependent line ending.
+cases/** -text

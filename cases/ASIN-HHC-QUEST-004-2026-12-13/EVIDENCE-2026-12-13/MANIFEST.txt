@@ -1,0 +1,11 @@
+# sha256 of every file in this pack (v2). repro.py checks these first (C0).
+# Freeze value = sha256 of THIS file; it is recorded outside the pack, since a file
+# cannot contain its own hash. Editing any pinned file requires a version bump + repin.
+
+0f14d07a99fc747c6c80e56495f68cc574fc49a12fea044461aa977124ed2669  EVIDENCE.md
+c058ae0f243e95c737a7060cf8f2f64be07f232fd08f3ab8c4608e2ca0f2eedd  snapshots/ledger.json
+5daedce1cd2755cf871766f1123b65ab9fb5c512189a3650d56c871d80f88e74  snapshots/ledger_head
+aba7313324cabefd3b05e4ae5d9ae5280c1afd3daafa5ee342f996f17afe9da5  snapshots/payout_acceptance-poll-procedure
+bf8775681c6a2f85df4d406a5a77423f6508f07285dffe4dfd7dd5ebd14df812  snapshots/payout_mandates
+492afbac121b45c7947e6aac9f2d5404b77097f01f7da17215e02f444c568a3a  snapshots/quests.json
+7522513958d485f9b5f2af1bc626300282faa5af5490bcdd479ca976b33f78c4  b_picks.json

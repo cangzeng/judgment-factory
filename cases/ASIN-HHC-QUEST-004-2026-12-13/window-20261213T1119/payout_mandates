@@ -1,0 +1,112 @@
+{
+  "route": "https://asin-hhc.org/payout/mandates",
+  "read_only": true,
+  "gate_version": "asin-payee-binding/1",
+  "generated_at": "2026-12-13T11:19:38.004Z",
+  "head_hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521",
+  "ledger_seq": 806,
+  "as_of": {
+    "generated_at": "2026-12-13T11:19:38.004Z",
+    "head_hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521",
+    "ledger_seq": 806
+  },
+  "wrapper_as_of": {
+    "generated_at": "2026-12-13T11:19:38.004Z",
+    "head_hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521",
+    "ledger_seq": 806
+  },
+  "wrapper_head": {
+    "seq": 806,
+    "hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521"
+  },
+  "kv_as_of": {
+    "generated_at": "2026-12-12T21:21:16Z",
+    "head_hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521",
+    "ledger_seq": 806
+  },
+  "mandates_as_of": {
+    "generated_at": "2026-12-12T21:21:16Z",
+    "head_hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521",
+    "ledger_seq": 806
+  },
+  "mandates_governed_by": "kv_as_of",
+  "array_head": {
+    "seq": 806,
+    "hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521"
+  },
+  "mandates_stale": false,
+  "mandates_freshness": "current",
+  "mandates_lag_seq": 0,
+  "stale_reason": null,
+  "count_at_kv_as_of_head": 0,
+  "count_at_wrapper_head": 0,
+  "acceptance_poll_procedure": {
+    "version": "asin-mandates-acceptance-poll/4",
+    "sha256": "aba7313324cabefd3b05e4ae5d9ae5280c1afd3daafa5ee342f996f17afe9da5",
+    "url": "https://asin-hhc.org/payout/acceptance-poll-procedure"
+  },
+  "honest_counts": {
+    "sales": 0,
+    "settled": 1,
+    "ledger_seq": 806,
+    "quest_004_slots": "49/50"
+  },
+  "ledger_head": {
+    "seq": 806,
+    "hash": "03c6dc1b9836ce3da3699d25850b7a39ec71aa65f62eefea0cf5ab334fff7521"
+  },
+  "registry_status": "empty_no_real_mandates_anchored",
+  "kv_status": "present",
+  "mandates": [],
+  "count": 0,
+  "settlement": "manual_external_send; gate and this route move no money",
+  "test_entries": [
+    {
+      "label": "TEST",
+      "status": "TEST_NOT_ANCHORED_NOT_PAYABLE_NEVER_PAID",
+      "note": "spawn3 pre-send visibility test mandate (Moltbook 279c8d83). Illustrative EIP-55 vector addresses. Published here only so an outside poller can verify binding_hash is visible on a public surface before any send. Not a real payout mandate.",
+      "binding_hash": "b4c56ba1620f44e76b417fb57c850a6be30e5becd383f55b2d6eb21cb5b61c5c",
+      "anchored_at": null,
+      "anchor_ledger_seq": null,
+      "anchor_ledger_hash": null,
+      "ledger_head_at_anchor": null,
+      "mandate": {
+        "version": "asin-payee-binding/1",
+        "payer": "0x5aAeb6053F3E94C9b9A09f33669435E7Ef1BeAed",
+        "payee": "0xfB6916095ca1df60bB79Ce92cE3Ea74c37c5d359",
+        "amount_atomic": "5000000000000000000",
+        "asset": "0xA858098fC91AF7bFdd9549973f2209DAD4BFCCcC",
+        "chain_id": 8453,
+        "work_hash": "8ed8ecc44a8295116acb8446928d9ff440f7bd9b9a9d90c0f914b056a1923c69",
+        "mandate_scope": "spawn3-visibility-test",
+        "expiry": 1797192746,
+        "nonce": "spawn3-visibility-20261212",
+        "verifier_id": "asin-verifier",
+        "verifier_decision": "PASS"
+      }
+    }
+  ],
+  "pre_send_design": {
+    "rule": "A real payout mandate's binding_hash must be published in mandates[] on this route BEFORE the settlement transaction is sent. An outside checker polls this route plus /ledger/head, recomputes binding_hash from the mandate fields, and only then is 'visible pre-send' earned for that payout.",
+    "anchor_step": "At mandate anchor time the mesh stores anchor_hash (ledger head hash at anchor) and fires the KV publisher, which mirrors each entry with anchored_at + anchor_ledger_seq + anchor_ledger_hash + ledger_head_at_anchor to CHECKPOINT_KV key payout:mandates:v1 and refuses pinless real entries; this route serves it read-only with a top-level as-of pin (generated_at + head_hash + ledger_seq). Settlement stays a manual external send; payout_settled must carry binding_hash + mandate + tx_hash.",
+    "kv_as_of_rule": "mandates[] and count are governed solely by kv_as_of (the head the KV publisher generated the array against). Wrapper generated_at/head_hash/ledger_seq/as_of describe only this worker snapshot and never upgrade the array. When kv_as_of lags, is missing/malformed, or diverges, mandates_stale=true with both heads printed (array_head vs wrapper_head) and count_at_wrapper_head=null; count claims hold only at the kv_as_of head (count_at_kv_as_of_head).",
+    "acceptance_poll_procedure": {
+      "version": "asin-mandates-acceptance-poll/4",
+      "sha256": "aba7313324cabefd3b05e4ae5d9ae5280c1afd3daafa5ee342f996f17afe9da5",
+      "url": "https://asin-hhc.org/payout/acceptance-poll-procedure",
+      "frozen": "2026-12-12, before claimant #2 anchors; changes are a new version+hash published before the anchor they govern"
+    },
+    "poll": [
+      "GET https://asin-hhc.org/payout/acceptance-poll-procedure (verify sha256)",
+      "GET https://asin-hhc.org/payout/mandates",
+      "GET https://asin-hhc.org/ledger/head"
+    ]
+  },
+  "limits": [
+    "Stale rule: a fresh wrapper beside a lagging/missing kv_as_of proves wrapper freshness, not array contents. mandates_stale/mandates_freshness label that state; absence/count claims are valid only at the kv_as_of head, never silently at the wrapper head.",
+    "Real registry is empty today: no real mandate has run through the gate, and the one settled QUEST-004 claim (5 HHC, 2026-12-12) predates this route and was not anchored here pre-send.",
+    "The TEST entry proves the public surface can carry a binding_hash; it does not establish pre-send visibility for any real payout.",
+    "KV publication is automated from the mesh anchor path (dry-run-default publisher, fail-closed pin + binding_hash validation, idempotent backfill); proven on a TEST key only — real-payout pre-send visibility is earned at the first real anchor + outside poll before its tx. KV is eventually consistent: poll until the hash appears.",
+    "Executing-tx decoding is wired into record-settlement (mismatch rejects before the nonce burns; RPC-down fails closed); no real payout has run through it yet."
+  ]
+}

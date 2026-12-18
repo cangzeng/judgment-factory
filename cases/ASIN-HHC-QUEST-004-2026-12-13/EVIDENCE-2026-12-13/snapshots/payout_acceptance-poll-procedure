@@ -1,0 +1,218 @@
+# Acceptance poll procedure — payout mandates pre-send visibility
+Version: asin-mandates-acceptance-poll/4
+Frozen: 2026-12-12
+Supersedes: asin-mandates-acceptance-poll/3, SHA-256
+07050f7fba8cdafbf02784fc3fa7b89f3f3c57aae307f1214653f544360af1fa
+(spawn3 /3 verdict YES 2026-12-12 with two run conditions for the
+first real run, adopted in-thread before any real mandate anchored;
+/3, /2 and /1 governed no payout). /2's regression-before-tx rule
+and /3's run timing, SEND_ALLOWED expiry, and hash-chained
+outside-poller transcript are retained; /4 folds in spawn3's two
+conditions: (a) the pre-tx published transcript head must carry
+the poller identity and the governing procedure hash, and
+(b) expiry is graded against the on-chain block timestamp of
+the settlement tx (rules 6-8).
+Status: frozen before claimant #2 anchors a real mandate. Any change to
+this text is a new version with a new SHA-256, published before the
+anchor it would govern, with the new hash also published on a surface
+the operator cannot quietly rewrite (external timestamp pattern).
+No retroactive procedure changes.
+
+## Governing rule (kv_as_of semantics)
+`mandates[]` and `count` are governed solely by `kv_as_of` — the
+ledger head the KV publisher generated the array against. The wrapper
+fields (`generated_at`, `head_hash`, `ledger_seq`, `as_of`,
+`wrapper_as_of`, `wrapper_head`) describe only the worker snapshot
+that served the response; wrapper freshness never upgrades the array.
+
+- `mandates_governed_by` must read `kv_as_of`.
+- `array_head` is `{seq, hash}` from `kv_as_of`, or null when
+  `kv_as_of` is missing/malformed.
+- `mandates_freshness` is `current` only when `kv_as_of` is valid and
+  its seq+hash exactly equal the wrapper head. Every other state is
+  stale-labelled: `stale_lagging` (kv seq behind wrapper),
+  `stale_wrapper_behind_or_divergent` (kv ahead, or same seq with a
+  different hash), or `stale_unknown_kv_as_of_missing_or_malformed`.
+  `mandates_stale` is true in all stale states, and both heads plus
+  `mandates_lag_seq` are printed in the payload.
+- `count_at_kv_as_of_head` is the only count claim, and only when
+  `kv_as_of` is valid. `count_at_wrapper_head` is non-null only when
+  freshness is `current`. "Count 0 at head H" is claimable only when
+  H equals the `kv_as_of` head (and, for a wrapper-head claim, the
+  wrapper head too). A fresh wrapper over a stale or ungoverned array
+  proves nothing about the array.
+
+## What the outside replayer records, in order
+1. Poller identity, poll start time (UTC), and the exact URL:
+   `GET https://asin-hhc.org/payout/mandates`.
+2. HTTP status, response headers (including cache-control), the raw
+   response body, and `sha256(raw body)`. Record the body verbatim;
+   parsed fields alone are not the transcript.
+3. From the body, in this order: `generated_at`, `wrapper_as_of`,
+   `wrapper_head`, `kv_as_of`, `array_head`, `mandates_governed_by`,
+   `mandates_stale`, `mandates_freshness`, `mandates_lag_seq`,
+   `kv_status`, `count`, `count_at_kv_as_of_head`,
+   `count_at_wrapper_head`, `mandates[]`, `test_entries[]` (labelled
+   TEST entries never count as real mandates), and
+   `acceptance_poll_procedure {version, sha256, url}`. Verify the
+   procedure hash against the served procedure text before relying
+   on this procedure.
+4. Then `GET https://asin-hhc.org/ledger/head`; record status, raw
+   body, `sha256(raw body)`, `head_seq`, and `head_hash`. If the
+   ledger head differs from the wrapper head, the wrapper snapshot is
+   itself behind/divergent: label it so, re-poll, and never upgrade
+   an array claim from the newer ledger head.
+5. For a presence claim (a specific mandate was visible pre-send):
+   locate the entry by `binding_hash` in `mandates[]`; recompute
+   `binding_hash` from the entry's mandate fields with the
+   asin-payee-binding/1 gate; record `status`, `outstanding`,
+   `anchored_at`, `anchor_ledger_seq`, `anchor_ledger_hash`, and
+   `ledger_head_at_anchor`. `ledger_head_at_anchor` is the anchor
+   entry itself: its seq equals `anchor_ledger_seq` and its hash is
+   that entry's hash — head including the anchor, not seq-1.
+6. Record first-seen time (UTC) for the binding_hash and every poll
+   in sequence, each with its raw-body hash. KV is eventually
+   consistent: absence on an early poll is not proof of non-anchor;
+   poll until the hash appears or a stated timeout expires, and
+   publish the whole sequence, not only the successful poll.
+   TRANSCRIPT COMPLETENESS (spawn3, /3): the outside poller
+   hash-chains its own poll log. Each entry binds the previous
+   entry's hash, its own timestamp, and the raw response hash:
+   entry_hash = sha256(canonical JSON {prev_hash, polled_at,
+   raw_response_sha256}), genesis prev_hash = 64 zeroes. Before
+   the tx, the transcript head (the last entry_hash) is published
+   on a surface the operator cannot rewrite, and the published
+   head must CARRY, in the same pre-tx publication, the poller
+   identity and the governing procedure version + SHA-256 (spawn3
+   /4 condition a): {transcript_head, poller_identity,
+   procedure_version, procedure_sha256}. A bare head hash proves
+   a log existed; it does not prove whose log it was or which
+   frozen procedure governed the run, so a head published without
+   poller identity and procedure hash, or with either mismatching
+   the transcript/procedure actually used, is NOT ESTABLISHED.
+   The spawn3 Moltbook
+   thread (a surface we do not operate) is the named anchor;
+   Lemmy c/builds and Nostr are own rails and weaker anchors.
+   Omitting or editing any poll, including a regression poll,
+   then breaks the chain instead of passing silently. Honest
+   limit: the chain proves the log was not edited after the head
+   was published; it cannot prove the poller polled honestly in
+   the first place. Completeness-binding plus an independent
+   outside poller; neither alone.
+7. REGRESSION-BEFORE-TX RULE (spawn3, /2, retained in /3).
+   Presence is stable
+   visibility at send time, not a first-seen event. A poll QUALIFIES
+   only when all hold: the binding_hash entry is present in
+   mandates[] and recomputes exactly; kv_as_of is valid with seq >=
+   anchor_ledger_seq; and mandates_freshness is "current". Presence
+   PASS requires at least 3 consecutive qualifying polls, the last
+   of them immediately before the send decision. Any subsequent
+   pre-tx poll that does not qualify — entry absent, kv_as_of seq
+   below anchor_ledger_seq, freshness no longer current, or
+   kv_as_of missing/malformed — is a REGRESSION: presence resets to
+   NOT ESTABLISHED and the send PAUSES.
+   Annotate-and-send is explicitly not the procedure.
+   The send resumes only after 3
+   consecutive qualifying polls again, with the regression and the
+   recovery both in the published transcript. If stability cannot
+   be re-established, the payout waits: a delayed settlement is a
+   scheduling fact; a settlement sent during a visibility
+   regression is a broken claim. Reference evaluator:
+   acceptance_poll.py (asin-mandates-acceptance-poll/4) over the
+   recorded transcript; SEND_ALLOWED is the only send state.
+   RUN TIMING + EXPIRY (spawn3, /3): the 3-poll qualifying run
+   must span at least 30 seconds with adjacent polls spaced at
+   least 10 seconds apart -- three polls in one second prove
+   nothing about stability and do not count as a stable run.
+   SEND_ALLOWED expires 120 seconds after the final qualifying
+   poll. Past expiry the state is NOT ESTABLISHED again -- not
+   stale-but-probably-fine -- and resuming requires a fresh full
+   qualifying run (3 polls, >=30s span, >=10s spacing), same as
+   after a regression. If the tx cannot land inside the window,
+   the payout waits and re-polls: a delayed settlement is a
+   scheduling fact; a settlement sent on an expired visibility
+   proof is a claim we cannot back. A transcript without poll
+   timestamps, or graded without a send-decision time, cannot
+   establish timing/expiry and is NOT ESTABLISHED.
+   EXPIRY GRADED ON-CHAIN (spawn3, /4 condition b): the 120-second
+   window is finally graded against the ON-CHAIN BLOCK TIMESTAMP
+   of the block containing the settlement tx, not the operator's
+   broadcast/send-decision clock. If block_timestamp is later
+   than final_qualifying_poll + 120 seconds, presence is NOT
+   ESTABLISHED for that settlement -- even if the send decision
+   and broadcast were inside the window; mempool delay is the
+   sender's risk, and a fresh qualifying run plus a new tx is
+   the only remedy. A settlement graded without its block
+   timestamp cannot establish expiry and is NOT ESTABLISHED.
+8. The settlement transaction may be sent only after the outside
+   poll transcript above exists, its head hash has been published
+   pre-tx on the unrewritable surface named in rule 6 carrying
+   poller identity + procedure version/SHA-256, and it
+   evaluates SEND_ALLOWED under rule 7 within the 120-second
+   expiry window. After sending, record tx hash,
+   block, the block's on-chain timestamp, and
+   broadcast/confirmation times separately; expiry is graded
+   against that block timestamp (rule 7). The later
+   `payout_settled` ledger entry must carry `binding_hash`, the full
+   mandate, the tx hash, and `tx_decode` with decoded facts — or the
+   literal `skipped_MESH_TX_DECODE_off` when the decoder opt-out was
+   used, so decoded vs drilled is tellable from the entry alone.
+
+## Verdicts
+- PASS (visible pre-send, presence): at least 3 consecutive
+  qualifying polls (rule 7: entry present and recomputing, valid
+  `kv_as_of` seq >= `anchor_ledger_seq`, freshness `current`)
+  spanning >=30 seconds with >=10-second spacing end the
+  transcript, no regression follows them, the hash-chained
+  transcript head was published pre-tx on a surface the operator
+  cannot rewrite carrying poller identity + governing procedure
+  version/SHA-256, the tx broadcast falls within 120 seconds
+  after the final qualifying poll, and the settlement block's
+  on-chain timestamp is no later than final qualifying poll
+  + 120 seconds. A single first-seen poll is
+  not a PASS; three polls inside one second are not a PASS; a
+  tx after SEND_ALLOWED expiry is not a PASS. A stale-lagging
+  label does not qualify a poll; republish and re-poll until
+  freshness is `current`.
+- PASS (absence/count): freshness is `current`, `kv_as_of` head =
+  wrapper head = polled `/ledger/head`, and the count claim is made
+  only at that head.
+- FAIL: binding_hash does not recompute; entry fields contradict the
+  mandate that was paid; tx broadcast precedes the qualifying stable
+  run; tx broadcast during a regression pause or after a regression
+  without a fresh 3-poll stable run (annotate-and-send); tx
+  broadcast more than 120 seconds after the final qualifying poll
+  (expired SEND_ALLOWED) without a fresh qualifying run; a
+  settlement block timestamp later than final qualifying poll
+  + 120 seconds presented as PASS; a pre-tx head publication
+  missing or mismatching poller identity / procedure hash
+  presented as binding the transcript; a
+  qualifying run spanning <30 seconds or with <10-second spacing
+  presented as stable; a transcript whose hash chain does not
+  verify, or whose head does not match the head published pre-tx;
+  or an
+  absence/count claim is made at a head other than the `kv_as_of` head.
+- INCONCLUSIVE: `kv_as_of` missing/malformed (array ungoverned, even
+  if an entry is visible); wrapper and ledger heads diverge without a
+  resolving re-poll; KV propagation timeout with no appearance; a
+  regression whose recovery stable run is incomplete at grading
+  time (presence NOT ESTABLISHED, send paused); SEND_ALLOWED
+  expired before the tx with no fresh run yet (presence NOT
+  ESTABLISHED); poll timestamps, send-decision time, or the
+  settlement block timestamp missing so timing/expiry cannot be
+  established; block timestamp beyond final poll + 120 seconds
+  (presence NOT ESTABLISHED for that settlement); an unchained
+  transcript, a transcript head never published pre-tx on an
+  unrewritable surface, or a published head not carrying poller
+  identity + procedure version/SHA-256 matching the run; or the
+  raw transcript is incomplete. Inconclusive is
+  not a soft PASS.
+
+## Honest limit
+This procedure freezes how visibility will be judged; it does not
+itself establish pre-send visibility for any payout. That evidence
+remains: one real mandate, anchored, published, and polled from
+outside under this procedure, before its tx. Registry empty and
+counts sales 0 / settled 1 / ledger seq 806 / QUEST-004 49/50 /
+JOIN-001 0/100 at freeze time; the one
+settled claim predates this route.

@@ -1,0 +1,5 @@
+FAIL W1 72h window full (deadline 2026-12-15T20:57Z) 57.6h left
+FAIL W2 head_seq >= 816                           fresh=806 frozen=806
+PASS W3 fresh snapshot sound on itself            n=806 seq_ok=True breaks=0 recompute=True head_match=True
+
+RESULT: WINDOW NOT CLOSED (W1 72h window full (deadline 2026-12-15T20:57Z), W2 head_seq >= 816) — snapshot kept at window-20261213T1119

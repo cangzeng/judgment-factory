@@ -1,0 +1,6 @@
+# fresh snapshot pulled by check_window.py at 2026-12-13T11:19:29Z
+
+5e4879edb544588a50265a65e3d92f9abb0411ed686c01399fd58ccc36dffb1f  ledger_head
+c058ae0f243e95c737a7060cf8f2f64be07f232fd08f3ab8c4608e2ca0f2eedd  ledger.json
+a5a5f508b9bf02ef16e5a6653572eabefc8d65705e8bb4af6dee1abc8391cac9  quests.json
+156fbbf0553b68df2471ffe7a5e243bab6a226cba018e6d9c68443393feb095a  payout_mandates
