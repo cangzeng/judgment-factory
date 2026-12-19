@@ -59,29 +59,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0003/measure",
+      "card_id": "PHY-0003/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0003",
       "title": "Independent-implementation agreement on a pinned binary entropy schedule",
       "statement_en": "Two implementations with no shared arithmetic path, evaluated on the frozen binary entropy schedule h2(p) for p in a registered finite rational grid, agree within the registered tolerance; disagreement is an implementation-layer leak (Judgment 0 section 4.3 second layer).",
-      "frozen_window": "2026-12-05T00:00:00Z/2026-12-12T00:00:00Z",
-      "tolerance_band": "2^-57 absolute on the interval enclosure each path returns; agreement = the two enclosures intersect. Each path truncates its series at 2^-58, so the band is a consequence of the truncation, not a number fitted to a reading",
-      "direction_rule": "agreement = the two rational interval enclosures intersect at each frozen grid point",
-      "cut_grid": "p = k/1000 for k=1..999 (all rational points)",
-      "backend": "python-fraction-vs-integer-log-rational",
-      "n_supplied": 2,
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
       "command": null,
-      "expected_output": null,
-      "state": "MATERIAL_DEBT",
-      "missing": [
-        "no recorded clean-clone run in data/run-proof-physics.json"
-      ],
-      "receipt": null,
-      "refutation_shape": [
-        "any p on the frozen rational grid where the two implementations differ beyond tolerance => FALSIFIED",
-        "a source retraction of the independent-implementation discipline => overturn via new certificate"
-      ],
+      "missing": [],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0003.json",
       "residual_code": null,
       "premise_account": {
@@ -1866,7 +1854,1254 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "PHY-0048/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0048",
+      "title": "Finite-capacity cutoff arithmetic n*=C+1 and excess 2^C (Truncation B, machine check one)",
+      "statement_en": "For finite capacity C bits, the first indistinguishable level satisfies n*=C+1 and the state-number excess is 2^C; at C in {2,4,8,16,32}: n* = 3,5,9,17,33 and excess = 4,16,256,65536,4294967296.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "exact integer equality on all five C values (no tolerance)",
+      "direction_rule": "agreement iff computed (n*, excess) equals the registered table for every C in {2,4,8,16,32}",
+      "cut_grid": "C in {2,4,8,16,32}, five finite cases",
+      "backend": "python-exact-integer",
+      "n_supplied": 1,
+      "command": "python checker/test_trunc_b_mc1.py --pinned-env v01",
+      "expected_output": "OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK trunc-b-mc1 cases",
+        "seconds": 0.1,
+        "trace_sha256": "9efa61720720abb4600cfb1edf6f932f5c2becdfa9fd75a8594c47824445c731"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0048.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0049/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0049",
+      "title": "Area-type capacity bound pi*R^2 and density 3/(4R) at four scales (Truncation B, machine check two)",
+      "statement_en": "For an area-type capacity upper bound proportional to R^2 and volume proportional to R^3, registered readings at R in {1,10,100,1000} are capacity 3.14, 314.16, 31415.93, 3141592.65 and information density 0.750000, 0.075000, 0.007500, 0.000750, strictly decreasing and bounded.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "round-to-2dp capacity and round-to-6dp density exact on four registered scales",
+      "direction_rule": "agreement iff capacity rounded to 2 decimals and density rounded to 6 decimals equal the registered readings and density is strictly decreasing",
+      "cut_grid": "R in {1,10,100,1000}",
+      "backend": "python-float-2dp-6dp",
+      "n_supplied": 1,
+      "command": "python checker/test_trunc_b_mc2.py --pinned-env v01",
+      "expected_output": "OK trunc-b-mc2 scales=4 cap=3.14,314.16,31415.93,3141592.65 density_ok=4",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK trunc-b-mc2 scales",
+        "seconds": 0.1,
+        "trace_sha256": "5808fc6a286b7c478575bced0eec1da5e6eb5616d832950c4176e294f872a809"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0049.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0050/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0050",
+      "title": "Two weight schemes and edge-wise residual table for the 12-node 11-hyperedge running example (Cartography 1, Tables 1-2)",
+      "statement_en": "On the running example (12 nodes, 11 hyperedges), cone weights Nv=|cone(v)|+1 pass all 11 hyperedges with minimum residual +0.1133 at e4; naive incidence weights Nv=2+incidences pass 10 and reject e10 with residual -0.4463, with e4 and e9 on the zero boundary 0.0000.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "weights and residuals match registered 4-decimal readings within 5.5e-5",
+      "direction_rule": "agreement iff all 12 node weights under both schemes and all 11 residuals match the tables within band; pass counts are 11/11 and 10/11",
+      "cut_grid": "12 nodes and 11 hyperedges of the running example Tex; two schemes",
+      "backend": "python-float-4dp",
+      "n_supplied": 1,
+      "command": "python checker/test_tc1_weights.py --pinned-env v01",
+      "expected_output": "OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK tc1-weights nodes",
+        "seconds": 0.1,
+        "trace_sha256": "433d7614f7e619c2c3c6f44b90a4a228bb94f680bb9f6502ba7d006e53bb0df9"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0050.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0051/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0051",
+      "title": "Closure-size distribution, ledger identity, and GF(2) beta1 readings (Cartography 1, Appendix A.4-A.5)",
+      "statement_en": "On the 12-node running example: the 4096 subsets have closure-size distribution 1,7,23,55,106,170,262,336,448,512,640,512,1024; the two-path global ledger equals 9.5582 (error <1e-9); the hyperedge-filled complex has n1=19, n2=4, rank d1=11, rank d2=4, beta1=4; the flag complex has n2=6, rank d2=6, beta1=2.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "exact equality on closure distribution, ranks and beta1; ledger equality absolute error < 1e-9",
+      "direction_rule": "agreement iff all four registered readings (closure sizes, ledger value 9.5582, beta1=4, flag beta1=2) match exactly within 5.5e-5 for the 4-decimal ledger",
+      "cut_grid": "all 4096 subsets of the 12 nodes; hyperedge-filled and flag 2-simplices as defined in Appendix A.5",
+      "backend": "python-exact-combinatorial-gf2",
+      "n_supplied": 1,
+      "command": "python checker/test_tc1_closure_homology.py --pinned-env v01",
+      "expected_output": "OK tc1-closure subsets=4096 sizes=1,7,23,55,106,170,262,336,448,512,640,512,1024 ledger=9.5582 beta1=4 flag_beta1=2",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK tc1-closure subsets",
+        "seconds": 0.1,
+        "trace_sha256": "c46948e8f141748a398a0dfcf406f4ae35abb67c0354522e62fa68e1967311a3"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0051.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0052/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0052",
+      "title": "NIST CODATA 2022 exact quantum/electrical relations (halved h, e, conductance, Josephson, flux quantum, Cs hyperfine)",
+      "statement_en": "Quantum/electrical constants recomputed from the seven SI defining constants: hbar=h/(2*pi), G0=2e^2/h, RK=h/(2e^2), KJ=2e/h, Phi0=h/(2e), and the eV-Hz/K/kg conversions; compared digit-for-digit against the NIST CODATA 2022 complete listing.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "exact equality for NIST (exact) literals; for literals printed with '...' the computed Decimal must satisfy 0 <= computed - published < one printed-digit unit (truncation-prefix match at 80-digit Decimal precision)",
+      "direction_rule": "agreement iff every registered NIST table row is reproduced under the declared Decimal expression in the same direction and digit prefix",
+      "cut_grid": "12 exact rows of NIST CODATA 2022 complete listing, group nist-exact-quantum-electrical",
+      "backend": "python-exact-decimal",
+      "n_supplied": 1,
+      "command": "python checker/test_nist_exact_quantum_electrical.py --pinned-env v01",
+      "expected_output": "OK nist-exact-quantum-electrical checks=12 exact_ok=4 prefix_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK nist-exact-quantum-electrical checks",
+        "seconds": 0.1,
+        "trace_sha256": "3ee671a8104fcbfe7c083443ed06d1527b830c65e9dfb6457d702db23c74589b"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a later CODATA adjustment or source correction of the cited table values => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0052.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0053/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0053",
+      "title": "NIST CODATA 2022 exact radiation/thermal/gas constants (c1, c1L, c2, Stefan-Boltzmann, R, F, molar Planck, Loschmidt, molar volume)",
+      "statement_en": "Radiation and thermal constants recomputed from h,e,c,kB,NA,T0=273.15 K: c1=2*pi*h*c^2, c1L=2*h*c^2, c2=h*c/kB, sigma=2*pi^5*kB^4/(15*h^3*c^2), R=NA*kB, F=NA*e, Loschmidt constants at 100 kPa/101.325 kPa, and ideal-gas molar volumes; compared digit-for-digit against NIST CODATA 2022.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "exact equality for NIST (exact) literals; for literals printed with '...' the computed Decimal must satisfy 0 <= computed - published < one printed-digit unit (truncation-prefix match at 80-digit Decimal precision)",
+      "direction_rule": "agreement iff every registered NIST table row is reproduced under the declared Decimal expression in the same direction and digit prefix",
+      "cut_grid": "11 exact rows of NIST CODATA 2022 complete listing, group nist-exact-radiation-thermal",
+      "backend": "python-exact-decimal",
+      "n_supplied": 1,
+      "command": "python checker/test_nist_exact_radiation_thermal.py --pinned-env v01",
+      "expected_output": "OK nist-exact-radiation-thermal checks=11 exact_ok=0 prefix_ok=11",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK nist-exact-radiation-thermal checks",
+        "seconds": 0.1,
+        "trace_sha256": "d5b39b2d703d2a4f30415b8d9394043b99375b8000a1035ed35bacafd1de102b"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a later CODATA adjustment or source correction of the cited table values => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0053.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0054/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0054",
+      "title": "NIST CODATA 2022 exact energy/unit conversion table (eV/J/kg/K to Hz, m^-1, K, kg)",
+      "statement_en": "Sixteen exact unit-conversion relations recomputed in Decimal from h,e,c,kB: eV-Hz/K/kg, J-eV/Hz/m^-1/K/kg, kg-J/Hz/m^-1/K, K-J/Hz/m^-1/kg; compared digit-for-digit against the NIST CODATA 2022 complete listing.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "exact equality for NIST (exact) literals; for literals printed with '...' the computed Decimal must satisfy 0 <= computed - published < one printed-digit unit (truncation-prefix match at 80-digit Decimal precision)",
+      "direction_rule": "agreement iff every registered NIST table row is reproduced under the declared Decimal expression in the same direction and digit prefix",
+      "cut_grid": "16 exact rows of NIST CODATA 2022 complete listing, group nist-exact-energy-unit-conversions",
+      "backend": "python-exact-decimal",
+      "n_supplied": 1,
+      "command": "python checker/test_nist_exact_energy_unit_conversions.py --pinned-env v01",
+      "expected_output": "OK nist-exact-energy-unit-conversions checks=16 exact_ok=1 prefix_ok=15",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK nist-exact-energy-unit-conversions checks",
+        "seconds": 0.1,
+        "trace_sha256": "c6ed8c0d1d3ec93b2deebcbff7bc7e62fb5ab829e4995e77abf140303fa2c947"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a later CODATA adjustment or source correction of the cited table values => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0054.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0055/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0055",
+      "title": "NIST CODATA 2022 exact frequency/wavelength conversion table (Hz, m^-1, J, K, kg and kB/Planck in alternate units)",
+      "statement_en": "Twelve exact frequency/wavelength conversion relations recomputed in Decimal from h,e,c,kB: hertz-J/K/kg/m^-1, inverse-meter-Hz/J/K/kg, Boltzmann constant in eV/K, Hz/K, m^-1/K, and Planck constant in eV/Hz; compared digit-for-digit against NIST CODATA 2022.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "exact equality for NIST (exact) literals; for literals printed with '...' the computed Decimal must satisfy 0 <= computed - published < one printed-digit unit (truncation-prefix match at 80-digit Decimal precision)",
+      "direction_rule": "agreement iff every registered NIST table row is reproduced under the declared Decimal expression in the same direction and digit prefix",
+      "cut_grid": "12 exact rows of NIST CODATA 2022 complete listing, group nist-exact-frequency-wavelength",
+      "backend": "python-exact-decimal",
+      "n_supplied": 1,
+      "command": "python checker/test_nist_exact_frequency_wavelength.py --pinned-env v01",
+      "expected_output": "OK nist-exact-frequency-wavelength checks=12 exact_ok=2 prefix_ok=10",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK nist-exact-frequency-wavelength checks",
+        "seconds": 0.1,
+        "trace_sha256": "e07b178775d588e90205dde61463a415b7ef40816a4b0e2123389dbc496fdf8d"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a later CODATA adjustment or source correction of the cited table values => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0055.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0056/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0056",
+      "title": "NIST CODATA 2022 measured alpha-vacuum consistency (epsilon0, mu0, c, alpha cross-relations)",
+      "statement_en": "Four uncertainty-aware recomputations of the 2022 CODATA measured relations: epsilon0 = e^2/(2 alpha h c), mu0 = 2 alpha h/(e^2 c), epsilon0 = 1/(mu0 c^2), mu0 = 1/(epsilon0 c^2); accepted iff the residual lies within the sum of computed and published 1-sigma uncertainties.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published 1-sigma standard uncertainties; computed value accepted iff |computed - published| <= u_computed + u_published, where u_computed is conservative absolute uncertainty propagated by Decimal dual numbers through the frozen expression (exact SI constants carry u=0; published uncertainties summed on +,-,*,/; |p|*relative for powers)",
+      "direction_rule": "agreement iff every registered measured NIST row is reproduced within the declared uncertainty band; no truncation-prefix acceptance in this lane",
+      "cut_grid": "4 measured-row checks of NIST CODATA 2022, group nist-measured-alpha-vacuum",
+      "backend": "python-decimal-dual-uncertainty",
+      "n_supplied": 1,
+      "command": "python checker/test_nist_measured_alpha_vacuum.py --pinned-env v01",
+      "expected_output": "OK nist-measured-alpha-vacuum checks=4 measured_ok=4",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK nist-measured-alpha-vacuum checks",
+        "seconds": 0.1,
+        "trace_sha256": "731ff4503742f0e25a25808fcc16d93c3d080c5d502a22d45718272c24166a14"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a later CODATA adjustment or source correction of the cited table values, or a residual outside the summed uncertainty band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0056.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0057/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0057",
+      "title": "NIST CODATA 2022 measured Bohr/Rydberg consistency (alpha, electron mass, h, c)",
+      "statement_en": "Two uncertainty-aware recomputations of the 2022 CODATA measured relations: Bohr radius a0 = h/(2 pi alpha m_e c), Rydberg constant R_inf = alpha^2 m_e c/(2 h); accepted iff residual lies within the sum of computed and published 1-sigma uncertainties.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published 1-sigma standard uncertainties; computed value accepted iff |computed - published| <= u_computed + u_published, where u_computed is conservative absolute uncertainty propagated by Decimal dual numbers through the frozen expression (exact SI constants carry u=0; published uncertainties summed on +,-,*,/; |p|*relative for powers)",
+      "direction_rule": "agreement iff every registered measured NIST row is reproduced within the declared uncertainty band; no truncation-prefix acceptance in this lane",
+      "cut_grid": "2 measured-row checks of NIST CODATA 2022, group nist-measured-atom-recoil",
+      "backend": "python-decimal-dual-uncertainty",
+      "n_supplied": 1,
+      "command": "python checker/test_nist_measured_atom_recoil.py --pinned-env v01",
+      "expected_output": "OK nist-measured-atom-recoil checks=2 measured_ok=2",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK nist-measured-atom-recoil checks",
+        "seconds": 0.1,
+        "trace_sha256": "68291bc372022a1e58e0f6f533c1798f60865329ca62fcbb87ccbaf23b366154"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a later CODATA adjustment or source correction of the cited table values, or a residual outside the summed uncertainty band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0057.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0058/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0058",
+      "title": "CCCBDB experimental rotational constants (H2O, H2CO) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules, four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot, group cccbdb-rot-water-formaldehyde",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_water_formaldehyde.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-water-formaldehyde checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-water-formaldehyde checks",
+        "seconds": 0.1,
+        "trace_sha256": "b77bbee2d5a96ce3be0b25cddf8c551878d26e2ee6b104f2157acf0fa0cf3a3d"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0058.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0059/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0059",
+      "title": "CCCBDB experimental rotational constants (CH3OH, CH3COCH3) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules, four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot, group cccbdb-rot-methanol-acetone",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_methanol_acetone.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-methanol-acetone checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-methanol-acetone checks",
+        "seconds": 0.1,
+        "trace_sha256": "9180fd3e7fea7178208a1b28c16e6d8cdc074be2d97bf2bb2b9b72e824a3bbdb"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0059.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0060/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0060",
+      "title": "CCCBDB experimental rotational constants (C6H6, CH4) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules, four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot, group cccbdb-rot-benzene-methane",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_benzene_methane.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-benzene-methane checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-benzene-methane checks",
+        "seconds": 0.1,
+        "trace_sha256": "2fa4b10046ce15fe3e0c8d490dce3c30e66f07db1a9302c06910cb19884792de"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0060.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0061/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0061",
+      "title": "QM9 frozen prefix slice (gdb_1..gdb_48) thermochemistry and HOMO-LUMO gap recomputation",
+      "statement_en": "For each of 48 molecules (gdb_1..gdb_48) in a frozen 96-row prefix slice of the DeepChem QM9 CSV, two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
+      "direction_rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 prefix slice, group qm9-thermo-gap-gdb-1-to-48",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_qm9_thermo_gap_gdb_1_to_48.py --pinned-env v01",
+      "expected_output": "OK qm9-thermo-gap-gdb-1-to-48 checks=96 measured_ok=96",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK qm9-thermo-gap-gdb-1-to-48 checks",
+        "seconds": 0.2,
+        "trace_sha256": "e362a025f43aec3010bcc528ffd84941eeee0fcdb6cca47ff6b97118863198bc"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen QM9 prefix slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0061.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0062/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0062",
+      "title": "QM9 frozen prefix slice (gdb_49..gdb_96) thermochemistry and HOMO-LUMO gap recomputation",
+      "statement_en": "For each of 48 molecules (gdb_49..gdb_96) in a frozen 96-row prefix slice of the DeepChem QM9 CSV, two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
+      "direction_rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 prefix slice, group qm9-thermo-gap-gdb-49-to-96",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_qm9_thermo_gap_gdb_49_to_96.py --pinned-env v01",
+      "expected_output": "OK qm9-thermo-gap-gdb-49-to-96 checks=96 measured_ok=96",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK qm9-thermo-gap-gdb-49-to-96 checks",
+        "seconds": 0.1,
+        "trace_sha256": "676c94999b09ebe2c1fbff397ccd4705df492e2e88617961a488caea5f676bcc"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen QM9 prefix slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0062.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0063/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0063",
+      "title": "CCCBDB experimental rotational constants (CH3CH2OH (Ethanol), NH3 (Ammonia)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3CH2OH (Ethanol), NH3 (Ammonia)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch b, group cccbdb-rot-ethanol-ammonia",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_ethanol_ammonia.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-ethanol-ammonia checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-ethanol-ammonia checks",
+        "seconds": 0.1,
+        "trace_sha256": "8f03ff328f1dd13dd299584efce961213bc9955db496229fdd978521304fa674"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0063.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0064/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0064",
+      "title": "CCCBDB experimental rotational constants (C2H6 (Ethane), C2H4 (Ethylene)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (C2H6 (Ethane), C2H4 (Ethylene)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch b, group cccbdb-rot-ethane-ethylene",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_ethane_ethylene.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-ethane-ethylene checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-ethane-ethylene checks",
+        "seconds": 0.1,
+        "trace_sha256": "100eb3c12c00041146330f4a26258c408ba470bf1e91e2f8dd22128ece9d155d"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0064.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0065/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0065",
+      "title": "CCCBDB experimental rotational constants (C3H8 (Propane), CH2CHCH3 (Propene)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (C3H8 (Propane), CH2CHCH3 (Propene)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch b, group cccbdb-rot-propane-propene",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_propane_propene.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-propane-propene checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-propane-propene checks",
+        "seconds": 0.1,
+        "trace_sha256": "6486ff6feef34891aaf5a81633fd77bd87e8f0e5137db58784a8f2438f1011e5"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0065.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0066/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0066",
+      "title": "CCCBDB experimental rotational constants (CH3OCH3 (Dimethyl ether), CH3CHO (Acetaldehyde)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3OCH3 (Dimethyl ether), CH3CHO (Acetaldehyde)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch b, group cccbdb-rot-dimethyl-ether-acetaldehyde",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_dimethyl_ether_acetaldehyde.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-dimethyl-ether-acetaldehyde checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-dimethyl-ether-acetaldehyde checks",
+        "seconds": 0.1,
+        "trace_sha256": "765d808f58d1361d534317083a4a66a441833c0ba8c7fed147b96b557a2bdded"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0066.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0067/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0067",
+      "title": "CCCBDB experimental rotational constants (CH3NH2 (methyl amine), HCOOH (Formic acid)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3NH2 (methyl amine), HCOOH (Formic acid)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch b, group cccbdb-rot-methylamine-formic-acid",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_methylamine_formic_acid.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-methylamine-formic-acid checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-methylamine-formic-acid checks",
+        "seconds": 0.1,
+        "trace_sha256": "3a661cd0186f5335741f2b18eccea6a7f302a18c8f9e9bc5f454730524e2c8c1"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0067.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0068/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0068",
+      "title": "QM9 frozen prefix slice (gdb_97..gdb_144) thermochemistry and HOMO-LUMO gap recomputation",
+      "statement_en": "For each of 48 molecules (gdb_97..gdb_144) in a frozen slice of the DeepChem QM9 CSV (HTTP range 0-50000, selected ids), two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
+      "direction_rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 slice, group qm9-thermo-gap-gdb-97-to-144",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_qm9_thermo_gap_gdb_97_to_144.py --pinned-env v01",
+      "expected_output": "OK qm9-thermo-gap-gdb-97-to-144 checks=96 measured_ok=96",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK qm9-thermo-gap-gdb-97-to-144 checks",
+        "seconds": 0.2,
+        "trace_sha256": "56491f1ba5d8da084253937e4736625d666f3ea5180a5a10a59a3ee2d8b6f56f"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen QM9 slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0068.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0069/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0069",
+      "title": "QM9 frozen prefix slice (gdb_145..gdb_192) thermochemistry and HOMO-LUMO gap recomputation",
+      "statement_en": "For each of 48 molecules (gdb_145..gdb_192) in a frozen slice of the DeepChem QM9 CSV (HTTP range 0-50000, selected ids), two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
+      "direction_rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 slice, group qm9-thermo-gap-gdb-145-to-192",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_qm9_thermo_gap_gdb_145_to_192.py --pinned-env v01",
+      "expected_output": "OK qm9-thermo-gap-gdb-145-to-192 checks=96 measured_ok=96",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK qm9-thermo-gap-gdb-145-to-192 checks",
+        "seconds": 0.1,
+        "trace_sha256": "e1ae5560b144f164207cc4389887acf0308448c39463adb734522961cec951d3"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen QM9 slice yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0069.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0070/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0070",
+      "title": "CCCBDB experimental rotational constants (CH3CH(CH3)CH3 (Isobutane), C3H6 (Cyclopropane)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3CH(CH3)CH3 (Isobutane), C3H6 (Cyclopropane)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-isobutane-cyclopropane",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_isobutane_cyclopropane.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-isobutane-cyclopropane checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-isobutane-cyclopropane checks",
+        "seconds": 0.1,
+        "trace_sha256": "6417040f4f04a1e810daf2b7160c45e893bc721e771e9ccae382a2da6873e827"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0070.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0071/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0071",
+      "title": "CCCBDB experimental rotational constants (C2H4O (Ethylene oxide), CH3COOH (Acetic acid)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (C2H4O (Ethylene oxide), CH3COOH (Acetic acid)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-ethylene-oxide-acetic-acid",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_ethylene_oxide_acetic_acid.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-ethylene-oxide-acetic-acid checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-ethylene-oxide-acetic-acid checks",
+        "seconds": 0.1,
+        "trace_sha256": "dd0393f03088bbd98ae0fd2c1f06c4a0161d892f30555ec545a8b1864d74926a"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0071.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0072/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0072",
+      "title": "CCCBDB experimental rotational constants (CH3OCHO (methyl formate), CH3NHCH3 (Dimethylamine)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3OCHO (methyl formate), CH3NHCH3 (Dimethylamine)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-methyl-formate-dimethylamine",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_methyl_formate_dimethylamine.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-methyl-formate-dimethylamine checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-methyl-formate-dimethylamine checks",
+        "seconds": 0.1,
+        "trace_sha256": "ff8983cb1cae96c23da488361d0d7f5f45cab0e381d675ff4456d30014758e7c"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0072.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0073/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0073",
+      "title": "CCCBDB experimental rotational constants (CH3NO2 (Methane, nitro-), CH2Cl2 (Methylene chloride)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3NO2 (Methane, nitro-), CH2Cl2 (Methylene chloride)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-nitromethane-dichloromethane",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_nitromethane_dichloromethane.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-nitromethane-dichloromethane checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-nitromethane-dichloromethane checks",
+        "seconds": 0.1,
+        "trace_sha256": "10b949ae9ff91e0d8bb382d0b1726d0db64d4342ecde4418505e80f5ea39a552"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0073.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0074/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0074",
+      "title": "CCCBDB experimental rotational constants (CH3CCH (propyne), CH3CH2Cl (Ethyl chloride)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3CCH (propyne), CH3CH2Cl (Ethyl chloride)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-propyne-ethyl-chloride",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_propyne_ethyl_chloride.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-propyne-ethyl-chloride checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-propyne-ethyl-chloride checks",
+        "seconds": 0.1,
+        "trace_sha256": "00147d6e1c63729d457b917ee0413e163149541b061cbf68ab14e62a9d28564d"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0074.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0075/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0075",
+      "title": "CCCBDB experimental rotational constants (CH3CH2NH2 (Ethylamine), CH3CN (Acetonitrile)) recomputed with product-of-moments identity",
+      "statement_en": "For each of two molecules (CH3CH2NH2 (Ethylamine), CH3CN (Acetonitrile)), four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
+      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
+      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot batch c, group cccbdb-rot-ethylamine-acetonitrile",
+      "backend": "python-decimal-rounding-band",
+      "n_supplied": 1,
+      "command": "python checker/test_cccbdb_rot_ethylamine_acetonitrile.py --pinned-env v01",
+      "expected_output": "OK cccbdb-rot-ethylamine-acetonitrile checks=8 measured_ok=8",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK cccbdb-rot-ethylamine-acetonitrile checks",
+        "seconds": 0.2,
+        "trace_sha256": "5b992d2f47a1961662886c4360dbc2f04244668d2048641dd02f1f2fdc8d6bf9"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0075.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0076/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0076",
+      "title": "CAPD::DynSys pendulum box enclosure s2(t=2) recomputed with interval Taylor arithmetic",
+      "statement_en": "For the pendulum system x' = v, v' = -sin(x) with initial box (x(0), v(0)) in [2,3] x [2,3] (the smallest interval vector containing the line segment x'(0) = 5 - x(0)), a degree-12 Taylor interval integrator with step 0.01 and directed outward rounding yields x(2) in [4.846172, 10.624846], v(2) in [0.634196, 4.818377]; both recomputed intervals lie inside the published CAPD::DynSys s2(t=2) output rounded to 6 digits, x in [4.4177, 11.7408], v in [-0.930075, 6.3727].",
+      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
+      "tolerance_band": "published CAPD s2(t=2) output rounded to 6 digits: x in [4.4177, 11.7408], v in [-0.930075, 6.3727]; acceptance iff the directed interval Taylor recomputation is contained in those bands, with 1e-12 padding in interval sin/cos and directed nextafter rounding at every float operation",
+      "direction_rule": "agreement iff the recomputed x and v intervals are both nonempty and contained in the published 6-digit CAPD bands; no pointwise or exact-equality acceptance",
+      "cut_grid": "2 containment checks (x(2), v(2)) for one initial box [2,3]x[2,3] and time T=2",
+      "backend": "python-interval-taylor",
+      "n_supplied": 1,
+      "command": "python checker/test_capd_pendulum_s2.py --pinned-env v01",
+      "expected_output": "OK capd-pendulum-s2 checks=2 contained=2 s2_x=[4.846172,10.624846] s2_v=[0.634196,4.818377]",
+      "state": "ADMISSIBLE",
+      "missing": [],
+      "receipt": {
+        "exit_code": 0,
+        "matched": "OK capd-pendulum-s2 checks",
+        "seconds": 0.3,
+        "trace_sha256": "d9de8bf9763d47ac47de9250add2b05c8721f949e7c7cdc3d3c7e7cf497dbf69"
+      },
+      "refutation_shape": [
+        "re-running the pinned command on the frozen source snapshot yields a different verdict line or exit != 0 => FALSIFIED",
+        "a recomputed interval not contained in the published CAPD s2(t=2) bands, or a changed published output/source hash => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0076.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 47
+  "count": 76
 }
