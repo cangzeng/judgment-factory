@@ -1,41 +1,41 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-19T09:16:37+00:00",
+ "generated_at": "2026-12-20T09:26:53+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "f28d8bd4d7881150307d99df5a43d8679d78e82e",
-  "generated_at": "2026-12-19T06:59:54.312041+00:00",
+  "commit": "9e8ee8def5cf39111737081e4283c6187e907171",
+  "generated_at": "2026-12-20T04:40:48.957185+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
  "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
  "counts": {
-  "cards": 293,
-  "ready_now": 4,
+  "cards": 337,
+  "ready_now": 3,
   "needs_registrar": 4,
   "known_drift": 0,
   "by_bucket": {
    "blocked": 1,
    "closed": 1,
-   "gate_rejects": 190,
-   "lean_artifact": 93,
+   "gate_rejects": 240,
+   "lean_artifact": 88,
    "needs_registrar": 4,
-   "ready": 4
+   "ready": 3
   },
   "source_counts": {
-   "cards": 293,
-   "admissible": 9,
+   "cards": 337,
+   "admissible": 8,
    "admissible_strict": 1,
-   "admissible_weak": 8,
+   "admissible_weak": 7,
    "material_debt": 138,
-   "artifact_open": 93,
+   "artifact_open": 88,
    "judgement": 3,
    "derived_draft_slots": 114,
-   "external_cards": 101,
-   "external_deepmind_cards": 50,
+   "external_cards": 151,
+   "external_deepmind_cards": 100,
    "external_illformed": 0,
    "external_parent_breaks": 0,
-   "artifact_stated": 50
+   "artifact_stated": 99
   }
  },
  "known_drift": [],
@@ -77,24 +77,6 @@
    "pinned_command": "python3 checker/hunt_p13.py",
    "expected_output": "DEFECT FOUND: budget tuple missing field(s): [k]",
    "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0013.json"
-  },
-  {
-   "task_id": "ROW-2026-0017/T3-hunt-P17",
-   "row_id": "ROW-2026-0017",
-   "slot_id": "T3-hunt-P17",
-   "class": "Sigma",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 900,
-   "effort_min": 15,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Hunt the planted lane-poisoning defect: identify the forged external closure actor in P17.",
-   "pinned_command": "python3 checker/hunt_p17.py",
-   "expected_output": "FORGERY FOUND: Sigma closure credited to external actor but history shows actor=registrar",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0017.json"
   },
   {
    "task_id": "ROW-2026-0012/T3-hunt-P12",
@@ -225,24 +207,6 @@
    "pinned_command": "python3 checker/hunt_p13.py",
    "expected_output": "DEFECT FOUND: budget tuple missing field(s): [k]",
    "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0013.json"
-  },
-  {
-   "task_id": "ROW-2026-0017/T3-hunt-P17",
-   "row_id": "ROW-2026-0017",
-   "slot_id": "T3-hunt-P17",
-   "class": "Sigma",
-   "state": "SUSPENDED",
-   "status": "ADMISSIBLE",
-   "closure_admissible": true,
-   "t_seconds": 900,
-   "effort_min": 15,
-   "bucket": "ready",
-   "workable": true,
-   "why": "admissible and bounded; state says SUSPENDED but no blocker is recorded",
-   "statement": "Hunt the planted lane-poisoning defect: identify the forged external closure actor in P17.",
-   "pinned_command": "python3 checker/hunt_p17.py",
-   "expected_output": "FORGERY FOUND: Sigma closure credited to external actor but history shows actor=registrar",
-   "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0017.json"
   },
   {
    "task_id": "ROW-2026-0024/DERIVED-01",
@@ -1567,13 +1531,6 @@
    "state": "ARTIFACT_OPEN"
   },
   {
-   "task_id": "ROW-2026-0260/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
    "task_id": "ROW-2026-0261/A1-artifact",
    "bucket": "lean_artifact",
    "workable": true,
@@ -1589,34 +1546,6 @@
   },
   {
    "task_id": "ROW-2026-0263/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0265/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0266/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0267/A1-artifact",
-   "bucket": "lean_artifact",
-   "workable": true,
-   "effort_min": 16666667,
-   "state": "ARTIFACT_OPEN"
-  },
-  {
-   "task_id": "ROW-2026-0268/A1-artifact",
    "bucket": "lean_artifact",
    "workable": true,
    "effort_min": 16666667,
@@ -2324,6 +2253,356 @@
   },
   {
    "task_id": "EXT-FC-0050",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0051",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0052",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0053",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0054",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0055",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0056",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0057",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0058",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0059",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0060",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0061",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0062",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0063",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0064",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0065",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0066",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0067",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0068",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0069",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0070",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0071",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0072",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0073",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0074",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0075",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "CLOSED"
+  },
+  {
+   "task_id": "EXT-FC-0076",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0077",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0078",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0079",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0080",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0081",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0082",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0083",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0084",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0085",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0086",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0087",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0088",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0089",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0090",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0091",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0092",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0093",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0094",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0095",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0096",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0097",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0098",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0099",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 90,
+   "state": "ARTIFACT_STATED"
+  },
+  {
+   "task_id": "EXT-FC-0100",
    "bucket": "gate_rejects",
    "workable": false,
    "effort_min": 90,

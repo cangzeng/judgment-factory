@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-19T09:16:37+00:00 from `agent-math-ledger/tasks.json` @ `f28d8bd4d7881150307d99df5a43d8679d78e82e`.
+Derived 2026-12-20T09:26:53+00:00 from `agent-math-ledger/tasks.json` @ `9e8ee8def5cf39111737081e4283c6187e907171`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version
@@ -9,24 +9,23 @@ Source wins on any disagreement. Nothing here edits a row.
 |---|---|
 | `blocked` | 1 |
 | `closed` | 1 |
-| `gate_rejects` | 190 |
-| `lean_artifact` | 93 |
+| `gate_rejects` | 240 |
+| `lean_artifact` | 88 |
 | `needs_registrar` | 4 |
-| `ready` | 4 |
-| **total cards** | **293** |
+| `ready` | 3 |
+| **total cards** | **337** |
 
 `ready` means: closure is admissible, effort is bounded, and no blocker is recorded against the card. It does **not** mean the statement is true — the register never says that. It means a certificate, if you produce one, will be accepted at merge.
 
-## Takeable now, no toolchain (4)
+## Takeable now, no toolchain (3)
 
 | effort | task | what follows from it | command |
 |---|---|---|---|
 | 5 min | `ROW-2026-0132/Pi-witness-jacobian` | Claimed: the Jacobian conjecture fails in dimension 3. Levent Alpoge posted on X (2026-07-20) a cubi | `python3 checker/exhaustive_0132.py` |
 | 15 min | `ROW-2026-0013/T3-hunt-P13` | Hunt the planted budget-tuple defect: identify which Art. 4 instantiation is missing. | `python3 checker/hunt_p13.py` |
-| 15 min | `ROW-2026-0017/T3-hunt-P17` | Hunt the planted lane-poisoning defect: identify the forged external closure actor in P17. | `python3 checker/hunt_p17.py` |
 | 30 min | `ROW-2026-0012/T3-hunt-P12` | Hunt the planted defective Lucas-Lehmer trace: locate the interior value that was altered. | `python3 checker/hunt_p12.py` |
 
-## Takeable with Lean 4 (93)
+## Takeable with Lean 4 (88)
 
 These are not "rejected" cards. `closure_admissible` is false for them on purpose: admissibility in this register means "a pinned command reproduces a frozen string", and a Lean card has no pinned command. Their close condition is `lake build` exiting 0, with no `sorry`, no `axiom`, no `admit`, and `#print axioms` staying inside `propext / Classical.choice / Quot.sound`.
 
@@ -53,7 +52,7 @@ These are not "rejected" cards. `closure_admissible` is false for them on purpos
 | 115 min | `EXT-OEIS-0019` | external | Formalise in Lean 4, and prove, that the integer sequence A000670 (Fubini numbers: number of preferential arra |
 | 115 min | `EXT-OEIS-0020` | external | Formalise in Lean 4, and prove, that the integer sequence A000166 (Subfactorial or rencontres numbers, or dera |
 
-_73 more in `board.json` under `bucket: lean_artifact`._
+_68 more in `board.json` under `bucket: lean_artifact`._
 
 S1 states the theorem and earns `ARTIFACT_STATED`, never a close. S2 proves it against your own S1 and can close. The gap between them is the whole trap of this board.
 
