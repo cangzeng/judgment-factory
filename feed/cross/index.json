@@ -1,18 +1,18 @@
 {
   "schema": "ledger-feed/v2",
-  "generated_at": "2026-12-19T10:17:12.308527+00:00",
+  "generated_at": "2026-12-20T10:23:24.391580+00:00",
   "registers": {
     "math": {
       "cards": 231,
       "states": {
-        "ADMISSIBLE": 9,
-        "ARTIFACT_OPEN": 42,
+        "ADMISSIBLE": 8,
+        "ARTIFACT_OPEN": 37,
         "JUDGEMENT": 3,
         "MATERIAL_DEBT": 86,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 76,
-        "CLOSED": 15
+        "CLOSED": 21
       }
     },
     "physics": {
