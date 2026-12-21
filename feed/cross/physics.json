@@ -1856,32 +1856,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0048/measure",
+      "card_id": "PHY-0048/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0048",
       "title": "Finite-capacity cutoff arithmetic n*=C+1 and excess 2^C (Truncation B, machine check one)",
       "statement_en": "For finite capacity C bits, the first indistinguishable level satisfies n*=C+1 and the state-number excess is 2^C; at C in {2,4,8,16,32}: n* = 3,5,9,17,33 and excess = 4,16,256,65536,4294967296.",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "exact integer equality on all five C values (no tolerance)",
-      "direction_rule": "agreement iff computed (n*, excess) equals the registered table for every C in {2,4,8,16,32}",
-      "cut_grid": "C in {2,4,8,16,32}, five finite cases",
-      "backend": "python-exact-integer",
-      "n_supplied": 1,
-      "command": "python checker/test_trunc_b_mc1.py --pinned-env v01",
-      "expected_output": "OK trunc-b-mc1 cases=5 nstar=3,5,9,17,33 excess_ok=5",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK trunc-b-mc1 cases",
-        "seconds": 0.1,
-        "trace_sha256": "9efa61720720abb4600cfb1edf6f932f5c2becdfa9fd75a8594c47824445c731"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
-        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0048.json",
       "residual_code": null,
       "premise_account": {
@@ -1899,32 +1884,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0049/measure",
+      "card_id": "PHY-0049/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0049",
       "title": "Area-type capacity bound pi*R^2 and density 3/(4R) at four scales (Truncation B, machine check two)",
       "statement_en": "For an area-type capacity upper bound proportional to R^2 and volume proportional to R^3, registered readings at R in {1,10,100,1000} are capacity 3.14, 314.16, 31415.93, 3141592.65 and information density 0.750000, 0.075000, 0.007500, 0.000750, strictly decreasing and bounded.",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "round-to-2dp capacity and round-to-6dp density exact on four registered scales",
-      "direction_rule": "agreement iff capacity rounded to 2 decimals and density rounded to 6 decimals equal the registered readings and density is strictly decreasing",
-      "cut_grid": "R in {1,10,100,1000}",
-      "backend": "python-float-2dp-6dp",
-      "n_supplied": 1,
-      "command": "python checker/test_trunc_b_mc2.py --pinned-env v01",
-      "expected_output": "OK trunc-b-mc2 scales=4 cap=3.14,314.16,31415.93,3141592.65 density_ok=4",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK trunc-b-mc2 scales",
-        "seconds": 0.1,
-        "trace_sha256": "5808fc6a286b7c478575bced0eec1da5e6eb5616d832950c4176e294f872a809"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
-        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0049.json",
       "residual_code": null,
       "premise_account": {
@@ -3101,7 +3071,2079 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "PHY-0077/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0077",
+      "title": "DX-P50-01: OQP-13: 2 维互相无偏基数量（已解基准）",
+      "statement_en": "theorem mutuallyUnbiasedBases_dim2 : IsMaxMUBCount 2 3",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0077.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0078/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0078",
+      "title": "DX-P50-02: OQP-13: 互相无偏基（dim 6）",
+      "statement_en": "theorem mutuallyUnbiasedBases_dim6 : IsMaxMUBCount 6 (mutuallyUnbiasedBases_dim6.answer)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0078.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0079/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0079",
+      "title": "DX-P50-03: OQP-13: 互相无偏基（dim 10）",
+      "statement_en": "theorem mutuallyUnbiasedBases_dim10 : IsMaxMUBCount 10 (mutuallyUnbiasedBases_dim10.answer)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0079.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0080/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0080",
+      "title": "DX-P50-04: OQP-13: 互相无偏基（dim 12）",
+      "statement_en": "theorem mutuallyUnbiasedBases_dim12 : IsMaxMUBCount 12 (mutuallyUnbiasedBases_dim12.answer)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0080.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0081/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0081",
+      "title": "DX-P50-05: OQP-13: 互相无偏基（dim 14）",
+      "statement_en": "theorem mutuallyUnbiasedBases_dim14 : IsMaxMUBCount 14 (mutuallyUnbiasedBases_dim14.answer)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0081.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0082/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0082",
+      "title": "DX-P50-06: OQP-13: 互相无偏基（dim 15）",
+      "statement_en": "theorem mutuallyUnbiasedBases_dim15 : IsMaxMUBCount 15 (mutuallyUnbiasedBases_dim15.answer)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0082.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0083/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0083",
+      "title": "DX-P50-07: OQP-13: 互相无偏基一般问题",
+      "statement_en": "theorem mutuallyUnbiasedBases (d : ℕ) (hd : 2 ≤ d) : IsMaxMUBCount d (mutuallyUnbiasedBases.answer d)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0083.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0084/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0084",
+      "title": "DX-P50-08: OQP-14: 含恒等误差模型的码维数下界（已解基准）",
+      "statement_en": "theorem tough_error_models.variants.lower_bound_of_one_mem (e n : ℕ) (E : Submodule ℂ (Op n)) (hE : Module.finrank ℂ E = e) (h1 : (1 : Op n) ∈ E) : ∃ C : Submodule ℂ (Hilb n), CorrectsErrors C E ∧ (n : ℝ) / (e ^ 2 * (e ^ 2 + 1)) ≤ Module.finrank ℂ C",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0084.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0085/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0085",
+      "title": "DX-P50-09: OQP-14: tough error models 码维数",
+      "statement_en": "theorem tough_error_models (e n : ℕ) (he : e ≤ n ^ 2) : IsMaxGuaranteedCodeDim e n (tough_error_models.answer e n)",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0085.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0086/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0086",
+      "title": "DX-P50-10: OQP-15: 绝对 PPT 与绝对可分",
+      "statement_en": "theorem separability_from_spectrum : ∀ (N M : ℕ) (ρ : Matrix (Fin N × Fin M) (Fin N × Fin M) ℂ), IsDensityMatrix ρ → IsAbsolutelyPPT ρ → IsAbsolutelySeparable ρ",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0086.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0087/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0087",
+      "title": "DX-P50-11: OQP-18: 两比特态 bi-negativity（已解基准）",
+      "statement_en": "theorem qubit_binegativity : ∀ σ : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ, IsDensityMatrix σ → (partialTranspose (cfc (fun x : ℝ => |x|) (partialTranspose σ))).PosSemidef",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0087.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0088/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0088",
+      "title": "DX-P50-12: OQP-23: SIC-POVM 存在性（dim 56）",
+      "statement_en": "theorem hasSICPOVM_56 : HasSICPOVM 56",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0088.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0089/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0089",
+      "title": "DX-P50-13: OQP-23: SIC-POVM 存在性（dim 58）",
+      "statement_en": "theorem hasSICPOVM_58 : HasSICPOVM 58",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0089.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0090/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0090",
+      "title": "DX-P50-14: OQP-23: SIC-POVM 存在性（dim 59）",
+      "statement_en": "theorem hasSICPOVM_59 : HasSICPOVM 59",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0090.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0091/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0091",
+      "title": "DX-P50-15: OQP-23: SIC-POVM 存在性（dim 60）",
+      "statement_en": "theorem hasSICPOVM_60 : HasSICPOVM 60",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0091.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0092/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0092",
+      "title": "DX-P50-16: OQP-23: SIC-POVM 存在性（dim 64）",
+      "statement_en": "theorem hasSICPOVM_64 : HasSICPOVM 64",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0092.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0093/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0093",
+      "title": "DX-P50-17: OQP-23: SIC-POVM 存在性（dim 68）",
+      "statement_en": "theorem hasSICPOVM_68 : HasSICPOVM 68",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0093.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0094/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0094",
+      "title": "DX-P50-18: OQP-23: SIC-POVM 存在性（dim 69）",
+      "statement_en": "theorem hasSICPOVM_69 : HasSICPOVM 69",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0094.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0095/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0095",
+      "title": "DX-P50-19: OQP-23: SIC-POVM 存在性（dim 70）",
+      "statement_en": "theorem hasSICPOVM_70 : HasSICPOVM 70",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0095.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0096/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0096",
+      "title": "DX-P50-20: OQP-23: SIC-POVM 存在性（dim 71）",
+      "statement_en": "theorem hasSICPOVM_71 : HasSICPOVM 71",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0096.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0097/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0097",
+      "title": "DX-P50-21: OQP-23: SIC-POVM 存在性（dim 72）",
+      "statement_en": "theorem hasSICPOVM_72 : HasSICPOVM 72",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0097.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0098/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0098",
+      "title": "DX-P50-22: OQP-23: SIC-POVM 存在性（dim 75）",
+      "statement_en": "theorem hasSICPOVM_75 : HasSICPOVM 75",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0098.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0099/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0099",
+      "title": "DX-P50-23: OQP-23: SIC-POVM 一般存在性",
+      "statement_en": "theorem sicPOVMs : ∀ d : ℕ, 1 ≤ d → HasSICPOVM d",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0099.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0100/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0100",
+      "title": "DX-P50-24: OQP-35: AME(2,d) 存在性（已解基准）",
+      "statement_en": "theorem ame_2_exists {d : ℕ} (hd : 2 ≤ d) : ExistsAME 2 d",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0100.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0101/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0101",
+      "title": "DX-P50-25: OQP-35: AME(3,d) 存在性（已解基准）",
+      "statement_en": "theorem ame_3_exists {d : ℕ} (hd : 2 ≤ d) : ExistsAME 3 d",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0101.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0102/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0102",
+      "title": "DX-P50-26: OQP-35: AME(2,2) 存在性（已解基准）",
+      "statement_en": "theorem ame_2_2_exists : ExistsAME 2 2",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0102.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0103/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0103",
+      "title": "DX-P50-27: OQP-35: AME(3,2) 存在性（已解基准）",
+      "statement_en": "theorem ame_3_2_exists : ExistsAME 3 2",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0103.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0104/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0104",
+      "title": "DX-P50-28: OQP-35: AME(7,6) 存在性（已解基准）",
+      "statement_en": "theorem ame_7_6_open : ExistsAME 7 6",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0104.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0105/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0105",
+      "title": "DX-P50-29: OQP-35: AME(7,10) 存在性（已解基准）",
+      "statement_en": "theorem ame_7_10_open : ExistsAME 7 10",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0105.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0106/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0106",
+      "title": "DX-P50-30: OQP-35: AME(8,4) 存在性",
+      "statement_en": "theorem ame_8_4_open : ExistsAME 8 4",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0106.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0107/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0107",
+      "title": "DX-P50-31: OQP-35: AME(8,6) 存在性",
+      "statement_en": "theorem ame_8_6_open : ExistsAME 8 6",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0107.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0108/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0108",
+      "title": "DX-P50-32: OQP-35: AME(8,10) 存在性",
+      "statement_en": "theorem ame_8_10_open : ExistsAME 8 10",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0108.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0109/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0109",
+      "title": "DX-P50-33: OQP-35: AME(9,6) 存在性（已解基准）",
+      "statement_en": "theorem ame_9_6_open : ExistsAME 9 6",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream formal_proof is a link only and not locally replayed"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0109.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0110/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0110",
+      "title": "DX-P50-34: OQP-35: AME(9,10) 存在性（已解基准）",
+      "statement_en": "theorem ame_9_10_open : ExistsAME 9 10",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream formal_proof is a link only and not locally replayed"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0110.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0111/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0111",
+      "title": "DX-P50-35: OQP-35: AME(10,6) 存在性",
+      "statement_en": "theorem ame_10_6_open : ExistsAME 10 6",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0111.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0112/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0112",
+      "title": "DX-P50-36: OQP-35: AME(10,10) 存在性",
+      "statement_en": "theorem ame_10_10_open : ExistsAME 10 10",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0112.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0113/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0113",
+      "title": "DX-P50-37: OQP-35: AME(11,3) 存在性",
+      "statement_en": "theorem ame_11_3_open : ExistsAME 11 3",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0113.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0114/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0114",
+      "title": "DX-P50-38: OQP-35: AME(11,6) 存在性",
+      "statement_en": "theorem ame_11_6_open : ExistsAME 11 6",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0114.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0115/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0115",
+      "title": "DX-P50-39: OQP-35: AME(12,6) 存在性",
+      "statement_en": "theorem ame_12_6_open : ExistsAME 12 6",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0115.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0116/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0116",
+      "title": "DX-P50-40: OQP-35: AME(12,10) 存在性",
+      "statement_en": "theorem ame_12_10_open : ExistsAME 12 10",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0116.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0117/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0117",
+      "title": "DX-P50-41: OQP-35: AME 存在性分类",
+      "statement_en": "theorem oqp_35 : {nd : ℕ × ℕ | 2 ≤ nd.1 ∧ 2 ≤ nd.2 ∧ ExistsAME nd.1 nd.2} = oqp_35.answer",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0117.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0118/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0118",
+      "title": "DX-P50-42: OQP-38: PPT 平方猜想反驳（已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture : ¬ PPTSwappingConjecture",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0118.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0119/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0119",
+      "title": "DX-P50-43: OQP-38: PPT 映射复合（dim 10，已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.dim_ten : ¬ PPTCompositionConjecture 10 10 10",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0119.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0120/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0120",
+      "title": "DX-P50-44: OQP-38: 两映射 PPT 平方猜想（已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.maps : ¬ ∀ a b c, PPTCompositionConjecture a b c",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0120.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0121/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0121",
+      "title": "DX-P50-45: OQP-38: PPT 信道平方（dim 21，已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.dim_twenty_one : ¬ PPTSquareConjecture 21",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0121.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0122/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0122",
+      "title": "DX-P50-46: OQP-38: 保迹 PPT 信道平方（已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.channel_square : ¬ ∀ d, PPTSquareConjecture d",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0122.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0123/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0123",
+      "title": "DX-P50-47: OQP-38: PPT 平方（dim 2，已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.dim_two : PPTCompositionConjecture 2 2 2",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0123.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0124/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0124",
+      "title": "DX-P50-48: OQP-38: PPT 平方（dim 3，已解基准）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.dim_three : PPTCompositionConjecture 3 3 3",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "Lean 4 (CIC) via upstream formal_proof or future local proof",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "no recorded clean-clone run in data/run-proof-physics.json",
+        "local Lean 4 compile receipt absent",
+        "upstream reports research solved without a formal_proof link"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0124.json",
+      "residual_code": "NO_HARNESS",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0125/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0125",
+      "title": "DX-P50-49: OQP-38: PPT 平方（dim 4）",
+      "statement_en": "theorem ppt_squared_conjecture.variants.dim_four : PPTCompositionConjecture 4 4 4",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0125.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "PHY-0126/measure",
+      "register": "physics",
+      "kind": "measurement",
+      "row_id": "PHY-0126",
+      "title": "DX-P50-50: OQP-40: refined BMV 下界",
+      "statement_en": "theorem refined_bmv.parts.lower : ∀ (d : ℕ) (A B : Matrix (Fin d) (Fin d) ℂ), A.PosDef → B.PosDef → ∀ n m : ℕ, (cfc Real.exp ((n : ℝ) • cfc Real.log A + (m : ℝ) • cfc Real.log B)).trace.re ≤ (wordTraceAverage A B n m).re",
+      "frozen_window": "2026-12-21T00:00:00Z/2027-12-21T00:00:00Z",
+      "tolerance_band": "不涉及（形式化开放/已解基准；无实验容差）",
+      "direction_rule": "尚未确定；本行只登记源声明，不判 agreement",
+      "cut_grid": "不涉及（形式化开放/已解基准；无冻结样本）",
+      "backend": "none (open-problem inventory)",
+      "n_supplied": 0,
+      "command": null,
+      "expected_output": null,
+      "state": "NOT_A_TASK",
+      "missing": [
+        "open-problem inventory: no frozen command, sealed slice not registered"
+      ],
+      "receipt": null,
+      "refutation_shape": [
+        "a Lean proof of the registered statement at the pinned declaration = closure",
+        "a counterexample or a proof of negation, or source retraction/replacement => new certificate path, never a silent edit"
+      ],
+      "read": "rows/PHY-0126.json",
+      "residual_code": "J_LAYER",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 76
+  "count": 126
 }
