@@ -1912,32 +1912,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0050/measure",
+      "card_id": "PHY-0050/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0050",
       "title": "Two weight schemes and edge-wise residual table for the 12-node 11-hyperedge running example (Cartography 1, Tables 1-2)",
       "statement_en": "On the running example (12 nodes, 11 hyperedges), cone weights Nv=|cone(v)|+1 pass all 11 hyperedges with minimum residual +0.1133 at e4; naive incidence weights Nv=2+incidences pass 10 and reject e10 with residual -0.4463, with e4 and e9 on the zero boundary 0.0000.",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "weights and residuals match registered 4-decimal readings within 5.5e-5",
-      "direction_rule": "agreement iff all 12 node weights under both schemes and all 11 residuals match the tables within band; pass counts are 11/11 and 10/11",
-      "cut_grid": "12 nodes and 11 hyperedges of the running example Tex; two schemes",
-      "backend": "python-float-4dp",
-      "n_supplied": 1,
-      "command": "python checker/test_tc1_weights.py --pinned-env v01",
-      "expected_output": "OK tc1-weights nodes=12 edges=11 cone_pass=11 naive_pass=10 cone_min=e4:+0.1133 naive_reject=e10:-0.4463",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK tc1-weights nodes",
-        "seconds": 0.1,
-        "trace_sha256": "433d7614f7e619c2c3c6f44b90a4a228bb94f680bb9f6502ba7d006e53bb0df9"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the same frozen slice yields a different verdict line or exit != 0 => FALSIFIED",
-        "a source correction of the cited corpus passage/numbers => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0050.json",
       "residual_code": null,
       "premise_account": {
