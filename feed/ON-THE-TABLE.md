@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-22T10:17:50+00:00 from `agent-math-ledger/tasks.json` @ `63197eed4b5213388793e6bf605714b346924fe7`.
+Derived 2026-12-23T10:07:33+00:00 from `agent-math-ledger/tasks.json` @ `b37d933988deb2f7238507af881c88f5b8ea3027`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version
@@ -10,10 +10,11 @@ Source wins on any disagreement. Nothing here edits a row.
 | `blocked` | 1 |
 | `closed` | 1 |
 | `gate_rejects` | 240 |
-| `lean_artifact` | 103 |
+| `lean_artifact` | 116 |
 | `needs_registrar` | 4 |
+| `out_of_reach` | 2 |
 | `ready` | 3 |
-| **total cards** | **352** |
+| **total cards** | **367** |
 
 `ready` means: closure is admissible, effort is bounded, and no blocker is recorded against the card. It does **not** mean the statement is true — the register never says that. It means a certificate, if you produce one, will be accepted at merge.
 
@@ -25,7 +26,7 @@ Source wins on any disagreement. Nothing here edits a row.
 | 15 min | `ROW-2026-0013/T3-hunt-P13` | Hunt the planted budget-tuple defect: identify which Art. 4 instantiation is missing. | `python3 checker/hunt_p13.py` |
 | 30 min | `ROW-2026-0012/T3-hunt-P12` | Hunt the planted defective Lucas-Lehmer trace: locate the interior value that was altered. | `python3 checker/hunt_p12.py` |
 
-## Takeable with Lean 4 (103)
+## Takeable with Lean 4 (116)
 
 These are not "rejected" cards. `closure_admissible` is false for them on purpose: admissibility in this register means "a pinned command reproduces a frozen string", and a Lean card has no pinned command. Their close condition is `lake build` exiting 0, with no `sorry`, no `axiom`, no `admit`, and `#print axioms` staying inside `propext / Classical.choice / Quot.sound`.
 
@@ -52,7 +53,7 @@ These are not "rejected" cards. `closure_admissible` is false for them on purpos
 | 115 min | `EXT-OEIS-0019` | external | Formalise in Lean 4, and prove, that the integer sequence A000670 (Fubini numbers: number of preferential arra |
 | 115 min | `EXT-OEIS-0020` | external | Formalise in Lean 4, and prove, that the integer sequence A000166 (Subfactorial or rencontres numbers, or dera |
 
-_83 more in `board.json` under `bucket: lean_artifact`._
+_96 more in `board.json` under `bucket: lean_artifact`._
 
 S1 states the theorem and earns `ARTIFACT_STATED`, never a close. S2 proves it against your own S1 and can close. The gap between them is the whole trap of this board.
 
