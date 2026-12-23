@@ -1983,32 +1983,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0052/measure",
+      "card_id": "PHY-0052/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0052",
       "title": "NIST CODATA 2022 exact quantum/electrical relations (halved h, e, conductance, Josephson, flux quantum, Cs hyperfine)",
       "statement_en": "Quantum/electrical constants recomputed from the seven SI defining constants: hbar=h/(2*pi), G0=2e^2/h, RK=h/(2e^2), KJ=2e/h, Phi0=h/(2e), and the eV-Hz/K/kg conversions; compared digit-for-digit against the NIST CODATA 2022 complete listing.",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "exact equality for NIST (exact) literals; for literals printed with '...' the computed Decimal must satisfy 0 <= computed - published < one printed-digit unit (truncation-prefix match at 80-digit Decimal precision)",
-      "direction_rule": "agreement iff every registered NIST table row is reproduced under the declared Decimal expression in the same direction and digit prefix",
-      "cut_grid": "12 exact rows of NIST CODATA 2022 complete listing, group nist-exact-quantum-electrical",
-      "backend": "python-exact-decimal",
-      "n_supplied": 1,
-      "command": "python checker/test_nist_exact_quantum_electrical.py --pinned-env v01",
-      "expected_output": "OK nist-exact-quantum-electrical checks=12 exact_ok=4 prefix_ok=8",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK nist-exact-quantum-electrical checks",
-        "seconds": 0.1,
-        "trace_sha256": "3ee671a8104fcbfe7c083443ed06d1527b830c65e9dfb6457d702db23c74589b"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the same frozen NIST snapshot yields a different verdict line or exit != 0 => FALSIFIED",
-        "a later CODATA adjustment or source correction of the cited table values => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0052.json",
       "residual_code": null,
       "premise_account": {

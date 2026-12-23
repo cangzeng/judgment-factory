@@ -9911,7 +9911,496 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0335/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0335",
+      "title": "对字母表大小 m≥4，二阶类型为单点 [w]_2={w} 是否蕴含每个字母出现至多两次？Theorem 7.5 已对任意字母表证明充分方向，Theorem 7.6 的完全枚举对 m=2,3 给出肯定回答；m≥4 的反向蕴含在 C 卷明确留开。",
+      "statement_en": "For alphabet size m ≥ 4, does [w]_2 = {w} imply that every letter of w occurs at most twice? Theorem 7.5 proves the implication from at most twice to singleton for every alphabet, and Theorem 7.6 settles m = 2,3 by complete enumeration; larger alphabets are left open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of the general converse for every alphabet m ≥ 4, or an explicit word w over m ≥ 4 with [w]_2 = {w} and some letter occurring at least three times, with reproducible verification.",
+      "acceptance_sha256": "960260c82afcb42f147d27224727ea9b7d721e80781b1999b6cdbd19c18eb29e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0335.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0336/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0336",
+      "title": "对宽 w≥2、n>w+1 的有限偏序 P，满足 e(P)=(w+1)(w−1)! 的 attainer 的一般分类。D 卷已证 n=w+1 时只有 Q_w 与 Q_w^d，并在 n=5,w=2 的 360 个 labelled attainer 中发现额外同构类（120 个）；n",
+      "statement_en": "Classify all finite posets P of width w ≥ 2 with n > w + 1 and e(P) = (w+1)(w−1)!. Volume D proves the n=w+1 case (Q_w and its dual) and finds one extra isomorphism class among the 360 labelled attainers at n=5,w=2; the general classification is left open. A finite census for n ≤ 6 is attached as a half-product: 640 labelled attainers at n=5 and 5580 at n=6; the 16 isomorphism classes at n=6 are all chain ordinal sums of n=5 attainers or the base pair Q_w, Q_w^d, with no new sporadic class.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A classification of all attainer posets of width w ≥ 2 with n > w+1 and e(P) = (w+1)(w−1)!, with proof, or an explicit new isomorphism class outside the known chain-sum families verified by exact enumeration.",
+      "acceptance_sha256": "7e0048aa18779d6f0e86092b4df2812221414661670b48d5bcb642d011564924",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0336.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0336/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0336",
+      "title": "对宽 w≥2、n>w+1 的有限偏序 P，满足 e(P)=(w+1)(w−1)! 的 attainer 的一般分类。D 卷已证 n=w+1 时只有 Q_w 与 Q_w^d，并在 n=5,w=2 的 360 个 labelled attainer 中发现额外同构类（120 个）；n",
+      "statement_en": "Classify all finite posets P of width w ≥ 2 with n > w + 1 and e(P) = (w+1)(w−1)!. Volume D proves the n=w+1 case (Q_w and its dual) and finds one extra isomorphism class among the 360 labelled attainers at n=5,w=2; the general classification is left open. A finite census for n ≤ 6 is attached as a half-product: 640 labelled attainers at n=5 and 5580 at n=6; the 16 isomorphism classes at n=6 are all chain ordinal sums of n=5 attainers or the base pair Q_w, Q_w^d, with no new sporadic class.",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/poset_attainers_n6.py",
+      "expected_output": "RESULT: N6_ATTAINER_CENSUS_PASS",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0336.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0337/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0337",
+      "title": "一阶矩给出的不可满足充分条件约为 m > n·2^k ln 2，而随机 k-公式的经验阈值远低于此；如何用二阶矩或更锐利的局部引理缩小差距，E 卷声明其计数框架不提供。",
+      "statement_en": "The first-moment sufficient condition for unsatisfiability is about m > n·2^k ln 2, while empirical thresholds for random k-clause formulas are far lower; closing the gap needs a second moment or a sharper local lemma, which the counting framework does not provide.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof closing or quantitatively narrowing the gap between the first-moment bound and the true threshold, with explicit constants, or a verified disproof of a stated bound.",
+      "acceptance_sha256": "a2e03a36886c85ce92dff7c505d7fd6bb120936b20f5d8e3bac1579e994c0188",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0337.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0338/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0338",
+      "title": "E 卷 §3.5 证明 Horn 类上 zero deficit 属于 P；Horn 与全 CNF 之间还有 2-CNF、可重命名 Horn、q-Horn 等可判定类，但各类的边界在哪里、判定复杂度如何，E 卷明确未处理。",
+      "statement_en": "Section 3.5 proves that zero deficit is in P on the Horn class; between Horn and all CNF there are further decidable classes such as 2-CNF, renamable Horn and q-Horn formulas, and where the boundary of each lies and what its decision complexity is are not treated.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A precise boundary or decision-complexity theorem for at least one decidable class strictly between Horn and all CNF, or a separation/no-go proof for a stated class.",
+      "acceptance_sha256": "8950e0298028480afc8eea416e459e8b53065faf3b101b9eb7185dd0e845fec8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0338.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0339/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0339",
+      "title": "E 卷 §3.6 只证明下界；在哪些码率下存在达到该界的码需要典型集与随机编码工具，属于 E 卷未发展的另一组仪器。",
+      "statement_en": "Section 3.6 proves only the lower bound; at which rates a code attains it requires typical sets and random coding, which is another set of instruments not developed in the volume.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of attainability of the rate–distortion bound at stated rates (or a proof of non-attainability), with the coding construction or obstruction verified.",
+      "acceptance_sha256": "74579dda07600363cd328eec4e02fe5e28f38687202c4c4de88b8ae2d49cfe50",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0339.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0340/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0340",
+      "title": "F 卷 Theorem 3.8 的 automatic naturality 完全依赖源范畴是偏序集（每 Hom 集至多一个元素）。对 Hom 集更大的范畴，自然性方块需逐一验证；是否存在介于其间的“半 thin”范畴（如每个 Hom 集是预序或等价关系）使自然性仍可逐点判定，F",
+      "statement_en": "The automatic naturality of Theorem 3.8 relies entirely on the source being a poset (at most one element per Hom set). For categories with larger Hom sets the naturality squares must be checked one by one; whether a class of half-thin categories still admits pointwise naturality is not discussed.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that a named class of half-thin categories satisfies automatic naturality, or an explicit counterexample showing pointwise decidability fails.",
+      "acceptance_sha256": "7ff9128e56a00bd755708b3abdbd859a0e65cc986cdd11a0fbdf6d88e44dd1ca",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0340.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0341/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0341",
+      "title": "F 卷所有定理都在普通（一维）范畴层；引入 2-态射（自然变换之间的变换）后，伴随与 Yoneda 引理的二维版本需要 pseudo-functor、bicategory 等软化；这一层是否提供新的可检查“逐层记账”判据，F 卷留开。",
+      "statement_en": "All theorems are at the level of ordinary (one-dimensional) categories; once 2-morphisms are admitted, two-dimensional versions of adjunctions and of the Yoneda lemma require softification (pseudo-functors, bicategories). Whether that layer offers new checkable criteria for bookkeeping layer by layer is open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A two-dimensional (bicategory/pseudo-functor) formulation with new checkable bookkeeping criteria and at least one proved theorem, or a no-go statement.",
+      "acceptance_sha256": "101766f2b1d5de806c14b8534ca62ca9e84453e843668d9150c7448f95a8e312",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0341.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0342/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0342",
+      "title": "F 卷 Proposition 5.4 只给单向构造：从一致的 transition maps 到总偏序。反向地，给定总偏序 E 与保序投影 p:E→B，何时存在相容 transition maps 使 (3) 恰好恢复 E 的序（作为 fibration 的 cleavage）",
+      "statement_en": "Proposition 5.4 gives only the one-way construction from consistent transition maps to the total poset. Conversely, given a total poset E and an order-preserving projection p: E → B, when do compatible transition maps exist such that (3) recovers exactly the order of E (as a cleavage of a fibration)? A precise statement and proof are left open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A necessary-and-sufficient condition for compatible transition maps recovering E (as a cleavage of a fibration), with proof, or an explicit obstruction example.",
+      "acceptance_sha256": "9507533f6f62701c30c2bf70c9b96ed96594762b3f0ad48da51118457c35c1c5",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0342.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0343/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0343",
+      "title": "对一般有限偏序，e(P) 的下界与结构（例如按宽度 w）之间关系仍不清楚；J 卷已给两条链的精确值 C(a+b,a)，但混合链＋反链结构的精确计数是下一步，一般紧下界留开。",
+      "statement_en": "For general finite partial orders, the relation between lower bounds on e(P) and structure (for example in terms of width w) is outside the scope; the two-chain case gives the exact value C(a+b,a), and exact counting for mixed structures (chain plus antichain) is the next step.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A tight lower bound for e(P) in terms of width/structure, or an exact count for a stated mixed chain-plus-antichain family, with proof.",
+      "acceptance_sha256": "086e423306eb9b165dd48c1a25f4610a645a793171d01ccc94d507d832864d28",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0343.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0344/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0344",
+      "title": "判定给定偏序是否 rigid 可在多项式时间内完成（计算自同构群）；但把 Theorem 3 从“存在不变线性扩张 iff rigid”推进到“对称弱序的轨道分裂为 k 个层集”的计数刻画，J 卷未做。",
+      "statement_en": "Deciding whether a given partial order is rigid can be done in polynomial time; extending Theorem 3 from “an invariant linear extension exists iff rigid” to a counting characterisation of “a symmetric weak order whose orbits split into k level sets” is not done.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An algorithm or counting characterization of symmetric weak orders whose orbits split into k level sets, with proof and complexity statement.",
+      "acceptance_sha256": "f304f2ed38ea9f856d0abf3ac575dddbad5adb2223c3ac141b1222260dbe1e6f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0344.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0345/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0345",
+      "title": "Theorem 8 是逐层单向 squeeze；三维层（quantity-layer 表、order-layer 偏序、generation-layer 码表）能否联合编码成“逐层记账”格式，J 卷仅在第 6.4 节给出原则，没有联合编码定理。",
+      "statement_en": "Theorem 8 is a layer-by-layer one-way squeeze; whether the three layers can be jointly encoded in a layer-by-layer bookkeeping format is answered only by principles in Section 6.4, with no joint coding theorem.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A joint coding theorem for the three layers, or a proof that no joint encoding of the stated form exists.",
+      "acceptance_sha256": "f970a366bcbb255d182dd01fb7d69582ca98bb06cc669de65eb500fec5aa90a8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0345.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0346/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0346",
+      "title": "Theorem 9 的常数 c 依赖形式系统 T 的编码与公理；J 卷只给出“外壁”方向，没有对具体 T 的数值估计，也未讨论 T 与三层记账的相对强度。",
+      "statement_en": "The constant c of Theorem 9 depends on the encoding and axioms of the formal system T; only the outer-wall orientation is given, with no numerical estimate of c for a concrete T and no discussion of the relative strength of T and the three-layer bookkeeping.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A numerical estimate or an explicit value of c for a concrete formal system T, or a proof that no such estimate is obtainable under stated constraints.",
+      "acceptance_sha256": "2fae05738a45f95f4fccd6178953bc22fe221ff59cd029ec03d13567a6082ea3",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0346.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0347/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0347",
+      "title": "K 卷 Theorem 2.3 证明 d(P)≥w(P)（d(P)=n−rank_F2(Z_P)），并指出反链、链取等号、K_{2,2}=A_2⊕A_2 是首个严格不等式小例；何时取等号是结构问题，留待后续。本语料附 n≤6 有限普查：n≤5 的 4473 个 labelled ",
+      "statement_en": "Theorem 2.3 proves d(P) ≥ w(P) for d(P)=n−rank_F2(Z_P), with antichains and chains attaining equality and K_{2,2}=A_2⊕A_2 the first strict-inequality example; when equality holds is stated as a structural question for later. A finite census for n ≤ 6 is attached as a half-product: among the 4473 labelled posets with n ≤ 5 exactly 266 have d > w (matching Volume K), and among the 130023 with n=6, 11690 have d > w while 118333 have d = w; the structural characterisation remains open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A structural characterization of posets with d(P)=w(P), with proof, or an explicit infinite family distinguishing equality from strict excess.",
+      "acceptance_sha256": "04b78ae234241789c2a7ac39a778a35f659ad39a1025e533f313c877e6840014",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0347.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0347/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0347",
+      "title": "K 卷 Theorem 2.3 证明 d(P)≥w(P)（d(P)=n−rank_F2(Z_P)），并指出反链、链取等号、K_{2,2}=A_2⊕A_2 是首个严格不等式小例；何时取等号是结构问题，留待后续。本语料附 n≤6 有限普查：n≤5 的 4473 个 labelled ",
+      "statement_en": "Theorem 2.3 proves d(P) ≥ w(P) for d(P)=n−rank_F2(Z_P), with antichains and chains attaining equality and K_{2,2}=A_2⊕A_2 the first strict-inequality example; when equality holds is stated as a structural question for later. A finite census for n ≤ 6 is attached as a half-product: among the 4473 labelled posets with n ≤ 5 exactly 266 have d > w (matching Volume K), and among the 130023 with n=6, 11690 have d > w while 118333 have d = w; the structural characterisation remains open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/twoboundary_census_n6.py",
+      "expected_output": "RESULT: N6_TWOBOUNDARY_CENSUS_PASS",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0347.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 297
+  "count": 312
 }
