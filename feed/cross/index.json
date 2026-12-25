@@ -1,14 +1,14 @@
 {
   "schema": "ledger-feed/v2",
-  "generated_at": "2026-12-24T11:54:58.191470+00:00",
+  "generated_at": "2026-12-25T11:45:58.927506+00:00",
   "registers": {
     "math": {
       "cards": 363,
       "states": {
-        "ADMISSIBLE": 10,
+        "ADMISSIBLE": 11,
         "ARTIFACT_OPEN": 64,
         "JUDGEMENT": 3,
-        "MATERIAL_DEBT": 187,
+        "MATERIAL_DEBT": 186,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 76,
@@ -18,14 +18,14 @@
     "physics": {
       "cards": 176,
       "states": {
-        "ADMISSIBLE": 21,
+        "ADMISSIBLE": 20,
         "ARTIFACT_OPEN": 0,
         "JUDGEMENT": 0,
         "MATERIAL_DEBT": 19,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 125,
-        "CLOSED": 11
+        "CLOSED": 12
       }
     },
     "falsification": {

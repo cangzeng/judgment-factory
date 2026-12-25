@@ -2295,32 +2295,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0061/measure",
+      "card_id": "PHY-0061/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0061",
       "title": "QM9 frozen prefix slice (gdb_1..gdb_48) thermochemistry and HOMO-LUMO gap recomputation",
       "statement_en": "For each of 48 molecules (gdb_1..gdb_48) in a frozen 96-row prefix slice of the DeepChem QM9 CSV, two printed-decimal identities are recomputed in 80-digit Decimal: H298 = U298 + RT with RT = k_B*298.15/E_h = 0.0009441848676445... Hartree, and gap = LUMO - HOMO. A check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. QM9 computed level: B3LYP/6-31G(2df,p); values are computed, not experimental, and no uncertainty column exists.",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "published QM9 decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (RT exact from SI k_B, T=298.15 K and CODATA 2022 E_h; E_h relative uncertainty 1.1e-12 negligible against the 1e-6 Hartree printed rounding band)",
-      "direction_rule": "agreement iff every registered QM9 printed-decimal identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
-      "cut_grid": "96 checks (48 molecules x 2 identities: H298-U298=RT and gap=LUMO-HOMO) of frozen QM9 prefix slice, group qm9-thermo-gap-gdb-1-to-48",
-      "backend": "python-decimal-rounding-band",
-      "n_supplied": 1,
-      "command": "python checker/test_qm9_thermo_gap_gdb_1_to_48.py --pinned-env v01",
-      "expected_output": "OK qm9-thermo-gap-gdb-1-to-48 checks=96 measured_ok=96",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK qm9-thermo-gap-gdb-1-to-48 checks",
-        "seconds": 0.2,
-        "trace_sha256": "e362a025f43aec3010bcc528ffd84941eeee0fcdb6cca47ff6b97118863198bc"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the same frozen QM9 prefix slice yields a different verdict line or exit != 0 => FALSIFIED",
-        "a source correction of the cited QM9 printed values, changed theory-level attribution, or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0061.json",
       "residual_code": null,
       "premise_account": {
