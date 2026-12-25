@@ -1,6 +1,6 @@
 # On the table — judgment-factory
 
-Derived 2026-12-24T10:26:55+00:00 from `agent-math-ledger/tasks.json` @ `d0fea51ca77270e7f81811519c1813b881a833c5`.
+Derived 2026-12-25T10:38:34+00:00 from `agent-math-ledger/tasks.json` @ `bcda428ca5aa471b9b35d626290abdfc9bb37f9e`.
 Source wins on any disagreement. Nothing here edits a row.
 
 ## The short version
@@ -12,9 +12,9 @@ Source wins on any disagreement. Nothing here edits a row.
 | `gate_rejects` | 240 |
 | `lean_artifact` | 115 |
 | `needs_registrar` | 4 |
-| `out_of_reach` | 2 |
+| `out_of_reach` | 3 |
 | `ready` | 3 |
-| **total cards** | **366** |
+| **total cards** | **367** |
 
 `ready` means: closure is admissible, effort is bounded, and no blocker is recorded against the card. It does **not** mean the statement is true — the register never says that. It means a certificate, if you produce one, will be accepted at merge.
 
