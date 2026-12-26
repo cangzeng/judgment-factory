@@ -1,16 +1,16 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-25T10:38:34+00:00",
+ "generated_at": "2026-12-26T10:04:48+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "bcda428ca5aa471b9b35d626290abdfc9bb37f9e",
-  "generated_at": "2026-12-25T05:00:03.159990+00:00",
+  "commit": "81b50a3468acb11e2ad580fce7a2d2183e01ae72",
+  "generated_at": "2026-12-26T07:03:04.919475+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
  "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
  "counts": {
-  "cards": 367,
+  "cards": 387,
   "ready_now": 3,
   "needs_registrar": 4,
   "known_drift": 0,
@@ -18,18 +18,18 @@
    "blocked": 1,
    "closed": 1,
    "gate_rejects": 240,
-   "lean_artifact": 115,
+   "lean_artifact": 134,
    "needs_registrar": 4,
-   "out_of_reach": 3,
+   "out_of_reach": 4,
    "ready": 3
   },
   "source_counts": {
-   "cards": 367,
-   "admissible": 11,
-   "admissible_strict": 4,
+   "cards": 387,
+   "admissible": 12,
+   "admissible_strict": 5,
    "admissible_weak": 7,
    "material_debt": 138,
-   "artifact_open": 115,
+   "artifact_open": 134,
    "judgement": 3,
    "derived_draft_slots": 114,
    "external_cards": 151,
@@ -326,6 +326,13 @@
    "workable": false,
    "effort_min": 16666667,
    "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0402/T1-recompute",
+   "bucket": "out_of_reach",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
   },
   {
    "task_id": "ROW-2026-0019/DERIVED-01",
@@ -1757,6 +1764,139 @@
   },
   {
    "task_id": "ROW-2026-0347/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0399/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0400/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0401/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0402/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0403/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0404/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0405/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0406/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0407/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0408/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0409/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0410/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0411/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0412/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0413/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0414/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0415/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0416/A1-artifact",
+   "bucket": "lean_artifact",
+   "workable": true,
+   "effort_min": 16666667,
+   "state": "ARTIFACT_OPEN"
+  },
+  {
+   "task_id": "ROW-2026-0417/A1-artifact",
    "bucket": "lean_artifact",
    "workable": true,
    "effort_min": 16666667,
