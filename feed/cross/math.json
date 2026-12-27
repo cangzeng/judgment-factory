@@ -12631,7 +12631,1912 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0418/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0418",
+      "title": "A 卷 §S.3 第一项留问 A3 的密码分析：需要给出补全随机融合表的具体算法与复杂度估计；F §7.3、G §10.1 与 H 表 7.1 仍把平均情形困难性列为未解。",
+      "statement_en": "Paper A §S.3 first item asks for the cryptanalysis of assumption A3: a concrete algorithm and complexity estimate for completing random fusion tables are needed before any parameter can be judged realistic. Papers F §7.3, G §10.1 and H Table 7.1 still list average-case hardness as unsolved.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A concrete algorithm with complexity estimate for completing random fusion tables (a cryptanalysis of A3), or a proof of average-case hardness/failure witness at named parameters, with reproducible verification.",
+      "acceptance_sha256": "305da7b9e465550257eb4cc8ba8df87f50f87c4521fb017ac96ca91e9d977b84",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0418.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0419/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0419",
+      "title": "A 卷 §S.3 第二项留下非交换融合表与重数大于一的扩张：必须处理 F-symbol 的五边形约束，而 A 卷只处理表结合性。G §10.1 仍列为未解。",
+      "statement_en": "Paper A §S.3 second item leaves open the extension to noncommutative fusion tables and multiplicities larger than one; the pentagon constraint for F-symbols must be handled, whereas A treats only table associativity. Paper G §10.1 still lists non-commutative fusion and multiplicities greater than one as unsolved.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved model or theorem covering a named class of noncommutative fusion tables or multiplicity > 1 tables, with explicit axioms and reproducible checks, or a verified obstruction.",
+      "acceptance_sha256": "54d61370eb8551cd0a2947bb4a309bb4f2896cb4a1c4d5f6e46573c4be2ba947",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0419.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0420/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0420",
+      "title": "A §S.3 指出需处理 F-symbol 五边形约束；E 卷模型边界说明满足 (V1)-(V4) 的合法表未必可实现为融合范畴；H 开放问题六与 K §6.2 第四项指出 F-symbol、五边形/三角形方程以及哪些秩六类可提升为融合范畴仍未解决。",
+      "statement_en": "Paper A §S.3 notes that the pentagon constraint for F-symbols must be handled beyond bare table associativity; Paper E's model boundary states that a legal table under (V1)-(V4) need not be realisable as a fusion category; Paper H open problem six and Paper K §6.2 fourth item state that F-symbols, pentagon/triangle equations and which rank-6 classes lift to fusion categories remain open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit F-symbol/pentagon/triangle solution for a named legal table class, or a proof that no solution exists; or a verified classification of which rank<=6 classes are realisable as fusion categories.",
+      "acceptance_sha256": "60df5d92fe4ad47d6cc4db6abb013b4721c9a961299181fa49b49c7b9056e357",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0420.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0421/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0421",
+      "title": "A 卷声明“We do not prove the security of the noninteractive version”，只把交互版本作为主模型；从 H(C) 推导挑战会集中挑战分布，需要额外损失因子。非交互版本的安全性仍开放（A §I.2、F §7.3、G §10.1",
+      "statement_en": "Paper A states: 'We do not prove the security of the noninteractive version and take' the interactive version as the main model; a noninteractive challenge derivation from H(C) concentrates the challenge distribution and needs an additional loss factor. Security of the noninteractive version remains open (A §I.2, F §7.3, G §10.1).",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A security proof or an explicit attack for the noninteractive version in a stated model, including challenge distribution and advantage bound.",
+      "acceptance_sha256": "51026ab97987de755e54e0817f0667a6bca8b1613a3976085a9f933181988a0b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0421.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0422/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0422",
+      "title": "B §S.4 第三个开放问题：标准模型下的承诺隐藏性。F §7.1 与 G §10.1 补充说明大纤维不蕴含不可区分性；A/B 的随机预言机隐藏证明不能解决标准模型隐藏性。",
+      "statement_en": "Paper B §S.4 third open problem: hiding of commitments in the standard model. Paper F §7.1 and G §10.1 add that a large fibre does not imply indistinguishability; the random-oracle hiding proof of A/B does not settle standard-model hiding.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A standard-model commitment scheme for modular data/fusion tables with binding and hiding proofs under an explicit assumption, or a separation/attack showing a proposed scheme fails.",
+      "acceptance_sha256": "338a3cd43406c34ffb9914a3c8f9575109a5565271ee99992568568c64238491",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0422.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0423/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0423",
+      "title": "A §S.3 第三项：结合双方秘密的密钥交换仍开放；B 卷结论把“真正的双向密钥交换”列为未来工作；F/G 仍把密钥交换列为未解。",
+      "statement_en": "Paper A §S.3 third item: a key exchange combining secrets of both sides remains open; Paper B conclusion lists 'a genuinely two-sided key exchange' as future work; Papers F/G leave key exchange unresolved.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A two-party key exchange protocol with a security proof in a stated model, or an explicit impossibility/attack result.",
+      "acceptance_sha256": "a1ad6522819b1db2ce9463f0451eba17ab203ad628f38c534996f0dfd7c213e7",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0423.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0424/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0424",
+      "title": "A §S.3 第五项：证明是纸面证明加有限枚举，尚未进入证明助手。A 卷主定理（自归约、绑定、有限刚性搜索界、自同构排除等）的形式化验证仍开放。",
+      "statement_en": "Paper A §S.3 fifth item: the proofs are paper proofs plus finite enumeration and have not entered a proof assistant. Formal verification of the main theorems (e.g. self-reduction, binding, finite rigidity search bound, automorphism exclusion) remains open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A machine-checked formalization of at least one named theorem in a proof assistant with no admitted sorry/axiom beyond stated assumptions, with reproducible build log hash.",
+      "acceptance_sha256": "e9750d633964476eef014967df000fcfe308dd1156b6adf1bd68731d1b793c9c",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0424.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0425/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0425",
+      "title": "B §S.4 第一个开放问题：秩 r≥3 的部分行补全是否有多项式算法。F §7.1 解决了公开首行以及迹/固定空间极值的计数，但任意位置的局部条目仍开放；G §10.2 仍列为开放边界。",
+      "statement_en": "Paper B §S.4 first open problem: whether partial row completion at rank r>=3 admits a polynomial algorithm. Paper F §7.1 solves the completion count for a public first row and trace/fixed-space extrema, but leaves arbitrary-position partial entries open; Paper G §10.2 still lists arbitrary-position partial entries as open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A polynomial-time algorithm with proof for arbitrary-position partial-entry completion, or a hardness reduction / verified worst-case family; or an exact general count with proof.",
+      "acceptance_sha256": "790c91c7dea9cd69d26212c27e04391312a62bfcdad46dc2815fb38c5ed30841",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0425.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0426/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0426",
+      "title": "B §S.4 第二个开放问题：含噪行模型下的密钥恢复复杂度。B §5.5 要求明确噪声分布、错误率与查询能力；F §7.1 与 G §10.1 仍把含噪行/坐标列为开放，需要概率模型。",
+      "statement_en": "Paper B §S.4 second open problem: key recovery complexity under noisy row models. Paper B §5.5 requires an explicit noise distribution, error rate and query power; Paper F §7.1 and G §10.1 still list noisy rows/coordinates as open, needing a probabilistic model.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A specified noisy model with concrete attack or lower-bound theorem/experiment, reproducible; or a reduction separating noise models.",
+      "acceptance_sha256": "5bff189a0279898dc686c64b93f78f7ebd0e94731a1dc4b1eadb0a37cd22cccb",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0426.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0427/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0427",
+      "title": "G §10.1：坐标与迹、固定空间维数等全局量混合披露时的极小充分集仍无一般判据。I 表 6.1 给出对角线性泛函加坐标的部分结果，但任意混合/非线性全局量仍开放。",
+      "statement_en": "Paper G §10.1: the minimal sufficient set for a mixed disclosure of coordinates with global quantities such as the trace and the fixed-space dimension still has no general criterion. Paper I Table 6.1 gives partial results for diagonal linear functionals plus coordinates but leaves arbitrary mixed/nonlinear global quantities open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact criterion/classification for a stated mixed coordinate-plus-global-quantity disclosure family, or an explicit counterexample to a proposed criterion.",
+      "acceptance_sha256": "581c78248167de12f0063cec32dcfc02ddf869117d28372732f6d19bc98dbf37",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0427.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0428/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0428",
+      "title": "B §S.4 第五个开放问题：一般秩下公开条目与方程系统维数的关系；G §10.2 仍把公开条目与方程维数的一般关系列为开放边界。",
+      "statement_en": "Paper B §S.4 fifth open problem: the relation between public entries and the dimension of the equation system at general rank; Paper G §10.2 lists the general relation between public entries and equation dimension as an open boundary.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact formula or criterion for the equation-system dimension as a function of the public entry set at general rank, with proof or counterexample.",
+      "acceptance_sha256": "dfc57d5da0f4015a8d1a294b5aafa1d73fda8a6b6e8cf3df2c78b7d2b44d5e5d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0428.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0429/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0429",
+      "title": "C §7.2 第一个开放问题：B3 上是否存在可用于公钥密码的困难问题。F §7.2 补充说定理 5.1 用 det(M)∈<−2> 使像群结构透明，秘密必须放在像群之外；既未构造也未排除方案。",
+      "statement_en": "Paper C §7.2 first open problem: whether a hard problem usable for public-key cryptography exists on B3. Paper F §7.2 adds that Theorem 5.1 makes the image-group structure transparent via det(M) in <−2>, so the secret must lie outside the image group; no scheme is constructed or excluded.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A public-key scheme on B3 with security reduction in a stated model, or a hardness proof/impossibility for a named B3 problem, reproducible.",
+      "acceptance_sha256": "801da1de7529f0490586967879d6d3f886295018182896df924c1a6e594c1571",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0429.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0430/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0430",
+      "title": "C §7.2 第二个开放问题：更多股辫群的有限商结构。F §7.2 指明 n≥4 的 Burau 核与有限商分类不在其范围；M §9 指出高股 Burau 像分类仍开放。",
+      "statement_en": "Paper C §7.2 second open problem: structure of finite quotients of braid groups with more strands. Paper F §7.2 specifies the kernel of the Burau representation for n>=4 and classification of finite quotients as outside its scope; Paper M §9 notes high-strand Burau image classification remains open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact description/classification of finite quotients or the Burau kernel for a named n>=4, with proof, or a verified counterexample.",
+      "acceptance_sha256": "bb754bf2dd84885d13cdad1067fffc937d3665ce55be3a09cb0fe53be07504be",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0430.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0431/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0431",
+      "title": "C 附录 E.4 与 §7.2 第三项：识别协议的零知识版本仍开放；它需要交互与模拟器证明，F §7.2 与 G §10.2 仍把零知识版本列为未解。",
+      "statement_en": "Paper C Appendix E.4 and §7.2 third item: a zero-knowledge version of the identification protocol is left open; it requires interaction and a simulator proof, while Papers F §7.2 and G §10.2 list zero-knowledge versions as unsolved.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An interactive protocol with completeness, soundness and a simulator-based zero-knowledge proof in a stated model.",
+      "acceptance_sha256": "6edb2a916f623a473c57d2b6fd8f073d73c20dcb69599e44415eba66a19b32eb",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0431.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0432/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0432",
+      "title": "K §6.2 第三个开放边界：秩七及以上融合表的完全分类；秩七有 C(8,3)=56 个自由坐标、2^56 个候选。L §6.2(5) 与 M §9 重申秩七分类与结构不变量仍开放。",
+      "statement_en": "Paper K §6.2 third open boundary: complete classification of fusion tables of rank seven and above; rank 7 has C(8,3)=56 free coordinates and 2^56 candidates. Paper L §6.2(5) and M §9 repeat that rank-7 classification and structural invariants remain open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Exact counts/classification/orbit data for a named rank >=7 family, or a structural reduction/obstruction theorem, with reproducible proofs or computation.",
+      "acceptance_sha256": "9566a459d40332cf2b731747657d8fe1b1961e49ca3c5e7660e453f1bd7aefd5",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0432.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0433/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0433",
+      "title": "K §6.2 第一个开放边界：p≥5 且 |K|≥5 时对角线性泛函的最小个数仍开放；已知界 2≤m_p(n,K)≤|K| 与特例 p=5 到 m=8、p=7 的 m=5,6、p≤97 的 m=5。M §9 重申一般 p,K 阈值未定。",
+      "statement_en": "Paper K §6.2 first open boundary: the exact minimum number of diagonal linear functionals for p>=5 and |K|>=5 remains open; only bounds 2 <= m_p(n,K) <= |K| and special cases p=5 up to m=8, p=7 m=5,6, p<=97 m=5 are known. Paper M §9 repeats the general p,K threshold is undetermined.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact value/formula for m_p(K) for a named (p,K) or matching lower/upper bound proof, with reproducible verification.",
+      "acceptance_sha256": "a95fb807b89c155c7ce5ee92ccc22723c33c33a53c632faee972ad2910e69756",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0433.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0434/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0434",
+      "title": "L §6.2(1)：p=5 时 m≥9 的精确阈值；m=9 时信息下界为 4、成对见证上界为 5。是否存在 F5^4 中九列在 {−1,0,1} 上线性无关（可分离集）是有限开放问题。",
+      "statement_en": "Paper L §6.2(1): precise threshold for p=5, m>=9; at m=9 the information lower bound is 4 and pair-witness upper bound is 5. Whether nine columns in F5^4 are {−1,0,1}-independent (a separable set) is a finite open problem.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit nine-column witness or an exhaustive proof that none exists, with reproducible checker output.",
+      "acceptance_sha256": "ddbce2ddd4ce3e25e72449c7429d722b5b65a0e3a9bcc35c98182457ee1b22a1",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0434.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0435/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0435",
+      "title": "L §6.2(2)：模 7 缺失数 m≥7 与 p≥101 的五坐标阈值。三行权重是否对所有 m≥5 模 7 可行、以及对所有素数 p≥11 是否存在统一两行构造，均仍开放。",
+      "statement_en": "Paper L §6.2(2): threshold for missing count m>=7 modulo 7 and missing-five-coordinate threshold for p>=101. Whether three-row weights are feasible for all m>=5 mod 7 and whether a unified two-row construction exists for all primes p>=11 remain open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit row-weight family/construction for the stated range, or a verified first failing prime with witness; reproducible checker.",
+      "acceptance_sha256": "b2714a5e28f7cea5214f688379bece5693c5bc7a61d380b13958f8c5f33c32cf",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0435.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0436/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0436",
+      "title": "L §6.2(3)：n≥4 时严格不等边界的完全分类。对每个 (p,n) 判定 d_scalar(W)=d_Δ(W) 是对所有 W 成立、对某些 W 成立、还是对某些 W 失败；已知仅有 n=3 见证与 n≤2 等号。",
+      "statement_en": "Paper L §6.2(3): complete classification of strictly unequal boundaries for n>=4. For each (p,n), determine whether d_scalar(W)=d_Δ(W) always, for some W, or fails for some W; only n=3 witnesses and n<=2 equality are known.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A classification theorem for the equality/inequality boundary across stated (p,n), or explicit separating witnesses with verification.",
+      "acceptance_sha256": "26fbcea29cc6a13cbde26b81058e1932a8722e049ee36c41a2da138bc852f1e1",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0436.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0437/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0437",
+      "title": "L §6.2(4)：对 p≥2n 是否存在权重 W 同时满足 d_Δ(W)=ℓ 与 Λ_K(W)>0（对角全距离与全纤维单次捕获同时成立）；定理 4.2 只覆盖对角子码距离。",
+      "statement_en": "Paper L §6.2(4): whether for p>=2n there exists a weight W with d_Δ(W)=ℓ and Λ_K(W)>0 (diagonal full distance and full-fiber single-shot injectivity) simultaneously; Theorem 4.2 covers only diagonal subcode distance.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit weight W with verification for a named (p,n,K), or a proof of impossibility.",
+      "acceptance_sha256": "86f1a57724f019229b9ecd7318d18cc714dc851da2097646544bae8ef4e24920",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0437.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0438/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0438",
+      "title": "K §6.2 第二个开放边界：定理 4.3 的门槛 p>ℓ(3n−1) 只是充分条件而非必要；给定 n,ℓ 时确定最小可行素数 p 仍开放。",
+      "statement_en": "Paper K §6.2 second open boundary: the threshold p>ℓ(3n−1) in Theorem 4.3 is sufficient but not necessary; determining the minimum feasible prime p given n,ℓ is still open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "The exact minimum feasible prime threshold as a function of n,ℓ, or a verified counterexample below the sufficient bound with witness.",
+      "acceptance_sha256": "26b96c20c348c0281490fd379b72bd8d4c6d3a17e36a9cfc5523f25863c31824",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0438.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0439/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0439",
+      "title": "H §7.2 开放问题三：去掉标记后的裸融合表同构是 GI-hard 还是属于 P，未有答案；低秩裸表靠枚举解决，高秩结构空间与刚性表计数没有一般定理。",
+      "statement_en": "Paper H §7.2 open problem three: whether bare fusion-table isomorphism after removing markings is GI-hard or lies in P is not answered; low-rank bare tables are settled by enumeration, while high-rank structure and rigid-table counts have no general theorem.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A polynomial algorithm or GI-hardness reduction for bare fusion-table isomorphism, or a verified obstruction at named ranks.",
+      "acceptance_sha256": "575afd1e8cc65a1064ac21e46cee8d907419657f7139b551fe1b31470e95785e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0439.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0440/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0440",
+      "title": "H §7.2 开放问题一：加权迹纤维的 NP/#P 定理与带标记表的 GI 嵌入都没有给出从 LWE、Module-LWE、SIS 或其他后量子假设到纤维/融合表问题的归约；缺少保参数的多项式归约与平均情形困难性证明。",
+      "statement_en": "Paper H §7.2 open problem one: neither the weighted-trace fibre NP/#P theorem nor the marked-table GI embedding gives a reduction from LWE, Module-LWE, SIS or other post-quantum assumptions to fibre or fusion-table problems; a parameter-preserving polynomial reduction and average-case hardness proof are absent.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit parameter-preserving polynomial reduction from a named post-quantum assumption, or a separation/impossibility result.",
+      "acceptance_sha256": "c2e0be123d5ca3a355bcd961c56511db41eec0dbab3a684747ea81dc304ddfe9",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0440.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0441/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0441",
+      "title": "H §7.2 开放问题二：最坏情形 NP 困难性与密码学平均情形困难性之间缺分布桥；需要定义显式公开分布并证明高概率下纤维计数/恢复困难，并分析格约化、生日攻击与代数攻击。",
+      "statement_en": "Paper H §7.2 open problem two: a distribution bridge is missing between worst-case NP-hardness and cryptographic average-case hardness; one must define an explicit public distribution and prove fibre counting/recovery hard with high probability, analysing lattice reduction, birthday and algebraic attacks.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit public distribution with average-case hardness proof or a reproducible polynomial/lattice attack at concrete parameters.",
+      "acceptance_sha256": "574a3e119fa2de320f5895c6c0d298f4c357a6109188c32ee99fd4076e2a9c24",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0441.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0442/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0442",
+      "title": "H §7.2 开放问题零：定理 1 的归约用 AKS 在 (2W,4W) 中选 q；标准确定性 Karp 归约需要确定性 poly(log W) 算法在 (2W,4W) 中找素数，这在短区间素数分布中仍开放。",
+      "statement_en": "Paper H §7.2 open problem zero: the reduction of Theorem 1 uses AKS to choose q in (2W,4W); a standard deterministic Karp reduction would first need a deterministic poly(log W) prime in (2W,4W), which is open in the distribution of primes in short intervals.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A deterministic poly(log W) algorithm/proof finding a prime in (2W,4W), or an alternative deterministic Karp reduction with proof, or a verified obstruction.",
+      "acceptance_sha256": "58fefcdacd728b8f163c46b8842b65b4b786318a0b6cdeb8cd974ce0606f4045",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0442.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0443/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0443",
+      "title": "H §7.2 开放问题四：对融合表的一般坐标查询，量子算法能否利用坐标比特的布尔组合取得查询优势，既无下界也无例证；量子建议/随机性下界尚未建立。",
+      "statement_en": "Paper H §7.2 open problem four: for general coordinate queries on fusion tables, whether a quantum algorithm can exploit Boolean combinations of coordinate bits for a query advantage is neither bounded below nor exhibited; quantum advice/randomness lower bounds are not developed.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A quantum query lower/upper bound or separation for general coordinate queries, or quantum advice lower bounds, with proof.",
+      "acceptance_sha256": "8862def8fb6e873924c44652bf0143c0fd72ffc8cac0f2863815a5a6212cd889",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0443.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0444/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0444",
+      "title": "I §6.1 问题 D：秩 4、5 融合表决定集的极小 Hamming 距离谱尚未计算；文中只统计决定集的大小与个数。（对称正交矩阵的标量信道距离后由 K/L 处理。）",
+      "statement_en": "Paper I §6.1 Problem D: the minimum Hamming distance distribution for determining sets of fusion tables at ranks 4 and 5 has not been computed; only size and number of determining sets are counted. (For symmetric orthogonal matrices later K/L treat scalar-channel distance.)",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Exact minimum-distance spectrum for rank-4/rank-5 fusion-table determining sets, or a named subfamily, with reproducible enumeration or proof.",
+      "acceptance_sha256": "4f9af7ebd7a70a52d2cf283a7d8cd98e0755a221301a76174952f89034a9b773",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0444.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0444/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0444",
+      "title": "I §6.1 问题 D：秩 4、5 融合表决定集的极小 Hamming 距离谱尚未计算；文中只统计决定集的大小与个数。（对称正交矩阵的标量信道距离后由 K/L 处理。）",
+      "statement_en": "Paper I §6.1 Problem D: the minimum Hamming distance distribution for determining sets of fusion tables at ranks 4 and 5 has not been computed; only size and number of determining sets are counted. (For symmetric orthogonal matrices later K/L treat scalar-channel distance.)",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/rigid_fusion_rank45_spectrum.py",
+      "expected_output": "RESULT: RFC_RANK45_DISTANCE_SPECTRUM r4_simple=88 r4_w=308 r5_simple=3724 r5_w=219260 sha256=723561de33529f6a699784879745abf9add80c7f4bf7fcad11f2c6b5cc933aee",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0444.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0445/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0445",
+      "title": "L §6.2 开篇与摘要记录 4≤d_5(8)≤5 并给出显式五行见证；m=8 是否存在四元素可行集仍未决定。M §9 重申该边界值。",
+      "statement_en": "Paper L §6.2 opening and abstract record 4 <= d_5(8) <= 5 with an explicit five-row witness; whether m=8 admits a four-element feasible set remains undecided. Paper M §9 repeats the boundary value.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit four-row witness for p=5,m=8, or an exhaustive proof none exists, with reproducible checker.",
+      "acceptance_sha256": "d17acf798ea2fbbe9258e7fb50c23a367fab7b946390dee1739ac6a8ae5dae76",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0445.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0446/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0446",
+      "title": "更高量词交替与一般博弈位置树上的策略类，是否仍保持有限乘积形状与既有秩谱？本文只处理标准 Π^0_3 单块 xyzB 的 Skolem 策略类；量词块更多、策略依赖位置树历史或有多个存在量词块时，乘积分解需要新的不变量，秩谱是否重新扩张尚未决定。",
+      "statement_en": "For formulas with more quantifier alternations, or strategies depending on history in the general game-position tree and with multiple existential blocks, does the strategy class keep a finite product form and the rank spectrum, or can the spectrum re-expand?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a definition of relative derivatives on the game-position tree together with a proof settling at least one defective formula of the same type as Theorem 5.1, checked on the three named closed strategy classes and one known non-closed class; extrapolating the {0,1,∞} trichotomy to higher alternation does not pay.",
+      "acceptance_sha256": "c3e6909a2a868eccb4d4c735d9e97c2b953bc9f6a7b35467719e0c9b464c8cbb",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0446.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0447/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0447",
+      "title": "递归策略类的有效复杂度分层：给定递归 B 的指标，如何判定非空、有限、可数或连续统策略类 S_tr(B) 位于算术谱的哪一层？若把策略限制为可计算函数 σ，可计算元素集合的非空性又成为 Higman 型指标问题，不能直接从拓扑乘积定理推出。",
+      "statement_en": "Given the index of a recursive B, which arithmetic level of nonempty, finite, countable or continuum does the strategy-class spectrum S_tr(B) occupy, and is nonemptiness of its computable-element subset a Higman-type index problem not reducible to the topological product theorem?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a matching, with upper and lower bound proofs, of the four cardinal levels of Theorem 5.3 to arithmetic complete-set indicators for an indexed recursive B, or a separating counterexample to a proposed effective stratification; citing the topological product theorem alone does not pay.",
+      "acceptance_sha256": "add8698d49970fed7e215a360652d2031d1427e1fb909977b22c32ab4f3e0c65",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0447.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0448/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0448",
+      "title": "n≥5 的全枚举与最小最终周期：本文只完整枚举 n≤4；n=5 共有 25·5^10=312,500,000 台机器，直接枚举约需一小时到两小时。关键缺口是结构周期 P 与最小最终周期之间的精确关系：n=4 只记录了 1,152 个偏移例子，尚无一般判据。",
+      "statement_en": "What is the exact relation between the structural period P and the minimum final period for n≥5 machines, and can the full n=5 enumeration be matched against a minimization criterion for P?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "either a minimization criterion for P whose predicted offset count matches the n=5 distribution with difference 0 and two-route sequence hashes equal, or a reproducible full n=5 enumeration with matching hashes; an unverified extrapolation from n=4 does not pay.",
+      "acceptance_sha256": "5f7917e780ec524a477fc51ed517f2d88e38e61ffce9e5aac77aedef67463448",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0448.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0449/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0449",
+      "title": "递归闭类的完整序数谱：递归树或原始递归树的路径闭集能实现哪些序数？文中 ω+1 等例子只是下界；是否每个可计算序数都能作为某棵递归树路径集的秩，需要处理树编码与可计算序数记号系统之间的对应。",
+      "statement_en": "Which ordinals are realized as the rank of a recursive tree's path set, and can every computable ordinal be realized by a recursive tree (or primitive recursive tree), with its derivative layer depth matched to a computable ordinal notation system?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a recursive-tree construction, or a valid standard-notation version, realizing any prescribed computable ordinal as the rank of a recursive tree's path set, with executable code checking derivative layer depth against the notation system; lower-bound examples only do not pay.",
+      "acceptance_sha256": "b82f1847298be1049f29847bea83adb1e37e1ad0272c61ba8fa795ece943f642",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0449.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0450/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0450",
+      "title": "不可数标准 Borel 空间上一般双模拟商的可测结构与概率测度块分解：对角线关系情形已由定理 5.2 处理，但一般商的可测商核或标准概率双模拟结构定理仍未建立。",
+      "statement_en": "For general double-bisimulation quotients on uncountable standard Borel spaces, does a measurable quotient core or a standard probabilistic bisimulation structure theorem hold, including block decomposition of measures?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a measurable quotient core or standard probabilistic bisimulation structure theorem for general double-bisimulation quotients on uncountable standard Borel spaces, with quotient sigma-algebra and block-distribution total-variation identities and the Strassen theorem hypotheses checked; the diagonal-relation theorem alone does not pay.",
+      "acceptance_sha256": "281823c0026244dfc46ac475d0bcb6021a4c260bd4244ecd0ded4ad68c9f105f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0450.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0451/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0451",
+      "title": "随机核 η 与 LTS 迁移、路径合成的耦合：把静态核提升为带 τ 折扣与多步路径矩阵乘积的路径算子，并证明相应的强对偶；需要与二状态随机 LTS 的全路径展开及静态核闭式比较。",
+      "statement_en": "Can the static random kernel η be promoted to a path operator on LTS migration and path synthesis, with τ discount and multi-step path matrix product, and does strong duality hold against exhaustive path expansion on a two-state stochastic LTS?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a path-operator promotion of the static random kernel with τ discount and multi-step path matrix product, with strong duality proved and checked by exhaustive path expansion on a two-state stochastic LTS against the static-kernel closed form; the static theorem alone does not pay.",
+      "acceptance_sha256": "d93b42cc8cbee0d4693304eb8d1cbc0d0cf3daf4dcf33fb98840ced598c889dd",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0451.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0452/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0452",
+      "title": "把路径长度 τ 作为第二个容量维或成本：在 η 流中加入路径长度线性成本，并给出带成本的势函数，检查原始—对偶值与路径长度读数；需在最小成本流例子上验证。",
+      "statement_en": "Can path length τ be treated as a second capacity dimension or linear cost in the η-flow, with a cost-bearing dual potential and a matching primal-dual/path-length reading on a minimum-cost-flow example?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a linear path-length cost added to the η-flow, together with a dual potential carrying the cost, and a primal-dual plus path-length verification on an explicit minimum-cost-flow example; treating path length as a parameter without the dual construction does not pay.",
+      "acceptance_sha256": "e7ab70272503f02b90bf9df986f022eef46a8ceb54fc799ab31821f514870f8a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0452.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0453/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0453",
+      "title": "熵正则性、凸成本或非线性对偶势：在严格凸成本下确定唯一最优耦合及其对偶泛函，并在单维高斯或两点分布上核对解析解与数值解。",
+      "statement_en": "Under entropy regularity, strictly convex cost or a nonlinear dual potential, does the optimal coupling become unique, and what is its dual functional, matched on a one-dimensional Gaussian or two-point distribution?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a determination of the unique optimal coupling and its dual functional under strictly convex cost, with the analytic solution matched by exact numerical check on a one-dimensional Gaussian or a two-point distribution; the linear dual potential theorem does not pay.",
+      "acceptance_sha256": "fc2359fe105bbb6f2967f4fb7692c26833dbb76edb4af2919542a7d618607853",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0453.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0454/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0454",
+      "title": "有理核的整数流、分母界与整性间隙：是否存在 η 分母与二进分解之间的显式转换或反例？对小分母核枚举整数流上界，并与分数最优值比较。",
+      "statement_en": "For rational kernels, what are the integer-flow upper bounds, denominator bounds and integrality gaps: is there an explicit conversion of the η denominator to a binary decomposition or a counterexample, and how do integer-flow maxima compare with fractional optimal values?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "an explicit conversion or counterexample for η-denominator versus binary-decomposition, together with exact enumeration of integer-flow upper bounds for small-denominator kernels compared with fractional optimal values; a single example or floating-point comparison does not pay.",
+      "acceptance_sha256": "6de34f0f9f951f716d7dd250cdcb230f7c217587bccdae6e2147f13b8430f682",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0454.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0454/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0454",
+      "title": "有理核的整数流、分母界与整性间隙：是否存在 η 分母与二进分解之间的显式转换或反例？对小分母核枚举整数流上界，并与分数最优值比较。",
+      "statement_en": "For rational kernels, what are the integer-flow upper bounds, denominator bounds and integrality gaps: is there an explicit conversion of the η denominator to a binary decomposition or a counterexample, and how do integer-flow maxima compare with fractional optimal values?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/proof_order_u_integrality.py",
+      "expected_output": "RESULT: PO_U_INTEGRALITY_2x2 instances=1250 frac_gt_int=160 strict_floor_gap=12 max_gap=1/2 sha256=73a6005b99c2629c9128dc752a5dec9c48576eee100f3e16b19804f4be50dbe7",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0454.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0455/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0455",
+      "title": "可数块上一般非块常值 η 的逐块可达性与可测选择：定理 3.5 已给出上确界分解、块常值与有限块可达；还需给出可数块上的可达性定理或构造达不到上确界的反例。",
+      "statement_en": "For general non-block-constant η on countable blocks, does the blockwise supremum attain its bound with a measurable selection, or can a countable-block counterexample show non-attainment?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "an attainability theorem for blockwise constant η on countable blocks or a construction of a countable-block counterexample showing the supremum is not attained, including the measurable-selection step; the supremum decomposition theorem alone does not pay.",
+      "acceptance_sha256": "e0af4ea8dad68a4e6a0c5044eae427bb7606241535ed8723a9419ccd4d4ffb9a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0455.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0456/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0456",
+      "title": "不包含全部真 Π0_1 句子的非 r.e. 目标类 A⊆Truth，能否被可枚举验证系统族覆盖（只要求包含，不要求并集相等）？需证明强对角定理，或构造一个仍被 r.e. 定理并集包含的非 r.e. 目标。",
+      "statement_en": "Can a non-r.e. class A of true sentences that does not contain all true Π0_1 sentences be covered, by inclusion only, by an enumerable family of verification systems, or must every such class contain a true Π1 sentence outside their union?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a strong diagonal theorem producing, for every non-r.e. sentence class, a true Π1 sentence not proved by any enumerable family, or a non-r.e. target covered by the union of an enumerable verification family; checking syntactic closure and the θ∈A condition is required.",
+      "acceptance_sha256": "4afc008affc21f2993a1ba4ca0cbb83b7273c0972167167b5b6f7cc86148641d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0456.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0457/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0457",
+      "title": "资源受限的收敛模：若枚举 e 必须运行在给定时间或空间多项式界内，且 κ_e(n) 落入指定复杂度类（多项式、指数或原始递归），引理 3.1 的判定等价需替换为资源受限等价；需固定资源模型与编码，给出上下界或反例。",
+      "statement_en": "When the enumeration e is restricted to polynomial time or space and κ_e(n) must lie in a specified complexity class, what resource-limited replacement of Lemma 3.1's decision equivalence holds, with matching upper and lower bounds under a fixed model and coding?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a resource-limited analogue of Lemma 3.1 with matching upper and lower bounds or counterexample, for an explicitly fixed time/space model and complexity class; the resource-free equivalence does not pay, and no P-vs-NP assertion is counted.",
+      "acceptance_sha256": "f15fc466ea7976029044b6c9fc635edbd4f4a64db6efeb1d8a2778b8de16fb0d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0457.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0458/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0458",
+      "title": "承诺型归属：输入由 φ∈UF 改为承诺 φ∈A，或只要求某个证明中心的输出而不判定 UF。A 有限或 A 可判定且给定指标映射时可退化为查表或枚举下标；一般情形下目标判定复杂度与见证模型之间的关系尚未刻画。",
+      "statement_en": "For commitment-based attribution, where the input is φ∈A or a proof-centre output without deciding UF, how do target determination complexity and the witness model relate across finite, decidable and non-recursive A?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a characterization of commitment-type attribution across finite, decidable-index and non-recursive A, with the witness-model dependency proved or a separating instance; the non-recursive obstruction for φ∈UF alone does not pay.",
+      "acceptance_sha256": "99e652101c0a0d2f53662d0ba21d9c46105b723208210626a95cfead0f8d8b7a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0458.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0459/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0459",
+      "title": "多项式证明系统层级与归属尺度的交互：定理 2.3 只在谓词多项式时间可判定、见证多项式有界这一层面建立等价，未涉及命题证明系统之间的模拟、分离或 NP/coNP；需固定多项式模拟关系与证明长度编码，再核验证书判据的精确对应。",
+      "statement_en": "How does Theorem 2.3's attribution theorem refine to a specific propositional proof-system class once a polynomial simulation relation and proof-length encoding are fixed, and does the certificate criterion correspond exactly or separate?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a fixed polynomial-simulation relation and proof-length encoding under which Theorem 2.3's certificate criterion is precisely matched to a specific propositional proof-system class, or an explicit separation/counterexample; simulation relations and NP-vs-coNP claims must be proved, not asserted.",
+      "acceptance_sha256": "a8bc462a0af3ff8edbfc93e84c2cd91d9b6a28afa46b1ba418c618b7d8ed6903",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0459.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0460/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0460",
+      "title": "宽度层 0<w<∞ 与 w=0 的精确算术位置：已知前者为 P0_2-hard、后者为 Π0_2-hard，且两者都属于 Δ0_3；它们能否分别在 P0_2 或 Π0_2 内闭合尚未确定。需要双向归约嵌入 Fin 或 Tot 的补类，或给出新的 P0_2/Π0_2 上界。",
+      "statement_en": "What are the exact arithmetic positions of width levels 0<w<∞ and w=0: can they be closed within P0_2 and Π0_2 respectively, or do they require Δ0_3, witnessed by bidirectional reductions or new upper bounds?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a bidirectional reduction embedding the complement class of Fin or Tot into the relevant width level, or a new P0_2/Π0_2 upper bound closing the level; the quantifier blocks, matrix encoding and ∀x>N |S_x|=1 count must be checked item by item, not merged into the existence block.",
+      "acceptance_sha256": "c68c32d398ddb1fe1c30562f9e83d9dff8ff322e7763018c6d1f6d044d0a004e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0460.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0461/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0461",
+      "title": "可枚举矩阵第三读法 c(A) 的完整谱：已知 w=20 与 c=0 的对角例子，但其余宽度层上 c 是否能取 0、1 或其他有限正值，尚未逐格确定。需构造余可枚举矩阵归约有限宽度的 c，或证明对应值非空/给出可计算见证。",
+      "statement_en": "What is the complete spectrum of the third reading c(A) of enumerable matrices: which finite values (0, 1 or other positive values) can c attain at the remaining width levels besides the known diagonal examples w=20 and c=0?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a construction of a co-enumerable matrix realizing c=0, c=1 or another named finite positive value at a specified remaining width level, with an upper-bound proof and witness-search strategy, or a proof that a value is impossible; checking the complement enumeration order and diagonal position is required.",
+      "acceptance_sha256": "a51eceb8f6c1e085d814adb73e364a6a0de526e6653d8629b5cd74249b35b58e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0461.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0462/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0462",
+      "title": "单点宽度层 w=1 的精确位置：目前夹在 Π0_2-hard 与 Π0_3 之间，是否为 Π0_3-complete 尚未确定。需把已知 Π0_3-完全集归约到 w=1，或给出 P0_3 上界，并逐项核对前束形式和量词顺序。",
+      "statement_en": "Is the single-point width level w=1 Π0_3-complete (or P0_3), or does its exact position between Π0_2-hard and Π0_3 require a new reduction or upper bound?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a reduction of a known Π0_3-complete set to the single-point width w=1, or a new upper bound; in either case the fixed prenex form xyzB, decidability of B and the quantifier order for S_x at most single points must be checked item by item.",
+      "acceptance_sha256": "aafbc39683513fd300c29e846053fe441e0978840086e250b4533006e8a85707",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0462.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0463/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0463",
+      "title": "宽度 0 与有限宽度 n≥2 的 Hardy 强度校准：本文只校准 w=1 与 w=20 两个切片，其余切片的强度上确界极限尚未逐项检查。需构造宽度恰好达到任意 α<ε0 的矩阵，或给出严格小于 ε0 的上界。",
+      "statement_en": "What are the Hardy strength supremum bounds for width 0 and finite width n≥2 slices, beyond the calibrated endpoints w=1 and w=20: can each α<ε0 be attained, or is there an upper bound strictly below ε0?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "constructions of finite-width n≥2 and width-0 matrices reaching each α<ε0, or an upper bound strictly below ε0, with the min-versus-eventual-dominance direction in the Hardy strength definition checked against a witness reaching the upper bound; the two calibrated slices w=1 and w=20 do not pay.",
+      "acceptance_sha256": "e54476677cba703e69d81fa5836157dbd453a832a2e1a908a73399bbb59b5020",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0463.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0464/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0464",
+      "title": "非可计算参数族的绝对复杂度：Cantor 族以 c 为谕示时只得到相对可判定框架，尚未声称矩阵的绝对判定复杂度如何对应文中的 Fσ/Gδ 结构。需把 c 限制在绝对可定义复杂度类（如 Δ0_2 或算术类）并重算跳跃集。",
+      "statement_en": "When c is not computable, how does the absolute decision complexity of the parameter-family matrix A_c correspond to the Fσ/Gδ jump-set structure, after restricting c to an absolutely definable class such as Δ0_2 or arithmetic?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "fix the topology and computable representation of the parameter space, restrict c to an absolutely definable complexity class such as Δ0_2 or an arithmetic class, and recompute the Fσ/Gδ jump set and the decision predicate complexity of A_c; relative decidability must not be written as absolute decidability.",
+      "acceptance_sha256": "d4a8f5c8030e8df87ba20803a6ea3a1e31a0b8cb2f29d27afc16770b6adac552",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0464.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0465/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0465",
+      "title": "识别集 D 的复杂度边界：本文已证递归可判定 D 有界、WF(V) 为 Π1_1-完全；但允许把识别集换成 Δ1_1 或 Π1_1 类时，D 的精确上界虽可由有界性定理标准给出，尚未逐步展开核验。需固定一个复杂度层，给出上下界与归约。",
+      "statement_en": "For identification sets D at complexity levels such as Δ1_1 or Π1_1, what are the exact upper and lower bounds and reductions, and where is the boundary between decidable and definable identification?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "for one fixed complexity level (Δ1_1 or Π1_1), upper and lower bounds with reductions for the identification set D, checking definition complexity, quantifier blocks and the rank upper bound; replacing 'decidable' by 'definable' must be tracked explicitly and the Π1_1-completeness theorem alone does not pay.",
+      "acceptance_sha256": "30d4d89319ce2477e53934814285c782327035842c2570ec03e8784e85ab3d7f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0465.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0466/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0466",
+      "title": "指定次序下的普遍性：定理 2.2 的 V 让所有递归序数作为子树秩出现，但未给出可计算的节点序列使秩按指定记号次序严格递增。需显式定义节点次序并构造递归树，检验次序性、单调性与节点可判定性。",
+      "statement_en": "Can a computable node sequence be constructed whose subtree ranks strictly increase in a specified token/node order, realizing all recursive ordinals in order rather than merely appearing somewhere?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "an explicitly defined node order with a recursive tree whose subtree ranks are computable and strictly increasing in that order, checked for orderliness, monotonicity and node decidability; 'every recursive ordinal occurs somewhere' does not satisfy 'in order'.",
+      "acceptance_sha256": "aaacc186cce9fe0d9758669ed4fc3282e06c6e12053ebf1d9e84655b72771948",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0466.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0467/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0467",
+      "title": "常数的显式性：定理 3.1 与 3.2 给出了存在性上下界与有限窗口检查，但未给出对所有自动机一致的最优常数（状态数、字母表大小与圈长）。需写出显式常数公式并在更大 N 上检查。",
+      "statement_en": "Can explicit, uniform optimal constants for state number, alphabet size and cycle length be written and proved for all automata, rather than only existence bounds and finite-window measurements?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "explicit constant formulas for state number, alphabet size and cycle length, uniform across automata and verified at larger N; a bounded scan only counts as Measured, not as a proved uniform constant.",
+      "acceptance_sha256": "aed4ad6fd7423465b9f3428aea2347d1b2d94d60da8398e74c295938bfe3562b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0467.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0468/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0468",
+      "title": "非确定自动机与歧义计数：本文只处理部分确定自动机；非确定自动机的路径计数可能不同于不同接受词的计数。重启条件是定义歧义度与接受词去重计数，并重新推导终止秩公式，分别核对路径数与词数。",
+      "statement_en": "How should ambiguity and accepting-word deduplication be defined for nondeterministic automata, and does the terminal-rank formula re-derive once path counts are distinguished from distinct accepted word counts?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a definition of ambiguity and accepting-word deduplication count for nondeterministic automata, with the terminal-rank formula re-derived and path counts distinguished from word counts; identifying the two counts does not pay.",
+      "acceptance_sha256": "f88c728811c2453dca85010f12950c52731b0c49094b7220d947bd1aea965ada",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0468.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0469/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0469",
+      "title": "完全确定模型的最小状态数：部分模型中下界 d+1 可达，而补上陷阱状态得到上界 d+2；d+2 是否为最小尚未证明，也可能存在 d+1 状态的完全自动机复用既有状态而不产生额外活动环。需证明 d+2 下界或构造 d+1 完全自动机。",
+      "statement_en": "For the complete deterministic model, is d+2 the minimum number of states for the polynomial-count language, or can a complete automaton with d+1 states reuse an existing state without creating extra active loops?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "either a proof that every complete deterministic automaton for the polynomial-count language needs d+2 states, or an explicit complete automaton with d+1 states; the trap-state convention must be reported separately and reusing an existing state without extra active loops must be checked.",
+      "acceptance_sha256": "84d1011b04868cabbaeeabb31e00f39afbc453c4e29b20278a889973929fde08",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0469.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0469/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0469",
+      "title": "完全确定模型的最小状态数：部分模型中下界 d+1 可达，而补上陷阱状态得到上界 d+2；d+2 是否为最小尚未证明，也可能存在 d+1 状态的完全自动机复用既有状态而不产生额外活动环。需证明 d+2 下界或构造 d+1 完全自动机。",
+      "statement_en": "For the complete deterministic model, is d+2 the minimum number of states for the polynomial-count language, or can a complete automaton with d+1 states reuse an existing state without creating extra active loops?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/proof_order_x_complete_automata.py",
+      "expected_output": "RESULT: PO_X_COMPLETE_DFA_SMALL exhaustive_dplus1=3/3 matching_dplus1=0 witness_dplus2=3/3 checked_total=1054472 sha256=b002197dc2221b748b8be584d66af6b235aa423c5e575a63ab612689381c2842",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0469.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0470/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0470",
+      "title": "自然语言语义锚定：标准轨迹检查模型覆盖停机轨迹并检查外部锚点，但一般自然语言定义的外部语义锚点未必是有限轨迹，也可能依赖数据库、实验或人工裁决。需给出可判定的外部锚关系与证书格式，并证明其轨迹检查性质。",
+      "statement_en": "Can general natural-language semantic anchors be represented by a decidable external-anchor relation with a certificate format and proved trace-checking properties, or do they lie outside the finite-trace model?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a decidable external-anchor relation with a certificate format and a proof of its trace-checking properties; otherwise register the application as outside the model. A finite trace example covering only a special case does not settle the general natural-language anchor question.",
+      "acceptance_sha256": "0c4bc973a1c81e0056e3e245ba7acee22c8e614d4449f5a2aaa1e3ef26cf3e75",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0470.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0471/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0471",
+      "title": "成本模型的编码常数比较：定理 3.5 已证点态签名 M* 与 C* 的 Turing 度在任何合格编码下都等于 0′，度层面已闭合；尚未检查的是不同编码下具体值与常数的比较。需固定两层编码规范，证明某可计算翻译下 M*、C* 变换的上下界。",
+      "statement_en": "Although M* and C* have Turing degree 0′ under any qualified encoding, how do their specific values and constants compare under different two-layer coding specifications and computable translations?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "fixed two-layer coding specifications and proved computable upper and lower bounds for the transformation of M* and C* between them; equality of Turing degrees 0′ alone does not determine constant/invariant comparison.",
+      "acceptance_sha256": "641c4f3487a781574c7f789ab88b190be575134cea47b13cebca5e299721fcf2",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0471.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0472/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0472",
+      "title": "更高算术层级与非等价关系：定理 4.1 至 4.4 要求 Q∈P_m 且 E 为等价关系（可判定或 c.e.）；Q 为 Π_m、E 为 Σ_n (n≥2) 或 E 非等价时不在证明范围内。需给出非等价关系的宽度推广、全称型 Q 的量词正规形，并把新区间上下界做成双向归约；此前不得",
+      "statement_en": "What are the width laws when Q is universal (Π_m), when E is at a higher arithmetic level, or when E is not an equivalence relation, beyond the max(m,2) formula proved for Q∈P_m and equivalence E?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a width generalization for non-equivalence E and a quantifier-normal-form theorem for universal Q∈Π_m, with two-way upper and lower reductions for the new parameter interval; extrapolating the max(m,2) formula to Π_m or higher strata does not pay.",
+      "acceptance_sha256": "9752f241a96b3e338f8bd11eabd4e355f276dd0c03b98aa671d8e4846f76009d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0472.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 383
+  "count": 441
 }
