@@ -2252,32 +2252,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0060/measure",
+      "card_id": "PHY-0060/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0060",
       "title": "CCCBDB experimental rotational constants (C6H6, CH4) recomputed with product-of-moments identity",
       "statement_en": "For each of two molecules, four identities A=K3/(B*C*I), B=K3/(A*C*I), C=K3/(A*B*I), I=K3/(A*B*C) are recomputed in 80-digit Decimal from the frozen CCCBDB experimental rotational constants and product of moments of inertia; a check is accepted iff the residual is within the sum of half-ULP rounding uncertainties propagated from the printed literals. K3 = h^3 * 1e54 / (512*pi^6*c^3*m_u^3) = 4790.595345... (cm^-1)^3 (amu^3 Angstrom^6).",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "published decimals without an uncertainty column treated as half-ULP rounded literals; accepted iff |computed - published| <= u_computed + u_published, where u_published = half a unit in the target's last printed decimal place and u_computed is the same half-ULP uncertainty propagated through the expression (exact SI h,c; m_u=1.66053906892e-27 kg from CODATA 2022, its 3.1e-10 relative uncertainty negligible against the 1e-5-scale rounding band)",
-      "direction_rule": "agreement iff every registered CCCBDB rotational identity is reproduced within the half-ULP rounding band; no exact-equality or truncation-prefix acceptance",
-      "cut_grid": "8 checks (2 molecules x 4 rotational identities) of frozen CCCBDB experimental snapshot, group cccbdb-rot-benzene-methane",
-      "backend": "python-decimal-rounding-band",
-      "n_supplied": 1,
-      "command": "python checker/test_cccbdb_rot_benzene_methane.py --pinned-env v01",
-      "expected_output": "OK cccbdb-rot-benzene-methane checks=8 measured_ok=8",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK cccbdb-rot-benzene-methane checks",
-        "seconds": 0.1,
-        "trace_sha256": "2fa4b10046ce15fe3e0c8d490dce3c30e66f07db1a9302c06910cb19884792de"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the same frozen CCCBDB snapshot yields a different verdict line or exit != 0 => FALSIFIED",
-        "a source correction of the cited CCCBDB values or a residual outside the half-ULP propagated rounding band => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0060.json",
       "residual_code": null,
       "premise_account": {
@@ -2925,32 +2910,17 @@
       "width_class": null
     },
     {
-      "card_id": "PHY-0076/measure",
+      "card_id": "PHY-0076/closed",
       "register": "physics",
       "kind": "measurement",
       "row_id": "PHY-0076",
       "title": "CAPD::DynSys pendulum box enclosure s2(t=2) recomputed with interval Taylor arithmetic",
       "statement_en": "For the pendulum system x' = v, v' = -sin(x) with initial box (x(0), v(0)) in [2,3] x [2,3] (the smallest interval vector containing the line segment x'(0) = 5 - x(0)), a degree-12 Taylor interval integrator with step 0.01 and directed outward rounding yields x(2) in [4.846172, 10.624846], v(2) in [0.634196, 4.818377]; both recomputed intervals lie inside the published CAPD::DynSys s2(t=2) output rounded to 6 digits, x in [4.4177, 11.7408], v in [-0.930075, 6.3727].",
-      "frozen_window": "2026-12-19T00:00:00Z/2027-12-19T00:00:00Z",
-      "tolerance_band": "published CAPD s2(t=2) output rounded to 6 digits: x in [4.4177, 11.7408], v in [-0.930075, 6.3727]; acceptance iff the directed interval Taylor recomputation is contained in those bands, with 1e-12 padding in interval sin/cos and directed nextafter rounding at every float operation",
-      "direction_rule": "agreement iff the recomputed x and v intervals are both nonempty and contained in the published 6-digit CAPD bands; no pointwise or exact-equality acceptance",
-      "cut_grid": "2 containment checks (x(2), v(2)) for one initial box [2,3]x[2,3] and time T=2",
-      "backend": "python-interval-taylor",
-      "n_supplied": 1,
-      "command": "python checker/test_capd_pendulum_s2.py --pinned-env v01",
-      "expected_output": "OK capd-pendulum-s2 checks=2 contained=2 s2_x=[4.846172,10.624846] s2_v=[0.634196,4.818377]",
-      "state": "ADMISSIBLE",
+      "state": "CLOSED",
+      "row_state": "VERIFIED",
+      "command": null,
       "missing": [],
-      "receipt": {
-        "exit_code": 0,
-        "matched": "OK capd-pendulum-s2 checks",
-        "seconds": 0.3,
-        "trace_sha256": "d9de8bf9763d47ac47de9250add2b05c8721f949e7c7cdc3d3c7e7cf497dbf69"
-      },
-      "refutation_shape": [
-        "re-running the pinned command on the frozen source snapshot yields a different verdict line or exit != 0 => FALSIFIED",
-        "a recomputed interval not contained in the published CAPD s2(t=2) bands, or a changed published output/source hash => new certificate path, never a silent edit"
-      ],
+      "note": "closed row: receipt only, do not work it",
       "read": "rows/PHY-0076.json",
       "residual_code": null,
       "premise_account": {

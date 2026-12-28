@@ -6042,6 +6042,72 @@
       "width_class": null
     },
     {
+      "card_id": "ROW-2026-0209/C1-enumerate-2x2-box2",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0209",
+      "title": "Q8 B2:Conjecture-6.9：- Source: B2 §6.6 \"An unproved conjecture\", Conjecture 6.9. - Currently decidable: Theorem λ_N covers the case all eige",
+      "statement_en": "- Source: B2 §6.6 \"An unproved conjecture\", Conjecture 6.9. - Currently decidable: Theorem λ_N covers the case all eigenvalues coincide; Theorem diagonal covers the diagonalisable case; a zero eigenvalue freezes its direction and contributes nothing. - Undecidable: let `M ∈ M_r(Z)` have characteristic polynomial splitting completely over Z as `∏(x − λ_i)`, `|λ_i| ≥ 1`. Is `lim¹ T_M ≅ ⊕_{i: |λ_i| ≥ 2} Z_{|λ_i|}/Z` — every eigenvalue of absolute value at least 2 contributing one Prüfer summand, absolute value 1 contributing none? The general non-diagonalisable, distinct-eigenvalue case is untouc",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/pruefer_matrix_enum.py --r 2 --bound 2",
+      "expected_output": "PRUEFER_ENUM r=2 bound=2 count=92 list_sha256=493e4bf5e5bce42eb98cfc2fabcdc704c86a9bf53a07f8d6aca580c763f0faaf",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0209.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0209/C2-counterexample-certificate-verifier",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0209",
+      "title": "Q8 B2:Conjecture-6.9：- Source: B2 §6.6 \"An unproved conjecture\", Conjecture 6.9. - Currently decidable: Theorem λ_N covers the case all eige",
+      "statement_en": "- Source: B2 §6.6 \"An unproved conjecture\", Conjecture 6.9. - Currently decidable: Theorem λ_N covers the case all eigenvalues coincide; Theorem diagonal covers the diagonalisable case; a zero eigenvalue freezes its direction and contributes nothing. - Undecidable: let `M ∈ M_r(Z)` have characteristic polynomial splitting completely over Z as `∏(x − λ_i)`, `|λ_i| ≥ 1`. Is `lim¹ T_M ≅ ⊕_{i: |λ_i| ≥ 2} Z_{|λ_i|}/Z` — every eigenvalue of absolute value at least 2 contributing one Prüfer summand, absolute value 1 contributing none? The general non-diagonalisable, distinct-eigenvalue case is untouc",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "expected_output": null,
+      "expected_sha256": null,
+      "state": "MATERIAL_DEBT",
+      "missing": [
+        "pinned_command",
+        "expected_output",
+        "counterexample cert_schema and obstruction format are not yet pinned",
+        "no verifier for lim1 T_M non-isomorphism is implemented",
+        "must distinguish a finite obstruction from a finite-truncation agreement"
+      ],
+      "read": "rows/ROW-2026-0209.json",
+      "residual_code": "NO_DEFINITION",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
       "card_id": "ROW-2026-0211/T1-recompute",
       "register": "math",
       "kind": "certificate",
@@ -14538,5 +14604,5 @@
       "width_class": null
     }
   ],
-  "count": 441
+  "count": 443
 }
