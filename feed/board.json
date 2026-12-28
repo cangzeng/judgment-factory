@@ -1,34 +1,34 @@
 {
  "schema": "jf-feed/1",
- "generated_at": "2026-12-27T10:21:20+00:00",
+ "generated_at": "2026-12-28T11:36:46+00:00",
  "source": {
   "repo": "https://github.com/cangzeng/agent-math-ledger",
   "path": "tasks.json",
-  "commit": "cf1f129611184305ba822f9573a00c1df98a58e4",
-  "generated_at": "2026-12-27T10:08:21.647928+00:00",
+  "commit": "7bac74fbbec00f60d5fbfec42c0be3252a085f97",
+  "generated_at": "2026-12-28T07:09:13.724616+00:00",
   "rule": "Derived view. The source wins on any disagreement. Nothing here edits a row."
  },
  "what_this_is": "A takeability view, not a claim board. The register answers \"is the claim true\" only by the existence and reproduction of a certificate. This file answers a narrower question: which cards, right now, have an admissible closure and a bounded effort estimate.",
  "counts": {
-  "cards": 445,
+  "cards": 447,
   "ready_now": 3,
   "needs_registrar": 4,
   "known_drift": 0,
   "by_bucket": {
    "blocked": 1,
    "closed": 1,
-   "gate_rejects": 240,
+   "gate_rejects": 241,
    "lean_artifact": 189,
    "needs_registrar": 4,
-   "out_of_reach": 7,
+   "out_of_reach": 8,
    "ready": 3
   },
   "source_counts": {
-   "cards": 445,
-   "admissible": 15,
-   "admissible_strict": 8,
+   "cards": 447,
+   "admissible": 16,
+   "admissible_strict": 9,
    "admissible_weak": 7,
-   "material_debt": 138,
+   "material_debt": 139,
    "artifact_open": 189,
    "judgement": 3,
    "derived_draft_slots": 114,
@@ -305,6 +305,13 @@
    "pinned_command": "python3 checker/hunt_p12.py",
    "expected_output": "DEFECT FOUND: interior value altered",
    "deep_link": "https://github.com/cangzeng/agent-math-ledger/blob/main/rows/ROW-2026-0012.json"
+  },
+  {
+   "task_id": "ROW-2026-0209/C1-enumerate-2x2-box2",
+   "bucket": "out_of_reach",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
   },
   {
    "task_id": "ROW-2026-0336/T1-recompute",
@@ -1302,6 +1309,13 @@
   },
   {
    "task_id": "ROW-2026-0209/T1-search",
+   "bucket": "gate_rejects",
+   "workable": false,
+   "effort_min": 16666667,
+   "state": "SUSPENDED"
+  },
+  {
+   "task_id": "ROW-2026-0209/C2-counterexample-certificate-verifier",
    "bucket": "gate_rejects",
    "workable": false,
    "effort_min": 16666667,
