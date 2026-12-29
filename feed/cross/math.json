@@ -14602,7 +14602,1261 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0473/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0473",
+      "title": "A 卷附录 G.1 / §8.4 第一项：对有理逼近 p_n/q_n→α（无理数），判断墙代数结构 (Q_{p_n/q_n}, W_{p_n/q_n}) 的哪些有限不变量在 Hausdorff 或谱意义下收敛、哪些发散；文中明确不声称 Cantor 极限仍由有限多项式墙集控制。",
+      "statement_en": "Paper A Appendix G.1 / §8.4 first item: for rational approximants p_n/q_n → alpha irrational, determine which finite invariants of the wall-algebraic structure (Q_{p_n/q_n}, W_{p_n/q_n}) converge in the Hausdorff or spectral sense and which diverge; it explicitly does not claim that the Cantor limit is controlled by a finite polynomial wall set.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved classification of which named finite invariants (Q, W, or specified derived scalars/sets) converge and which diverge along rational approximants to a named irrational flux, with proof or a verified counterexample to a proposed limit law.",
+      "acceptance_sha256": "d175200deafa7454af7cba18f70f4524a9cae6a23e2fb4b239b711c7fe6260ab",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0473.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0474/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0474",
+      "title": "A 卷附录 G.2 / §8.4 第二项与 B 卷 §11.2 第二条边界：把单粒子的“一个纤维矩阵—一个 Chambers 多项式—一个临界簇”推广到相互作用 Floquet 系统，需要明确多体纤维空间维数、准能 Brillouin 区、相互作用诱导的判别式簇与周期模空间解释，",
+      "statement_en": "Paper A Appendix G.2 / §8.4 second item and Paper B §11.2 second boundary: extending the single-particle fiber-matrix/Chambers-polynomial/critical-cluster pattern to interacting Floquet systems requires explicit objects (many-body fiber dimension, quasienergy Brillouin zone, interaction-induced discriminant cluster, period moduli interpretation) and a matrix-valued discriminant theory; the effective 2×2 reduction is only a screening tool, not a necessary and sufficient condition. The paper delivers only the single-particle foundation.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A definition-complete many-body fiber/Chambers-polynomial framework with a proved discriminant theorem (or a verified obstruction/counterexample showing a proposed 2×2 reduction fails), reproducible from stated finite data.",
+      "acceptance_sha256": "99b51cb8741d9f82bc6c929a184fd0adc96637fe01e2554aaae032e7087d3f4f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0474.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0475/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0475",
+      "title": "A 卷附录 G.3 / §8.4 第三项：把有限分支覆盖 E_j(φ) 的单值置换、分支指数与叶标签组织成退化变分 Hodge 结构，并确定周期积分 ∮_γ x^k dx/y 与旋转数、能隙标签对应的系数与闭链条件；代数基础已给，但变分表述未闭合。",
+      "statement_en": "Paper A Appendix G.3 / §8.4 third item: organize the monodromy permutations, branching indices and sheet labels of the finite branched covering E_j(φ) into a degenerate variational Hodge structure, and determine coefficient and cycle conditions under which period integrals ∮_γ x^k dx/y correspond to rotation numbers and gap labels; the algebraic foundation is given but the variational formulation is not closed.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A rigorous definition of the degenerate variational Hodge structure for this spectral family with a proved correspondence theorem (or a precise obstruction/no-go) linking named period integrals to rotation numbers and gap labels.",
+      "acceptance_sha256": "dffa7dd39a59329f6c6edc62f41a43d2695e5fb1787e6bff93676c5fc4e2fe98",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0475.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0476/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0476",
+      "title": "A 卷附录 G.4、§8.4 第四项与 Open Problem 7.4：对特殊通量或复乘纤维曲线，能否把墙坐标 w 显式反演为周期比，并检验它与能隙标签 n/q 的有理性条件？文中点名通量 1/5 与有理点 E=0 作为第一个非平凡试算；不得仅由次数相容性断言周期比已定。",
+      "statement_en": "Paper A Appendix G.4, §8.4 fourth item and Open Problem 7.4: for special fluxes or complex-multiplication fiber curves, can the wall coordinate w be explicitly inverted as a period ratio, and can its rationality condition with the gap label n/q be checked? Flux 1/5 and rational point E=0 are named as a first nontrivial trial computation; the period ratio must not be assumed from degree compatibility.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit period-ratio formula for the wall coordinate on a named flux/gap (with the 1/5, E=0 trial addressed), including a proof of its rationality condition or a verified counterexample to a proposed inversion.",
+      "acceptance_sha256": "9a4eab092e931a1d2f5a942ea2e45b8b2cae297187de204cf7c016f276f58704",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0476.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0477/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0477",
+      "title": "A 卷附录 G.5 / §7.4：要把 C0 锚（Legendre 曲线 y²=4x³−4x，j=1728）定位为 Harper–Hofstadter 周期纲领的第一个非平凡实例，需给出通量 p/q 与能隙 c，使 Σ_c 与该 Legendre 曲线双有理等价。C 卷 §5.5",
+      "statement_en": "Paper A Appendix G.5 / §7.4: positioning the C0 anchor (Legendre curve y²=4x³−4x, j=1728) as the first nontrivial instance of the Harper–Hofstadter period program requires an explicit flux p/q and gap c such that Σ_c is birationally equivalent to that Legendre curve. Paper C §5.5 later supplies an index-2 2-isogeny between Σ_2 and L:y²=4x(x²−1), but explicitly states the relation is a 2-isogeny, not an isomorphism (j=663 vs 1728), so the requested birational construction remains open.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit flux p/q and gap c with a proved birational equivalence Σ_c ≅ Legendre curve (or a proof that no such flux/gap exists); a mere 2-isogeny does not satisfy the stated acceptance.",
+      "acceptance_sha256": "fb09845b2879fbe62731fbe61dddba86cfc1ccfdc35282cf4d36546f6a31aea9",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0477.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0478/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0478",
+      "title": "B 卷 §11.2 第一条边界：已证 W∞⊆σ(α) 且 W∞ 测度为零，但 σ(α) 中是否存在不能由墙点序列逼近的点尚未确定；不得把零测度读成 W∞=σ(α)。",
+      "statement_en": "Paper B §11.2 first boundary: W∞ ⊆ σ(α) is proved and W∞ has measure zero, but whether there exist points in σ(α) not approximable by sequences of wall points is undetermined; the zero-measure property must not be read as equality W∞=σ(α).",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that W∞=σ(α) for a named irrational flux (every point approximated by wall points), or a verified point of σ(α)\\W∞ (or infinity-cardinality/positive-measure difference) at a named flux.",
+      "acceptance_sha256": "dd626a5c033eede7f4edb9e9a7e496c70f3a3cd790a346f6c62e1565ca74586e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0478.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0479/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0479",
+      "title": "B 卷 §11.2 第三条边界：无理通量下支撑均匀角函数的实纤维拓扑前提失效，取有理通量初等表达式的极限不能反推出无理情形存在类似初等闭式。",
+      "statement_en": "Paper B §11.2 third boundary: under irrational flux the real-fiber topology that underpins the uniform angle function fails, and taking limits of elementary expressions at rational flux does not establish an elementary closed form in the irrational case.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit elementary closed form for the rotation number under a named irrational flux with a proof, or a theorem/verified obstruction showing no such elementary closed form can exist in a stated function class.",
+      "acceptance_sha256": "03e2e66345611cce03c21c5d6d1098e7c70a167b0a3a17a7121d947ede5e6a79",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0479.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0480/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0480",
+      "title": "B 卷 §11.2 第四条边界：精确代数验证复杂度阈值的存在由判别式高度的 exp(O(q log q)) 控制，但精确数值阈值依赖符号算法、整基表示与乘法模型；系数高度是否达到下界 Ω(q log q) 超出本文证据范围。",
+      "statement_en": "Paper B §11.2 fourth boundary: existence of the exact-verification complexity threshold is controlled by exp(O(q log q)) of the discriminant height, but the precise numerical threshold depends on the symbolic algorithm, integral-basis representation and multiplication model; whether the coefficient-height asymptotic reaches Ω(q log q) is outside the paper's evidence range.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved Ω(q log q) lower bound (or matching tight asymptotic) for the coefficient height under a named symbolic/integral-basis model, or a verified counterexample/improved upper bound locating the threshold.",
+      "acceptance_sha256": "a08241650a3c84cf41f3c2ec3caf89007a0c45669118eaca6dd7868ed4cae4fc",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0480.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0481/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0481",
+      "title": "B 卷 §11.2 第五条边界（程序性债务）：输入层与前向层机检只覆盖 q=3 与 q=5；系统 q≤30 检查是后续程序，验收规格见附录 F.3，传递矩阵管线的带内偏差机制尚未裁决，在偏差降到 10^{-3} 以下并归档机制报告之前不进入证据基础。",
+      "statement_en": "Paper B §11.2 fifth boundary (programmatic debt): input-layer and forward-layer checks cover only q=3 and q=5; the systematic q≤30 check is a subsequent procedure with acceptance specifications fixed in Appendix F.3, and the intra-band deviation mechanism of the transfer-matrix pipeline has not been adjudicated and remains isolated from the evidence base unless deviation drops below 10^{-3} with an archived mechanism report.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A reproducible archive of the systematic q≤30 acceptance run under Appendix F.3, or an adjudicated mechanism report bringing the intra-band deviation below 10^{-3}; other inferences from the pipeline remain invalid.",
+      "acceptance_sha256": "1d07a756788c6ce76173ca53b3a882ed0e1542b1239311479eeef0c565da53b2",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0481.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0482/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0482",
+      "title": "C 卷 §5.6 / §6.3：Σ_q 与有限能隙 Lamé 谱曲线的显式同源对应只在亏格 1 完成；高亏格 q≥3 仍开放，需先使规范同调基与周期矩阵收敛。E 卷 §1.3 明确把这第四项置于其范围之外。",
+      "statement_en": "Paper C §5.6 / §6.3: the explicit isogeny correspondence between Σ_q and finite-gap Lamé spectral curves is completed only in genus 1; the higher-genus case q≥3 is open and requires the canonical homology basis and period matrix to converge first. Paper E §1.3 explicitly places this fourth item outside its scope.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit isogeny (with degree/kernel and period relation) between a named higher-genus Σ_q and a finite-gap Lamé curve, with proof and reproducible period check, or a no-go obstruction.",
+      "acceptance_sha256": "9472c503b919cd89697865e65e02f5625d2b150a4813c2f564ce076305d2b9d9",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0482.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0483/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0483",
+      "title": "D 卷 §7.3 / §11.5：4|q 时符号律 Q″(0)<0 由几何解释与连分数系数归纳路线（c_{q-2}<0）支撑，但后者的普遍形式未充分展开；文中标为强证据加局部模型相容，而非完整证明。",
+      "statement_en": "Paper D §7.3 / §11.5: the sign law Q''(0)<0 for 4|q is supported by a geometric explanation and a continued-fraction coefficient-induction route (c_{q-2}<0) whose general form is not fully developed; the paper marks it as strong evidence plus local-model consistency rather than a complete proof.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A complete proof of Q''(0)<0 for all coprime p and q with 4|q via continued-fraction coefficient induction (or an equivalent rigorous route), or an explicit counterexample at a named flux.",
+      "acceptance_sha256": "ab882235622ed7ca7f582d1a130fc9dd914742442ab10966b043d24871a92fd1",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0483.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0484/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0484",
+      "title": "D 卷 §7.3 / §11.4–11.5：精确有理算术只对 q≤28 且 4|q 的列表通量验证了 Galois 共轭两两不同与 Q(Q″(0))=K；一般 q 的本原性是开放猜想，不能由有限实例外推。",
+      "statement_en": "Paper D §7.3 / §11.4-11.5: exact rational arithmetic verifies pairwise distinct Galois conjugates and Q(Q''(0))=K only for tabulated fluxes with q≤28 and 4|q; the general-q primitivity is an open conjecture and cannot be extrapolated from finite instances.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A general proof that the node coefficient Q''(0) has full degree φ(q)/2 over Q for all coprime p,q with 4|q, or an explicit flux with a proper subfield stabilizer.",
+      "acceptance_sha256": "0b0b0d667c7751f52bec0fdb4b25bc3ea56747e20b5f9b9cc8e935cdd4d7cfa0",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0484.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0485/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0485",
+      "title": "D 卷 §7.3 / §11.5：van Hove 两翼的线性趋近系数 −b/(3|a|) 以三阶项非零为前提；三阶项退化时，两翼指数由最低非零奇阶项决定，文中只给定性框架，未给精确指数分类。",
+      "statement_en": "Paper D §7.3 / §11.5: the linear approach coefficient −b/(3|a|) of the van Hove wings presupposes a nonzero third-order term; when that term vanishes, the wing exponent is governed by the lowest nonzero odd-order term, and the paper gives only a qualitative framework, not an exact exponent classification.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact exponent formula/classification for the plateau wings in terms of the lowest nonzero odd-order term, with proof for all 4|q fluxes or a verified counterexample to the qualitative rule.",
+      "acceptance_sha256": "abc4aa514b20bc693c4573a7f3d218c293c9efecd0a66e9e04369986917f9f2d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0485.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0486/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0486",
+      "title": "D 卷 §8.2：此前关于无理通量极限墙集 Hausdorff 维数上界的声称被降级为条件框架；严格表述需要系数高度增长与分离下界的定量实现，本文未提供。",
+      "statement_en": "Paper D §8.2: the earlier claim of an upper bound on the Hausdorff dimension of the irrational-flux limit wall set is downgraded to a conditional framework; a rigorous formulation requires quantitative height growth and separation bounds, which the paper does not supply.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A rigorous upper bound on the Hausdorff dimension of the irrational-flux limit wall set with quantitative height-growth and separation estimates proved, or a counterexample showing a proposed bound fails.",
+      "acceptance_sha256": "b43eaa89e42a2aa10862078d603808f6ff72431a3fe5d858ac8fa701c90b3f7a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0486.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0487/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0487",
+      "title": "E 卷 §9.2 开放问题 E-O1：q=8 归一化亏格为 6，两个商因子各为亏格 3 的超椭圆曲线；q=12 两个因子各亏格 5；其 Jacobian 是否含虚二次复乘、是否分解为低维因子尚未判定，需要 Igusa 不变量或周期矩阵 Hodge 结构。",
+      "statement_en": "Paper E §9.2 Open problem E-O1: for q=8 the normalized genus is 6 with two genus-3 hyperelliptic quotient factors, and for q=12 two genus-5 factors; whether their Jacobians contain virtual quadratic complex multiplication and decompose into lower-dimensional factors is not decided. Igusa invariants or period-matrix Hodge structure are needed.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved CM/no-CM and Jacobian decomposition determination for the q=8 and q=12 quotient factors, with explicit invariants/period data and reproducible checks.",
+      "acceptance_sha256": "fa63993fea5424f07e0d798aa5f30c8a244e4d75766abff147b49d39360352fe",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0487.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0488/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0488",
+      "title": "E 卷 §9.2 开放问题 E-O2：定理 E.9 留下 |J(C3)(Q)_tors|=4 或 12 的二选一；判定有理 3-挠元是否存在，等价于检查 3-除法多项式模 3 是否有有理零点，或对 J 做 3-下降。若存在则挠群为 Z/2×Z/6，否则为 (Z/2)^2。",
+      "statement_en": "Paper E §9.2 Open problem E-O2: Theorem E.9 leaves the alternative |J(C3)(Q)_tors|=4 or 12; deciding whether a rational 3-torsion exists is equivalent to checking whether a 3-division polynomial has rational zeros mod 3, or performing a 3-descent on J. If it exists torsion is Z/2×Z/6, otherwise (Z/2)^2.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact determination of J(C3)(Q)_tors (4 or 12) via rational 3-torsion/3-division polynomial or 3-descent, with reproducible certificate.",
+      "acceptance_sha256": "c501dca855d4e39dfe04986d27ba3c30e552533ec02e0a75c8a8e20b3f77e0e8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0488.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0489/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0489",
+      "title": "E 卷 §9.2 开放问题 E-O3：定理 E.4 判定 q=4 的两个椭圆商无复乘且不几何同源，但未计算其 Mordell–Weil 秩；文中点名解析 2-下降与 L-函数为可用路线。",
+      "statement_en": "Paper E §9.2 Open problem E-O3: Theorem E.4 determines the two q=4 elliptic quotients have no complex multiplication and are not geometrically homologous, but their Mordell–Weil ranks are not computed; analytic 2-descent and L-functions are named as available routes.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Exact Mordell–Weil ranks for both q=4 elliptic quotients with rigorous 2-descent/L-function certificates or a verified parity/rank obstruction.",
+      "acceptance_sha256": "36b88bebe384031b07547f441c040757fceb9d223a6eb55387e333bf1886c24f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0489.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0490/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0490",
+      "title": "E 卷 §9.2 开放问题 E-O4 与 C 卷 §5.6/§6.3：定理 E.1 给出同调分块分解，但从分支点割线基到规范辛基的转换仍开放；q=4 的块为 2×2，可用 Legendre λ1、λ2 写出，一般 q 需要 Schottky–Jung 公式或 theta 常数。",
+      "statement_en": "Paper E §9.2 Open problem E-O4 and Paper C §5.6/§6.3: Theorem E.1 gives the homology block decomposition, but converting the branch-point slit basis into a canonical symplectic basis remains open; q=4 blocks are 2×2 and expressible via Legendre λ1,λ2, while general q needs Schottky–Jung or theta constants.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit canonical symplectic basis transformation (with period matrix) for a named family q≥3 or q=4 factors, verified by Riemann bilinear relations; or a proved obstruction to a proposed canonicalization.",
+      "acceptance_sha256": "ecaaa6b82002017607df7e3086400adc3ca1282e2f7521e3b6cf95107f96a93b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0490.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0491/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0491",
+      "title": "E 卷 §9.2 开放问题 E-O5 与 C 卷 §5.6/§6.3：q=3 的 Clebsch 不变量 A、B、C、D 与 Igusa 不变量 J2、J4、J6、J10 的精确有理值尚未给出，仅有判别式锚点 2^21·3^6，可由二元六次型旋转向量公式补算；q≥3 的 Igus",
+      "statement_en": "Paper E §9.2 Open problem E-O5 and Paper C §5.6/§6.3: for q=3 the exact rational values of Clebsch invariants A,B,C,D and Igusa J2,J4,J6,J10 have not been given; only the discriminant anchor 2^21·3^6 is known, and the completion can be computed from the binary sextic rotation-vector formula. The Igusa/CM criterion for q≥3 remains part of the same debt coordinate.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Exact rational Igusa/Clebsch invariants for q=3 (with reproducible exact arithmetic) and a proved CM criterion for q≥3 using them, or a verified obstruction at a named q.",
+      "acceptance_sha256": "938119589cd9a1295244c5d796bba3f723f53d6da64880348de79830a8f58e3c",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0491.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0492/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0492",
+      "title": "E 卷 §9.2 开放问题 E-O6 与 C 卷 §5.6：4|q 时归一化把结点分成两个共轭点，但原曲线周期积分与归一化周期之间的局部留数关系未计算；文中给出归一化模型，但未算局部主部与周期之差。",
+      "statement_en": "Paper E §9.2 Open problem E-O6 and Paper C §5.6: for 4|q normalization splits the node into two conjugate points, but the local residue relationship between the period integral on the original curve and the normalized period is not computed; the paper gives the normalization model but not the local main-part/period difference.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit local residue/period relation between original and normalized curves at the 4|q node, with proof and a reproducible period check for q=4,8,12 or general q.",
+      "acceptance_sha256": "fafd7df0f0a71e05fe7ce29a1648ded284935d627d6048d313746d221bff54b8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0492.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0493/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0493",
+      "title": "F 卷 §9.2 问题 9.1：证明一般 q 的 Q^(1) 各系数生成 K=Q(ζ_q)^+，即稳定子恰为 {1,q−1}；本文只证 Stab⊇{1,q−1} 并对 q≤22 精确验证等号，并提醒若出现额外稳定子则需改为例外 q 列表。",
+      "statement_en": "Paper F §9.2 Problem 9.1: prove that for general q the coefficients of Q^(1) generate K=Q(ζ_q)^+, i.e. the stabilizer is exactly {1,q−1}; the paper proves only Stab⊇{1,q−1} and verifies equality for q≤22, and notes a possible exception list if extra stabilizers appear.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A general proof that the coefficient field of Q^(1) is K with stabilizer exactly {1,q−1}, or an explicit q>22 with an extra stabilizer and a corrected exception list.",
+      "acceptance_sha256": "7f0333e4fa28252a4756df7542ce90e41c2f5d027399e75af2a032488bf5be4e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0493.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0494/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0494",
+      "title": "F 卷 §9.2 问题 9.2：对所有 q≡2 mod4 与互素 p，证明 S^(p)(T)（Q^(p)(E)=S^(p)(E²)）是否无重根；若有重根，则 F.9 的非平方判别式结论失效；有限读数未发现重根但无完整证明。",
+      "statement_en": "Paper F §9.2 Problem 9.2: for all q≡2 mod4 and coprime p, prove whether S^(p)(T) (with Q^(p)(E)=S^(p)(E²)) is without multiple roots; a multiple root would make the non-square discriminant conclusion F.9 invalid, and limited readings found none but no full proof is given.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that S is squarefree for all coprime p and q≡2 mod4, or an explicit q,p with a multiple root of S and the resulting correction to F.9.",
+      "acceptance_sha256": "0c7e5cc7964ff1e22a923d8341f2003586f4d4197b8913b7e4ce91f1c6be21b6",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0494.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0495/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0495",
+      "title": "F 卷 §9.2 问题 9.4：F.9 只处理 q≡2 mod4。对 4|q 的归一化多项式（去除重因子与原点点项），问判别式何时非平方，使归一化谱曲线 Galois 群含奇置换；对 q≡2 mod4，disc(S) 在 K 中的平方类能否由 q、p 的简单函数给出，也超出 F.",
+      "statement_en": "Paper F §9.2 Problem 9.4: F.9 treats only q≡2 mod4. For 4|q normalized polynomials (removing repeated factors and origin terms) the question is when the discriminant is non-square so the normalized spectral curve Galois group contains odd permutations; for q≡2 mod4, whether the square class of disc(S) in K has a simple function of q,p is open beyond the v_P singularity of F.9.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved non-squareness criterion for the normalized discriminant when 4|q and/or an explicit square-class formula for disc(S) in K when q≡2 mod4, with proof or verified counterexample.",
+      "acceptance_sha256": "9c71fdb5c56a2f900d1a6cd74362849206dfd297e705a345b25aad98d1afafdf",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0495.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0496/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0496",
+      "title": "F 卷 §9.2 问题 9.5：F.8 给出 Res(Q,Q+4)=4^q，F.7 给出 disc 的 2-adic 因子；对奇素数 ℓ，判别式 disc(Q) 在 ℓ 上的赋值尚无统一公式，而路线 A 的多项式计算已含足够信息可供系统提取。",
+      "statement_en": "Paper F §9.2 Problem 9.5: F.8 gives Res(Q,Q+4)=4^q and F.7 gives the 2-adic factor of disc; for odd primes ℓ there is no unified formula for the valuation of disc(Q) above ℓ, although route A's polynomial computation contains enough information to extract one.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A unified ℓ-adic valuation formula for disc(Q) classified by prime factors of q (or a verified counterexample to a proposed formula), with reproducible exact arithmetic.",
+      "acceptance_sha256": "551b4b556ec7e9794a39ba9724885dbbc00e7250ea44915240a1182bcf0b6e14",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0496.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0497/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0497",
+      "title": "G 卷 §7.2 问题 7.1：对所有互素 p,q，证明 Q_q^(p)（奇 q）的临界值两两不同且避开 0、−4（M_q）；R_q^(p)（偶 q）的临界值两两不同且避开 0、−4（M_R）；以及 q≡2 mod4 时 R 的临界值不取 −8（L_q）。G.11 只给 p=1、",
+      "statement_en": "Paper G §7.2 Problem 7.1: prove that for all coprime p,q the critical values of Q_q^(p) (odd q) are pairwise distinct and avoid 0,−4 (M_q); the critical values of R_q^(p) (even q) are pairwise distinct and avoid 0,−4 (M_R); and the critical value of R does not take −8 when q≡2 mod4 (L_q). G.11 gives only 80-bit floating readings for p=1, q≤50 with no interval certification.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A general proof of M_q, M_R and L_q for all coprime p,q via discriminant/critical-value/Galois covariance methods, or an explicit first counterexample with recomputed transposition diagram/quotient group.",
+      "acceptance_sha256": "658f61b83436b61e2f156187fe5afa5afa9558a5c3cc853ef57d2c915c9966e8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0497.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0498/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0498",
+      "title": "G 卷 §7.2 问题 7.2：q≡2 mod4 的单块翻转已在 M_R 与 L_q 下由 G.6(4) 解析构造；剩余的是证明所有 q≡2 mod4 的 L_q 并处理 4|q：此时 E=0 的临界值 0 在 π_z 中分裂为两个非发散分支，原点不提供单翻转。BFS 闭包证书只",
+      "statement_en": "Paper G §7.2 Problem 7.2: the single block flip for q≡2 mod4 is analytically constructed by G.6(4) under M_R and L_q; what remains is to prove L_q for all q≡2 mod4 and to handle 4|q, where the critical value 0 at E=0 splits into two non-divergent branches and provides no single flip. BFS closure certificates exist only for q=4,8,12 (word lengths 2,102,10126).",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A general construction/proof of a single flip for 4|q (and the remaining L_q proof for q≡2 mod4) yielding the full group C2≀S_m, or an explicit q=4k counterexample to the claimed closure/single flip.",
+      "acceptance_sha256": "87f4ad85052437b09f1be26b683347d00366f7a05422c4b873bf76d3717055fd",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0498.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0499/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0499",
+      "title": "G 卷 §7.2 问题 7.3 与 B 卷 §11.2 第六条边界：判定对所有互素 p,q 是否 n_q^in=0（等价于条件 (M)：无临界值落入 (−4,0)）；若否，分类 n_q^in>0 的 q,p 并研究沿逼近无理 α 的分母序列的 n_{q_k}^in/q_k。若恒为",
+      "statement_en": "Paper G §7.2 Problem 7.3 and Paper B §11.2 sixth boundary: determine whether n_q^{in}=0 holds for all coprime p,q (equivalently condition (M): no critical value in (−4,0)); if not, classify q,p with n_q^{in}>0 and study n_{q_k}^{in}/q_k along denominators approaching irrational α. If n_q^{in}=0 always, G.10 gives μ_q^W(P¹)=2−δ_q/q→2; readings cover only q≤12 and p=1,q≤50.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that n_q^{in}=0 for all coprime p,q (condition M), or a first counterexample q,p with an internal critical point and a proved limit-mass computation along named approximants.",
+      "acceptance_sha256": "2c3917a2756b33e5fe77f06c1e0833fc52785a6e83cc1dcb4a2cf2a2e1fb1333",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0499.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0500/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0500",
+      "title": "G 卷 §7.2 问题 7.4：沿分母 q_k 逼近时，归一化墙点计数测度 μ_{q_k}^W 的弱极限与 B 卷能隙标签上的极限测度之间的对应是否成立？G.9 只给总质量，未给每个能隙的质量分布；旋转数的多值性使逐点对应不可直接读取。",
+      "statement_en": "Paper G §7.2 Problem 7.4: when approximating by denominators q_k, does the correspondence between the weak limit of normalized wall-point counting measures μ_{q_k}^W and the limit measure of Part B on gap labels hold? G.9 gives only total mass, not the mass distribution on each gap; multivalued rotation numbers prevent a pointwise reading.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved labeled-wall-point mass-vector convergence to the Part B gap-label limit measure (or a verified counterexample/obstruction to the correspondence), with interval-certified q_k data.",
+      "acceptance_sha256": "ec9372c74c30150eca7c434827ae26f4b2b879f770ee0453ca439dedc3d6c266",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0500.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0501/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0501",
+      "title": "F 卷附录 D 问题 D-3：定理 8.2 给出短正合列 0→lim1_N lim_M→lim1_{N×M}→lim_N lim1_M→0；问该扩张类是否总分裂、何时分裂；若把 N 换成更高维偏序集，Mitchell 的 lim2 可能非零，谱序列将出现高阶微分，本卷未处理。",
+      "statement_en": "Paper F Appendix D, item D-3: Theorem 8.2 gives the short exact sequence 0→lim1_N lim_M→lim1_{N×M}→lim_N lim1_M→0; does the extended class always split, and when does it split? If N is replaced by a higher-dimensional partially ordered set, Mitchell's lim2 may be nonzero and the spectral sequence can have higher-order differentials; this volume does not treat this case.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that the bidegree Milnor short exact sequence splits (always or under an explicitly stated condition), or an explicit non-splitting extension class; plus a computed treatment of a higher-dimensional partially ordered set where lim2 is nonzero and higher-order differentials occur.",
+      "acceptance_sha256": "56384d10c326a33ce0d4a0987ebe8dd2c659cc7fcf6b6869bfdc22843eec8fcb",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0501.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0502/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0502",
+      "title": "F 卷附录 D 问题 D-4：当自由秩无界时，定理 4.1 仍给出基数二分，但不存在稳定像秩 s；是否存在类似 G(s) 的坐标模型描述非零 lim1 的挠部分？本卷不支持把有界秩标准形直接推广到无界秩。",
+      "statement_en": "Paper F Appendix D, item D-4: when the free rank is unbounded, Theorem 4.1 still gives a cardinality dichotomy, but there is no stable-image rank s; is there a coordinate model analogous to G(s) describing the torsion part of nonzero lim1? This volume does not support directly generalizing the bounded-rank canonical form to unbounded rank.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A coordinate model or classification of the torsion part of nonzero lim1 for towers with unbounded free rank, with proof; or an explicit obstruction/counterexample showing that no G(s)-type direct-sum model exists in this regime.",
+      "acceptance_sha256": "3d5e9362780fd49c8a220cdb1ad4c15775be01e3129b61f277156a9832cad2bf",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0502.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0503/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0503",
+      "title": "G 卷 §7.3 开放问题 G-1：对二维网格 P_N^2 与任意缩放半径 r∈[0,N/2]，刻画 VR(P_N^2,r/N) 的全部同伦型，并给出以 (N,r) 为输入的分段判据。已知 r∈[√2,2)∪[√8,3) 为环面；N=8,r=3.05 的 Betti 数为 (1,",
+      "statement_en": "Paper G Section 7.3, Open problem G-1: for the two-dimensional grid P_N^2 and any scaling radius r∈[0,N/2], characterize all homotopy types of VR(P_N^2,r/N) and give the segmentation criterion with (N,r) as input. It is known that r∈[√2,2)∪[√8,3) is a torus; when N=8, r=3.05 the Betti number is (1,0,15,16,0,...), and when N=10, r=3.05 it is (1,2,1,0,...). Restart condition: give a stratification of r∈[3,N/2) by the modulus of N, or a unified non-torus decision formula.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved complete segmentation criterion for all homotopy types of VR(P_N^2,r/N) over N and r∈[0,N/2]; or a proved criterion on r∈[3,N/2) that separates torus from non-torus cases, with the finite readings reproduced.",
+      "acceptance_sha256": "36cc4d13205fc6e1f3be029abe73d7f3fe831b1b3b8173f84c871b0a09b1fb66",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0503.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0504/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0504",
+      "title": "G 卷 §7.3 开放问题 G-2：当 d≥3 时，寻找两层等距网格 P_N^d⊂P_M^d 及同一阈值 t，使两层 VR 复形均同伦等价于 T^d 且 M>N。定理 5.2 表明只要两层都有坐标绕行基，包含矩阵必为 I_d；困难在于现有 W1 窗口无此非平凡对，W2 仅在 d=",
+      "statement_en": "Paper G Section 7.3, Open problem G-2: for d≥3, find two layers of equidistant grids P_N^d⊂P_M^d with a common threshold t such that both layers of VR complexes are homotopy equivalent to T^d and M>N. Theorem 5.2 shows that whenever both layers have coordinate winding bases the inclusion matrix must be I_d; the difficulty is that no such non-trivial pair exists in the existing W1 window and W2 exists only at d=2. Restart condition: find the second exact window at d≥3 or a homotopy criterion outside the window.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit pair P_N^d⊂P_M^d with d≥3, M>N and a common threshold t such that both VR complexes are homotopy equivalent to T^d; or a no-go theorem excluding such pairs under explicitly stated hypotheses.",
+      "acceptance_sha256": "70c9acf0969313e2df5f5aadbaeb784f9929a435733afb8fea8629dca64abe2d",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0504.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0505/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0505",
+      "title": "G 卷 §7.3 开放问题 G-3：在任意 o-minimal 结构上，问“每个可定义纤维族都有统一可计算的 Betti 界”是否推出“所有可定义集都有有效可控的胞腔分解复杂度”。本卷只证了正向（定理 6.2：一致胞腔数 ⇒ 一致 Betti 界）；反向涉及一般多项式有界非半代数",
+      "statement_en": "Paper G Section 7.3, Open problem G-3: on any o-minimal structure, does 'every definable family of fibres has a uniformly computable Betti bound' imply 'all definable sets have effectively controllable cell-decomposition complexity'? This volume proves only the forward direction (Theorem 6.2: consistent cell number => consistent Betti bound); the reverse direction involves Wilkie validation for general polynomially bounded non-semialgebraic structures and real exponential structures and is not proved. Restart condition: give an effective cell-decomposition algorithm for real exponential structures or certain polynomially bounded structures, or construct a counterexample where consistent Betti bounds hold but cell complexity has no effective upper bound.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of the reverse implication (uniformly computable Betti bounds imply effectively controllable cell-decomposition complexity) for a named o-minimal structure, or an explicit counterexample where uniform Betti bounds hold while cell-decomposition complexity has no effective upper bound.",
+      "acceptance_sha256": "66f8a6b4cb68f8b8930fc11004de08cfdb5a21622a1131ff6b94aaa2df6b390e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0505.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0506/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0506",
+      "title": "G 卷 §7.3 开放问题 G-4：定理 6.1 的 M_d 是双指数粗界，定理 6.3 只给出指数幂 d 的锐性；Milnor–Thom 型上界关于维数的指数常数、半 Pfaffian 族的单指数界是否紧、以及 s 与 d 同时变化时 (O(sd))^k 型界的最优常数均未确定",
+      "statement_en": "Paper G Section 7.3, Open problem G-4: M_d in Theorem 6.1 is a double-exponential rough bound, and Theorem 6.3 gives only sharpness of the exponential power d; the exponential constant of the Milnor-Thom type upper bound with respect to dimension, whether the single-exponential bound for semi-Pfaffian families is tight, and the optimal constant of the (O(sd))^k type bound when s and d vary together are all undetermined. Restart condition: give explicit upper and lower bounds of the same order as the known lower bound and lock the constants.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Explicit upper and lower bounds of the same order as the known lower bound for the named Milnor-Thom/semi-Pfaffian Betti bounds, with the constants locked, or a proof of tightness/non-tightness for the stated exponential regimes.",
+      "acceptance_sha256": "03e50d4ebcdee073e41b32fac5945c61f4bfd706011a82c6176363f326b778a8",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0506.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0507/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0507",
+      "title": "对维度 m ≥ 4 的正权比较超平面排列，正象限（正单纯形）中满维胞腔的精确计数是什么？且该计数能否由正权达到？G 卷只给出 m=2 的精确公式、m=3 的弦公式与 m≥4 的一般上界。",
+      "statement_en": "For K positive weight vectors in dimension m ≥ 4, what is the exact number of full-dimensional cells of the positive-quadrant/positive-simplex arrangement cut by their comparison hyperplanes, and can it be attained by positive weights? Paper G gives exact formulas only for m = 2 and m = 3, and a general upper bound for m ≥ 4.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Either a closed exact cell-count formula valid for every m ≥ 4 with proof and a positive-weight attaining construction, or a verified pair of positive-weight instances at the same (K,m) with different full-dimensional cell counts, or an explicit positive-weight counterexample refuting a proposed formula; acceptance recomputes the cell count.",
+      "acceptance_sha256": "61dc444195ba9e52d502b10d17174ddc7bb7ccbc136be4f2f65d182996c2dcae",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0507.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0508/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0508",
+      "title": "在三维正单纯形上由 K 个正权向量切出的弦排列中，只依赖 K 的最大区域数（最大弦排列数）是什么？G 卷只给出固定排列的 R(w)=1+n+∑(r_p−1) 公式、K=3 的列表 {1,2,3,4,6} 与 1+n ≤ R(w) ≤ 1+n+C(n,2)。",
+      "statement_en": "For the three-dimensional chord arrangement cut on the positive simplex by K positive weight vectors, what is the maximum number of regions (the maximum chord-arrangement count) as a function of K alone? Paper G gives only the fixed-arrangement formula R(w)=1+n+sum(r_p-1), the K=3 list {1,2,3,4,6}, and 1+n ≤ R(w) ≤ 1+n+C(n,2).",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of the exact K-only maximum together with a positive-weight attaining family, or an explicit positive-weight configuration with recomputed region count exceeding a proposed maximum; acceptance checks the K-only dependence and recomputes the arrangement count.",
+      "acceptance_sha256": "a57e9a336813a2b6f95af2e25dcd42fec4c49b6ce1d7d5abf9f353e1ed2da531",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0508.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0509/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0509",
+      "title": "含任意单调布尔约束的配置线性规划是否存在多项式规模的扩展表达（保持 2^V 配置值，变量数关于 N,m 为多项式）？G 卷 Theorem 4.2 只给出有限表示存在性，明确不声称多项式规模。",
+      "statement_en": "Does the configuration linear program with arbitrary monotone Boolean constraints admit a polynomial-size extended formulation preserving the 2^V configuration values with a number of variables polynomial in N and m? Paper G Theorem 4.2 gives only finite-representation existence and explicitly declines to claim a polynomial-scale formulation.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Either a polynomial-size extended formulation with proof of exact 2^V value preservation, or a lower-bound/no-go theorem for a declared constraint class, or an explicit counterexample showing a proposed compact formulation changes a 2^V configuration value; acceptance checks the size bound and exact value table.",
+      "acceptance_sha256": "4bccfbe318913cfadf0ce12cec71e48e6d851b74dbeb8330aa8dba447bbbe513",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0509.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0510/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0510",
+      "title": "一般无界闭集在无穷远的完整分类是什么？G 卷称多面体化归与非多面体反例已闭合，完整分类待定；重开条件为渐近曲面稳定性判据与非多面体射影紧化可证。",
+      "statement_en": "What is the complete classification of general unbounded closed sets at infinity? Paper G reports polyhedral reduction and non-polyhedral counterexamples as closed, leaves the general classification pending, and restarts when an asymptotic-surface stability criterion and projective compactification of non-polyhedra can be proved.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved classification theorem for general unbounded closed sets at infinity with an explicit invariant, or an explicit pair of non-isomorphic closed sets with the same declared invariant; acceptance checks the invariant and the claimed equivalence or separation.",
+      "acceptance_sha256": "2d41a204e9e5edd5bc889b3a47ed35c8bbf3a2b256b657ad5b080eb8106cd109",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0510.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 443
+  "count": 481
 }
