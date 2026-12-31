@@ -1,12 +1,12 @@
 {
   "schema": "ledger-feed/v2",
-  "generated_at": "2026-12-30T12:13:37.644288+00:00",
+  "generated_at": "2026-12-31T12:41:37.742855+00:00",
   "registers": {
     "math": {
-      "cards": 481,
+      "cards": 507,
       "states": {
-        "ADMISSIBLE": 16,
-        "ARTIFACT_OPEN": 176,
+        "ADMISSIBLE": 29,
+        "ARTIFACT_OPEN": 189,
         "JUDGEMENT": 3,
         "MATERIAL_DEBT": 187,
         "BACKEND_LIMITED": 0,
@@ -42,7 +42,7 @@
       }
     }
   },
-  "total_cards": 692,
+  "total_cards": 718,
   "definition": {
     "on_the_table": "a row has a card naming what would settle it",
     "runnable": "ADMISSIBLE and the command passes on a clean clone",

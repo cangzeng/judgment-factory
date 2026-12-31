@@ -15856,7 +15856,826 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0511/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0511",
+      "title": "在 G=Z2×Z2 与 Z2×Z4 上，对任意非空样本子集 T 与角色子集 Ω，所有 (T,Ω) 对的指数评价矩阵秩型如何分类，并如何与定理 6.3 的子群情形区分？",
+      "statement_en": "For G = Z2 × Z2 and Z2 × Z4, how do the ranks of all evaluation submatrices indexed by arbitrary nonempty sample subsets T and character subsets Omega classify, and how are they separated from the subgroup case of Theorem 6.3?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a complete classification of the ranks of all (T, Omega) evaluation submatrices on Z2 x Z2 and Z2 x Z4 when T is not a subgroup, with exact Q(i) verification and explicit separation from the subgroup ranking theorem; or a counterexample pair (T, Omega) that refutes a proposed general formula.",
+      "acceptance_sha256": "02a38f8036f95f3e0399ad805cd9fc6b9ce2eb09432a9f5b9ba84e09e5a02e61",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0511.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0511/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0511",
+      "title": "在 G=Z2×Z2 与 Z2×Z4 上，对任意非空样本子集 T 与角色子集 Ω，所有 (T,Ω) 对的指数评价矩阵秩型如何分类，并如何与定理 6.3 的子群情形区分？",
+      "statement_en": "For G = Z2 × Z2 and Z2 × Z4, how do the ranks of all evaluation submatrices indexed by arbitrary nonempty sample subsets T and character subsets Omega classify, and how are they separated from the subgroup case of Theorem 6.3?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_k_subgrid_rank_census.py",
+      "expected_output": "RESULT: QDF_K_O5_RANK_CENSUS G4_pairs=225 G4_singular=12 G4_full=213 G4_maxrank=4 G8_pairs=65025 G8_singular=4596 G8_full=60429 G8_maxrank=8 G4_digest=ea6895cf088b5a39aa37d99b44171a6676a737f1153dabde6fb5adfff8f10870 G8_digest=4c751e57c4d8b9e08680dcb7d96a071243eeb3e0f2396f44e028271d744c8888",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0511.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0512/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0512",
+      "title": "对稀疏指数和出现重根时，普通 Hankel 可逆性判据失效；如何给出 Jordan 块重根情形下的 Hankel 分解与 Prony 证书？",
+      "statement_en": "When a sparse exponential sum has a repeated node, the ordinary Hankel invertibility criterion fails; what is the Hankel factorization and Prony certificate for Jordan-block repeated roots?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a general repeated-node Hankel factorization and Prony certificate covering Jordan-block repeated roots, checked on exact examples, or an explicit counterexample showing a proposed certificate fails; the bounded n=2..8 census must reproduce det=-1, q=(1,-2), Q=(z-1)^2, and Hankel rank 2.",
+      "acceptance_sha256": "ca8ab2656b7aa76d5997160f7bd3792be1ffcf7362d0e83116dd246554589931",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0512.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0512/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0512",
+      "title": "对稀疏指数和出现重根时，普通 Hankel 可逆性判据失效；如何给出 Jordan 块重根情形下的 Hankel 分解与 Prony 证书？",
+      "statement_en": "When a sparse exponential sum has a repeated node, the ordinary Hankel invertibility criterion fails; what is the Hankel factorization and Prony certificate for Jordan-block repeated roots?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_l_repeated_root_certificate.py",
+      "expected_output": "RESULT: QDF_L_O2_REPEATED_ROOT example_s2_det=-1 example_s2_q=1,-2 example_root=(z-1)^2 s3_to_s8_hankel_rank=2 s3_to_s8_det=0 checks=6 digest=5b6d700a3cd099495bc295590b34946117477b98c9e6a0f87f6a693fc4b9456c",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0512.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0513/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0513",
+      "title": "等距节点 Lebesgue 函数 Λ_n(x) 在 [0,n−1] 上的精确内部最大值如何闭式表达或满足何种递推/不等式？论文的 2n−1 只是上界。",
+      "statement_en": "What is the exact interior maximum of the equispaced Lebesgue function Lambda_n(x) on [0,n-1], or what recurrence/inequality characterizes it? The paper's 2n-1 is only an upper bound.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a closed form, recurrence, or rigorous inequality for max Lambda_n(x) on [0,n-1] for all n, or a proof that no such closed form exists; the bounded n=3..7 certificate must give rational enclosures strictly below 2n-1.",
+      "acceptance_sha256": "f761092220c3b41c75236dda00f14bf99280e74f61d34006f6c2ea19cdc95648",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0513.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0513/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0513",
+      "title": "等距节点 Lebesgue 函数 Λ_n(x) 在 [0,n−1] 上的精确内部最大值如何闭式表达或满足何种递推/不等式？论文的 2n−1 只是上界。",
+      "statement_en": "What is the exact interior maximum of the equispaced Lebesgue function Lambda_n(x) on [0,n-1], or what recurrence/inequality characterizes it? The paper's 2n-1 is only an upper bound.",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_m_lebesgue_interval_bound.py",
+      "expected_output": "RESULT: QDF_M_O2_LEBESGUE_ENCLOSURE n_range=3..7 interior_extrema_counts=n3_2 n4_3 n5_4 n6_5 n7_6 all_upper_below_2n_minus_1=7/7 max_upper_float=4.549520 digest=fe229d8d2794f16199b262d8e2d9c4dca6b76207d66e30c2844a0264e41a22ba",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0513.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0514/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0514",
+      "title": "把节点换成带重数的节点并把取值换成 Hermite 导数评价后，间隙 Toeplitz 矩阵与秩公式如何构造？",
+      "statement_en": "With multiplicity nodes and Hermite derivative evaluations replacing ordinary nodes, how are the confluent gap Toeplitz matrix and its rank formula constructed?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a definition of the confluent gap Toeplitz matrix and a rank formula covering multiplicity nodes and derivative evaluations, checked on finite instances; or a finite multiplicity-node counterexample to a proposed formula.",
+      "acceptance_sha256": "6cb87435ed915d1d9aa35a016337a56b6cf1a88eaf03380512678dc810ed1769",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0514.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0514/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0514",
+      "title": "把节点换成带重数的节点并把取值换成 Hermite 导数评价后，间隙 Toeplitz 矩阵与秩公式如何构造？",
+      "statement_en": "With multiplicity nodes and Hermite derivative evaluations replacing ordinary nodes, how are the confluent gap Toeplitz matrix and its rank formula constructed?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_n_confluent_derivative_rank.py",
+      "expected_output": "RESULT: QDF_N_O3_CONFLUENT_DERIVATIVE omega_pairs=70 full_confluent=15 confluent_beats_distinct=55 confluent_ranks=2:15,3:40,4:15 distinct_ranks=2:70 digest=41d3f4e725e62ea6e70a1e614b07288ecea7f745fb51eb691f41f90666f4035e",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0514.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0515/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0515",
+      "title": "在根单位重数网格上，当各节点重数 k_j 不等时，Q(t) 的零点几何、q_r=0 条件与核基形状如何分类？",
+      "statement_en": "On root-of-unity multiplicity grids with unequal node multiplicities k_j, how are the zero geometry of Q(t), the q_r=0 condition, and the kernel-basis shape classified?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "an exact classification of q_r=0 and the kernel-basis shape for unequal-multiplicity root-of-unity grids, with exact coefficient support checks for n=4 and k_j in {1,2}; or a counterexample to a proposed classification.",
+      "acceptance_sha256": "8b6fc56d8ed21d5df2facee287cc530585be97e3eba98c35172648045b9af2e4",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0515.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0515/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0515",
+      "title": "在根单位重数网格上，当各节点重数 k_j 不等时，Q(t) 的零点几何、q_r=0 条件与核基形状如何分类？",
+      "statement_en": "On root-of-unity multiplicity grids with unequal node multiplicities k_j, how are the zero geometry of Q(t), the q_r=0 condition, and the kernel-basis shape classified?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_o_non_equal_multiplicity_support.py",
+      "expected_output": "RESULT: QDF_O_O3_NON_EQUAL_MULT n=4 unequal_vectors=14 equal_residues=0 min_nonzero_residue_classes=2 max=4 distribution=2:6,3:4,4:4 digest=d9f575d117af8ff4450f2e3d60726ef74d626f11f07a6caf6df3937303270ec1",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0515.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0516/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0516",
+      "title": "固定 n,k,D 并让缺口集 G 遍历所有 D 元子集时，多缺口秩 H 的完整谱、最小正秩及各秩的缺口集计数是什么？",
+      "statement_en": "For fixed n,k,D and gap set G ranging over all D-subsets, what are the complete rank spectrum of the multi-gap matrix H, the minimal positive rank, and the number of gap sets achieving each rank?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "the complete rank spectrum, minimal positive rank, and per-rank counts for fixed n,k,D as G ranges over all D-subsets, with proof or systematic exact classification; exact n=4,m=4,D=2,3 census readings must match 15 and 35 cases.",
+      "acceptance_sha256": "328bd9ccb25cc09e38770aa79de2276abe1ceec47944cbaef255d207024c9319",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0516.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0516/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0516",
+      "title": "固定 n,k,D 并让缺口集 G 遍历所有 D 元子集时，多缺口秩 H 的完整谱、最小正秩及各秩的缺口集计数是什么？",
+      "statement_en": "For fixed n,k,D and gap set G ranging over all D-subsets, what are the complete rank spectrum of the multi-gap matrix H, the minimal positive rank, and the number of gap sets achieving each rank?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_p_gap_rank_spectrum.py",
+      "expected_output": "RESULT: QDF_P_O3_GAP_RANK_SPECTRUM n=4 m=4 D2_total=15_D2_spectrum=2:1,3:10,4:4 D3_total=35_D3_spectrum=2:3,3:24,4:8 examples_verified=3 digest=679ef15992fed0c06ddd58d3f2b7c33dd8a34f6399a269dce4f8d31d693d12a8",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0516.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0517/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0517",
+      "title": "当节点重数不相等时，各 Schur 块的全秩行列式是否仍可写成某个分拆的 Schur 维数乘以节点因子？",
+      "statement_en": "When node multiplicities are unequal, can the full-rank determinant of each Schur block still be written as the Schur dimension of a partition times a node factor?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a proof or refutation of the Schur-dimension-times-node-factor formula for unequal-multiplicity grids, with exact determinants and residue-support checks on registered boundary vectors; or an explicit counterexample.",
+      "acceptance_sha256": "6253badaee7eacd49cb8510b26be2a3808709c04b560610d19471334c30bca3a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0517.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0517/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0517",
+      "title": "当节点重数不相等时，各 Schur 块的全秩行列式是否仍可写成某个分拆的 Schur 维数乘以节点因子？",
+      "statement_en": "When node multiplicities are unequal, can the full-rank determinant of each Schur block still be written as the Schur dimension of a partition times a node factor?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_q_non_equal_multiplicity_boundary.py",
+      "expected_output": "RESULT: QDF_Q_O1_NON_EQUAL_BOUNDARY equal_k2_residue_classes=0 equal_det_nonzero=1 boundary_vectors=4 boundary_min_residue_classes=2 boundary_all_det_nonzero=1 digest=6776cae88a3e52998dc769f6666da80e661d2273dc270e5e8893a9205628f6e1",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0517.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0518/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0518",
+      "title": "对非等权多重度族，下降块的块内秩与 Toeplitz 子矩阵行列式能否写成广义 Schur 函数值？若不能，第一个反例及强迫系数 q_u 是什么？",
+      "statement_en": "For non-equal-weight multiplicity families, can the intra-block rank and Toeplitz minor determinants of descending blocks be written as generalized Schur-function values? If not, what is the first counterexample and forcing coefficient q_u?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "either a generalized Schur-function evaluation formula for each descending block Toeplitz submatrix, or a first explicit counterexample with the nonzero forcing coefficient q_u and exact minors; the n=4 unequal-vector census must show all 14 vectors are non-binomial.",
+      "acceptance_sha256": "ad2d9e960ddb5be4f04767e70b596a76eddbed8c6bd9f246c9f591505287c201",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0518.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0518/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0518",
+      "title": "对非等权多重度族，下降块的块内秩与 Toeplitz 子矩阵行列式能否写成广义 Schur 函数值？若不能，第一个反例及强迫系数 q_u 是什么？",
+      "statement_en": "For non-equal-weight multiplicity families, can the intra-block rank and Toeplitz minor determinants of descending blocks be written as generalized Schur-function values? If not, what is the first counterexample and forcing coefficient q_u?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/qdf_r_non_equal_weight_blocks.py",
+      "expected_output": "RESULT: QDF_R_R1_NON_EQUAL_WEIGHT n=4 unequal_vectors=14 all_non_binomial=14 min_nonzero_terms=4 first_forcing_mult=(1, 1, 1, 2) first_forcing_degree=1 digest=2355486ccc427511f739f45be71a083577ec0674f179c8e51c107f53088bcbfb",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0518.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0519/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0519",
+      "title": "三扇区非正交合并时 G≠I，须解广义特征值 Hx=λGx；如何给出模去根空间上的精确广义 Schur 约化，并证明最小广义特征值仍可由三个主压缩计算？",
+      "statement_en": "For non-orthogonal three-sector merges G != I and Hx = lambda Gx; how can an exact generalized Schur reduction on the quotient by the radical be given, and how is the least generalized eigenvalue recovered from the three principal compressions?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "an exact generalized Schur reduction for Hx=lambda Gx with G positive definite but not identity, proved to recover the least generalized eigenvalue from the three principal compressions; or an explicit positive-definite pencil where a proposed reduction misidentifies that eigenvalue.",
+      "acceptance_sha256": "2798e0dc89a4df95cc3292417a468519bddeb591f2acbc13ecb6fc3f8dee5f8a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0519.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0519/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0519",
+      "title": "三扇区非正交合并时 G≠I，须解广义特征值 Hx=λGx；如何给出模去根空间上的精确广义 Schur 约化，并证明最小广义特征值仍可由三个主压缩计算？",
+      "statement_en": "For non-orthogonal three-sector merges G != I and Hx = lambda Gx; how can an exact generalized Schur reduction on the quotient by the radical be given, and how is the least generalized eigenvalue recovered from the three principal compressions?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/ladder_t_generalized_pencil_reduction.py",
+      "expected_output": "RESULT: LADDER_T_T1_GENERALIZED_PENCIL pencils=2187 naive_diagonal_fails=1736 example_gram=0 example_v=-1,0,-1 example_naive=-1/2 example_rayleigh=-1 digest=4fdd9e7277d9fa0a1bf30e8a51c6407867e55de3a07b4a3268373306de2b460e",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0519.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0520/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0520",
+      "title": "当两通道相等 μ=b 时，Schur 分母奇异，二次展开无极限；四块 Feshbach 消元的首项系数是什么？",
+      "statement_en": "When the two channels coincide at mu=b, the Schur denominator is singular and the quadratic expansion has no limit; what is the leading coefficient from four-block Feshbach elimination?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "the leading epsilon-order and coefficient at the simultaneous singular endpoints mu=b, derived for general blocks or explicitly refuted by an exact block counterexample; the simple 2x2 block calibration must give det=(x^2-eps^2)^2 with leading eps-order 4 at x=0.",
+      "acceptance_sha256": "92443c469aa1b76a0ec7f6a37f0b3781fca232b0796f49c76d5c2db20278ca45",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0520.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0520/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0520",
+      "title": "当两通道相等 μ=b 时，Schur 分母奇异，二次展开无极限；四块 Feshbach 消元的首项系数是什么？",
+      "statement_en": "When the two channels coincide at mu=b, the Schur denominator is singular and the quadratic expansion has no limit; what is the leading coefficient from four-block Feshbach elimination?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/ladder_u_degenerate_block_expansion.py",
+      "expected_output": "RESULT: LADDER_U_U1_DEGENERATE_BLOCK det_identity_terms=3 x0_leading_eps_order=4 x0_coefficient=1 evaluation_checks=6",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0520.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0521/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0521",
+      "title": "给定 E⊆F_q^n，何时存在以 E 为零集的多线性多项式？一般 (n,q) 的可表示集判定与分类是什么？",
+      "statement_en": "Given E subset of F_q^n, when does a multilinear polynomial with zero set E exist? What is the general (n,q) decision procedure and classification of representable sets?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a polynomial-time or explicit decision algorithm/classification for whether E subset of F_q^n is the zero set of a nonzero multilinear polynomial, with an independent (n,q)=(3,3) census reproducing 6561 functions and 3280 distinct zero sets.",
+      "acceptance_sha256": "bd8701d90fc0a1c17b5f4c9b322cd4e8584e80118053d07fecb7272e8f941d07",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0521.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0521/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0521",
+      "title": "给定 E⊆F_q^n，何时存在以 E 为零集的多线性多项式？一般 (n,q) 的可表示集判定与分类是什么？",
+      "statement_en": "Given E subset of F_q^n, when does a multilinear polynomial with zero set E exist? What is the general (n,q) decision procedure and classification of representable sets?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/ladder_v_zero_set_census.py",
+      "expected_output": "RESULT: LADDER_V_V3_ZERO_SET_CENSUS n=3 q=3 functions=6561 distinct_zero_sets=3280 size_distribution=0:1,4:54,6:270,7:972,9:633,10:864,12:108,13:270,15:81,19:27 digest=a8170e27d8055e6f2d8c600a402bf8bd38d0fa2e1fd43e994f412ef887f7f9ed",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0521.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0522/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0522",
+      "title": "把域系数换成一般交换环 R 后，Künneth 公式出现 Tor_1^R 项；Tor 项如何进入 E2 页并与 d2 相互作用？",
+      "statement_en": "After replacing field coefficients by a general commutative ring R, the Kunneth formula gains a Tor_1^R term; how does it enter the E2 page and interact with d2?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "a general-ring chain-complex construction with explicit Tor_1^R computation and d2 interaction on E2; or a finite R-coefficient complex where the field Kunneth formula fails, with exact homology.",
+      "acceptance_sha256": "05bcd256d5af43bdf1b07a4c1c31f45660b40e437e9e16b9bdd89997df12aa0a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0522.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0522/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0522",
+      "title": "把域系数换成一般交换环 R 后，Künneth 公式出现 Tor_1^R 项；Tor 项如何进入 E2 页并与 d2 相互作用？",
+      "statement_en": "After replacing field coefficients by a general commutative ring R, the Kunneth formula gains a Tor_1^R term; how does it enter the E2 page and interact with d2?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/ladder_w_tor_chain_complex.py",
+      "expected_output": "RESULT: LADDER_W_W1_TOR_COMPLEX ring=Z/4 H_sizes=2,1,2 F2_H_dims=1,1,1 Tor1_Z2_order=2 d2_compose_zero=1",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0522.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0523/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0523",
+      "title": "对非正则 r-一致超图，分数匹配/顶点覆盖最优值除夹逼 n/r 与 m/d_min 外的一般闭式或紧致子类是什么？",
+      "statement_en": "For non-regular r-uniform hypergraphs, what is the general closed form or tight subclass for the fractional matching/vertex-cover optimum beyond the n/r and m/d_min sandwich?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof or explicit finite witness + reproducible check (or a no-go proof) for the registered statement",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "an exact closed form or full tight-subclass criterion for the fractional vertex-cover/matching optimum of non-regular r-uniform hypergraphs, with exact rational LP certificates; or a counterexample showing the sandwich is not tight outside the stated subclass.",
+      "acceptance_sha256": "3194bc59a4a0dc41fbfc14dbbb4154734d74df5ebd99d89ede7b3591f71bbbb1",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0523.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0523/T1-recompute",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0523",
+      "title": "对非正则 r-一致超图，分数匹配/顶点覆盖最优值除夹逼 n/r 与 m/d_min 外的一般闭式或紧致子类是什么？",
+      "statement_en": "For non-regular r-uniform hypergraphs, what is the general closed form or tight subclass for the fractional matching/vertex-cover optimum beyond the n/r and m/d_min sandwich?",
+      "class": "S",
+      "t_seconds": null,
+      "command": "python3 checker/ladder_x_nonregular_hypergraph_lp.py",
+      "expected_output": "RESULT: LADDER_X_X5_NONREGULAR_LP n=5 r=3 hypergraphs=305 strict_inside_sandwich=220 lower_hit=10 upper_hit=85 m3_nonregular=100 m4_nonregular=205 first_opt=3 digest=1a4f0f2d43d10f1de9094dca8b61ca3154b602fdf5a9a4b4f0ad564803523dd4",
+      "expected_sha256": null,
+      "state": "ADMISSIBLE",
+      "missing": null,
+      "read": "rows/ROW-2026-0523.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 481
+  "count": 507
 }
