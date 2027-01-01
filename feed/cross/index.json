@@ -1,12 +1,12 @@
 {
   "schema": "ledger-feed/v2",
-  "generated_at": "2026-12-31T12:41:37.742855+00:00",
+  "generated_at": "2027-01-01T13:09:12.371387+00:00",
   "registers": {
     "math": {
-      "cards": 507,
+      "cards": 535,
       "states": {
         "ADMISSIBLE": 29,
-        "ARTIFACT_OPEN": 189,
+        "ARTIFACT_OPEN": 217,
         "JUDGEMENT": 3,
         "MATERIAL_DEBT": 187,
         "BACKEND_LIMITED": 0,
@@ -18,14 +18,14 @@
     "physics": {
       "cards": 176,
       "states": {
-        "ADMISSIBLE": 18,
+        "ADMISSIBLE": 16,
         "ARTIFACT_OPEN": 0,
         "JUDGEMENT": 0,
         "MATERIAL_DEBT": 19,
         "BACKEND_LIMITED": 0,
         "AWAITING_DATA": 0,
         "NOT_A_TASK": 125,
-        "CLOSED": 14
+        "CLOSED": 16
       }
     },
     "falsification": {
@@ -42,7 +42,7 @@
       }
     }
   },
-  "total_cards": 718,
+  "total_cards": 746,
   "definition": {
     "on_the_table": "a row has a card naming what would settle it",
     "runnable": "ADMISSIBLE and the command passes on a clean clone",

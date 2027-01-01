@@ -16675,7 +16675,931 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0524/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0524",
+      "title": "Semantic Grounding 0B 的 Theorem 4.2 声称最小模数度谱恰好是 {d : d ≤ 0′}，但其证明在“从极限近似读出稳定点”处缺少闭合论证。本文（SG 15）证明谱包含一切 c.e. 度、对并封闭且包含 A′ 自身，但尚未证明任意 Δ⁰₂ 度 d ",
+      "statement_en": "SG 0B Theorem 4.2 claims the minimum-modulus degree spectrum is exactly {d : d ≤ 0′}, but its proof lacks a closed argument at reading the stabilization point off the limit approximation of f. SG 15 proves the spectrum contains all c.e. degrees, is closed under join and contains A′ itself, but has not proved that an arbitrary Δ⁰₂ degree d < A′ is realized by some minimum modulus. Is there an explicit algorithm that, from every A′-computable f, constructs a uniformly A-decidable family with m ≡_T f, or is there a degree-theoretic realizable-vs-unrealizable counterexample?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof constructing a uniformly A-decidable family with the prescribed minimum-modulus degree for every A′-computable f, or a degree-theoretic counterexample separating realizable from unrealizable Δ⁰₂ degrees below A′; a full characterization of the spectrum matching the paper’s claimed or corrected endpoint.",
+      "acceptance_sha256": "a7933a65331d6d7c12d1d1bf47460703aafe2b70056ced36f72fe7820a6f796b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0524.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0525/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0525",
+      "title": "SG 15 Corollary 4.4 已能从同一极限实现从 0 到任意 A-c.e. 度的跳跃；但当 d1、d2 都非零时，是否存在同一极限的两种编码，使最小模数度分别为 d1、d2，本文未证明。",
+      "statement_en": "SG 15 Corollary 4.4 realizes, from the same limit, the jump from 0 to any A-c.e. degree; whether, when d1 and d2 are both nonzero, there exist two encodings of the same limit whose minimum-modulus degrees are d1 and d2 respectively is not proved here.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof constructing, for arbitrary nonzero degrees d1, d2, two encodings of one limit with the two minimum-modulus degrees, or a concrete degree-pair counterexample showing the pair cannot share a limit.",
+      "acceptance_sha256": "5fd89aeb931860386513b0b642475601447236a290060c47465c4054c28b70d2",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0525.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0526/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0526",
+      "title": "族指标集“最小模数可计算”的算术复杂度，SG 15 只给出 Σ⁰₃ 上界的直觉，没有完成精确归约证明。需要写出相应的完备性归约并逐项核对量词顺序。",
+      "statement_en": "For the index set “the minimum modulus is computable”, SG 15 gives only the intuition of the upper bound Σ⁰₃, without a completed exact reduction proof. A Σ⁰₃-completeness reduction must be written out and its quantifier order checked item by item.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A complete arithmetical-complexity classification of the family-index set “the minimum modulus is computable”: matching upper bound and hardness reduction with every quantifier block verified.",
+      "acceptance_sha256": "415737f5294c8053090c8f53b8e215774d1f35669b92c26ac239225ee7a0f0ac",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0526.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0527/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0527",
+      "title": "SG 15 只证明“非单调性允许最后一次偏离”足以产生 A′-度模数，并未刻画哪些非单调族的最小模数必可计算、哪些必不可计算。需要定义偏离次数层级或对角化，给出不可计算性的第一个充要条件。",
+      "statement_en": "SG 15 proves only that “non-monotonicity allows a last deviation” suffices to produce an A′-degree modulus; it does not characterize which non-monotone families must be computable and which must be incomputable. Define a hierarchy of deviation counts or diagonalize to give the first necessary-and-sufficient condition for incomputability.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A necessary-and-sufficient criterion on non-monotone truncation families for the minimum modulus to be computable (or incomputable), with a proof covering both directions and exact examples at the boundary.",
+      "acceptance_sha256": "6f9bff78ecaaf39b003982be4dff62574dca60f8f5b0cd808e17be8d6abc8077",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0527.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0528/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0528",
+      "title": "SG 16 的 Theorems 3.1–3.5 限于公共变量 U 上的嵌套阈值 a_i 与给定 U 后条件独立的私有变量 V_i。对一般联合分布，共享事件 A_i 不必嵌套（此时 P(∩A_i) 仅被 min a_i 界住而不相等），私有事件在条件化后也可能仍相关。需要给出非嵌",
+      "statement_en": "Theorems 3.1–3.5 of SG 16 are restricted to nested thresholds a_i on a common variable U and private variables V_i conditionally independent given U. In a general joint distribution the shared events A_i need not be nested (then P(∩A_i) is bounded by min a_i but not equal to it), and private events may remain correlated after conditioning. Give an N=2 non-nested-sharing example where the integral formula of Theorem 3.1 differs from the true overlap probability, and write the corresponding truncated upper bound via inclusion–exclusion or a copula.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A general joint-distribution formulation for non-nested shared events and conditionally dependent private events, including a concrete N=2 witness where the nested formula differs from the true overlap probability, and a proved corresponding truncated upper bound.",
+      "acceptance_sha256": "c0752990ccbb9ab8be1221193b332c1bf99d1d472c28658dc8119e54c354684e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0528.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0529/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0529",
+      "title": "当只知道边际 p_i 与共享比例 ρ_i、不假设嵌套或条件独立时，重叠概率的精确范围由 Fréchet 界与一个线性规划给出；SG 16 未写出该一般范围。需要构造达到一般上下界的两个联合分布，并把典范模型嵌入一般联合分布多胞形、解线性规划对偶、核对端点。",
+      "statement_en": "When only the marginals p_i and sharing ratios ρ_i are known, without assuming nesting or conditional independence, the exact range of the overlap probability is given by Fréchet bounds and a linear program; SG 16 does not write out that general range. Construct two joint distributions attaining the general upper and lower bounds, embed the canonical model in the general joint-distribution polytope, solve the LP dual and check the endpoints.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An exact characterization of the achievable overlap-probability interval from (p_i, ρ_i) alone: explicit Fréchet/LP bounds with matching primal joint distributions at both endpoints and a verified dual certificate.",
+      "acceptance_sha256": "0b20c42b50dad34235443e416936d2f1526a637d408197c2151b7e8ce381e859",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0529.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0530/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0530",
+      "title": "SG 16 的权重 w 与证明 π 无关，内核数 N 为有限正整数。若权重随 π 变化，或 N 趋于无穷，交错级数的极限与截断界需另行处理。需要给出两个权重随 π 变化而加权值不可比较的证明，或 F_N(ρ,p) 当 N→∞ 不收敛到端点 min p 的例子；或先固定动态权重协议",
+      "statement_en": "The weights w of SG 16 are independent of the proof π and the kernel count N is a finite positive integer. If weights vary with π or N tends to infinity, the limits of the alternating series and truncation must be treated separately. Give two proofs with π-varying weights whose weighted values are incomparable, or an example where F_N(ρ,p) does not converge to the endpoint min p as N→∞; alternatively fix a dynamic-weight protocol and prove monotone convergence of F_N and the limiting truncation bound.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "For a fixed dynamic-weight protocol: a proof of monotone convergence of F_N and the limiting version of the truncation bound; or explicit counterexamples showing incomparability/non-convergence under dynamic weights or N→∞.",
+      "acceptance_sha256": "fd2ef3d9678456b2e904e6d67068114838be0246538330cac7a8cae1e96472ee",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0530.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0531/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0531",
+      "title": "SG 17 在对角族上只使用“对齐蕴含同真值”的必要条件，在锚族上只使用“输出恰为 a(n)”的窄成功准则；一般文本上的 A(σ,φ,κ) 是否可判定、若不可判定属于哪个复杂度层级，本文没有回答。需要给出具体的规范文本片段使 A 既非递归可枚举也非余递归可枚举，或证明它对某个具体",
+      "statement_en": "SG 17 uses only the necessary condition that alignment implies equal truth value on the diagonal family, and only the narrow success criterion “outputs exactly a(n)” on the anchor family; whether A(σ,φ,κ) on general texts is decidable, and if not at which complexity level it lies, is not answered. Give a concrete canonical text fragment on which A is neither recursively enumerable nor co-recursively enumerable, or prove it complete for a concrete level; first fix the formal definition of A and the context encoding.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A formal definition of A(σ,φ,κ) on general texts plus a proof of its exact recursion-theoretic complexity (decidability or a named complete level), with matching upper and lower reductions.",
+      "acceptance_sha256": "d5c02ea505b39785132e7df02fe9a2d91866cf06d6a8bdb85cca472d65af0cf9",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0531.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0532/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0532",
+      "title": "SG 17 的 Theorems 6.1–6.3 只在锚族 X0 上证明完备性；若把成功准则换成一般文本上的 A，或要求提议者对全部规范文本都成功，指标集的复杂度可能高于 Π⁰₂/Σ⁰₂。需要从更高层集合构造到“全文本都对齐”指标集的归约，或先确定 A 的复杂度上界并用带 A-判",
+      "statement_en": "Theorems 6.1–6.3 of SG 17 prove completeness only on the anchor family X0; if the success criterion is replaced by A on general texts, or the proposer is required to succeed on all canonical texts, the complexity of the index set may be higher than Π⁰₂/Σ⁰₂. Construct a reduction from a higher-level set to the index set of “full alignment on all texts”, or first determine the complexity upper bound of A and replace the relation R(e,n,s) of Chapter 6 by one carrying the A-deciding predicate.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of the upper and lower complexity bounds for the full-text-space alignment index set (including the all-canonical-texts quantifier version), with a valid reduction from a named complete set.",
+      "acceptance_sha256": "d5ee65c2d17c99c53a7d007fd38e325f0b3cc7f08e87e0204213bf6a23d2b49c",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0532.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0533/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0533",
+      "title": "SG 17 Theorem 5.2 表明任何提议者都可提纯为只输出对齐陈述或发散，但未给出随机输入下发散概率、拒绝概率与错误输出概率在提纯前后的定量关系。需要给出具体分布 μ 与提议者 P，计算提纯前后 μ 下失败率之差并证明不存在一致界；或固定输入分布与成功准则，把第五章的集合",
+      "statement_en": "Theorem 5.2 of SG 17 shows every proposer can be purified into one that outputs only aligned statements or diverges, but gives no quantitative relation for how divergence, rejection and erroneous-output probabilities on random inputs change after purification. Give a concrete distribution μ and proposer P, compute the failure-rate difference under μ before and after purification and prove no uniform bound exists; or fix the input distribution and success criterion and lift the set identities of Chapter 5 to measure identities.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Either a quantitative measure-theoretic relation between pre- and post-purification error/rejection/divergence probabilities under a fixed input distribution, or an explicit (μ,P) pair proving no uniform bound exists.",
+      "acceptance_sha256": "4c6a7e0cfe03f146ba6db0864d4c290942be3f40494a1bab8bf36f3ca4a8a3c3",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0533.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0534/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0534",
+      "title": "SG 17 §8.3 只用弱对齐判断：若弱对齐仍把相反真值判为不对齐，四行表原样成立；若弱对齐允许相反真值，对角构造第三、四行的论证失效，需要另一模型。需要给出一个不要求同真值的弱对齐关系 B 并构造在某对角族上 B-成功的部分递归提议者，或重新形式化 B 与上下文并证明新的四行",
+      "statement_en": "Section 8.3 of SG 17 notes: if weak alignment still judges opposite truth values as non-aligned, the four-row table holds verbatim; if weak alignment allows opposite truth values, the third and fourth row arguments of the diagonal construction fail and another model is needed. Give a weak alignment relation B that does not require equal truth values, and construct a partial recursive proposer that B-succeeds on some diagonal family; or formalise B and its context and redo the sufficient condition for the four-row table.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A formally defined noncontradiction alignment relation B allowing opposite truth values, together with either a proof that the diagonal failure theorem still holds, or a partial recursive proposer that B-succeeds on a diagonal family.",
+      "acceptance_sha256": "c4e95755fce8c2df9e6163b89565fa4b3805459530a3439119bfe6126a165e7e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0534.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0535/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0535",
+      "title": "SG 18 假设每个写者如实记录本地链与跨写者依赖边、合并算法信任 R 中的边。若写者可伪造依赖、删除已读边、向不同审计者展示不同本地链，无环性判据只能检查展示的依赖图，不能保证该图等于真实历史，冲突自由可能在局部成立而全局失败。需要引入签名因果收据、可验证版本向量或可信时间戳，",
+      "statement_en": "SG 18 assumes every writer truthfully records its local chain and cross-writer dependency edges, and the merge algorithm trusts edges in R. If a writer can forge dependencies, delete edges it has read, or show different local chains to different auditors, the acyclicity criterion can still check the displayed dependency graph but cannot guarantee the displayed graph equals the true history, and conflict freedom may hold locally while failing globally. Introduce signed causal receipts, verifiable version vectors or trusted timestamps, bring writer misconduct into the adversarial model, and prove merge safety and conflict-detection lower bounds.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A Byzantine-writer model with authenticated dependency evidence (signed receipts, verifiable version vectors or trusted timestamps), plus proofs of merge safety and conflict-detection lower bounds under that model.",
+      "acceptance_sha256": "eae564dcbfb378be68f8c7391dad3a32f9c5be079da2d9f659828053ce8efe26",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0535.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0536/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0536",
+      "title": "SG 18 的 Theorems 4.1 与 4.2 假设每写者每轮配额 q_i 固定、不能跨写者临时再分配。若总配额 q 可在多轮间动态分配，系统退化为对全部 N 行的统一调度；但若目标是逐写者有界最坏延迟，动态模型可能优于固定配额：n=(100,10,10)、q=20 时全局",
+      "statement_en": "Theorems 4.1 and 4.2 of SG 18 assume each writer’s quota q_i is fixed per round and cannot be temporarily reallocated across writers. If the total quota q is dynamically allocated across rounds, the system degenerates to unified scheduling over all N rows; if the goal is bounded worst-case delay separately for each writer, the dynamic model may beat the fixed quota: for n=(100,10,10), q=20, global dynamic gives 6 while the fixed quota gives 7. The optimal dynamic allocation and the delay-fairness trade-off have not yet been written as a closed form.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A closed-form or exact characterization of the Pareto frontier of minimum total quota versus per-writer worst-case delay for dynamic quota allocation (periodic scheduling with time-window constraints), including the n=(100,10,10), q=20 separation.",
+      "acceptance_sha256": "995964093934fad0388d8340ce0ea75610b10d9297fd61b8edcc1324b73f0ab3",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0536.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0537/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0537",
+      "title": "SG 18 Theorem 5.1 刻画联盟总收益并假设成员按既定份额行动，未分析成员退出、单方面偏离、再谈判与转移支付。若允许转移支付，只要总收益为正就可重新分配使无人受损、联盟仍可维持；若不允许，逐成员不等式 αp_i ≥ r_i[(1−α)R−C_S] 可能比总条件更强，一",
+      "statement_en": "Theorem 5.1 of SG 18 characterizes total coalition profitability and assumes coalition members act according to the prescribed shares; it does not analyse member exit, unilateral deviation, renegotiation and transfer payments. If transfers are allowed, whenever total payoff is positive it can be redistributed so nobody loses and the coalition can still hold; if transfers are not allowed, the per-member inequality αp_i ≥ r_i[(1−α)R−C_S] may be stronger than the total condition, some members exit and coalition size k shrinks endogenously. Build a noncooperative game of coalition formation or the core of a cooperative game, prove the maximum size of a stable coalition under given fines and shares, and endogenize the audit probability.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A coalition-formation game (noncooperative or core-theoretic) with transfer payments, proving the maximum stable coalition size under given fines/shares and an endogenous audit probability, with matching tight examples.",
+      "acceptance_sha256": "e7be271eff688d7e9de7ffc94a9309768b79bbc3b334d6eedd42606e1cc5374b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0537.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0538/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0538",
+      "title": "SG 18 Theorem 3.6 的精确位置界只适用于无跨写者依赖的链族。有跨写者依赖时，轮转必须跳过被阻塞的写者；无环图保证最终终止，但某写者的第 k 个事件可能被另一写者的长链阻塞，位置上界由最长依赖路径与写者链长的组合决定，而非简单的 m(k−1)+i。本文只证明无依赖界",
+      "statement_en": "The exact position bound of SG 18 Theorem 3.6 applies only to chain families without cross-writer dependencies. With cross-writer dependencies, round robin must skip blocked writers; the acyclic graph guarantees eventual termination, but one writer’s k-th event may be blocked by another writer’s long chain, and the position upper bound is determined by the longest dependency path combined with writer chain lengths, not the simple m(k−1)+i. Only the dependency-free bound is proved; the general position bound and optimal merge schedule for graphs with dependencies are not closed.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A round-robin rule over the available event set for acyclic cross-writer dependency graphs, a proved completion-position upper bound (critical-path length plus chain sparsity terms), and tight examples; or an optimal merge schedule with matching lower bound.",
+      "acceptance_sha256": "901077f93d882c9702293a0ca26e87699be0b6cdde422838aecb336830dd7738",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0538.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0539/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0539",
+      "title": "把 ζ 函数实际零点构形（高度截断后的实部与虚部记录）连续或可测地编码为有限字母表上的符号记录，并证明安全性与尾段违背前件模式在编码下保持，尚未建立。SG 19 的 Theorems 2.1–5.3 只对该编码成立，不直接对 ζ 函数成立。",
+      "statement_en": "Coding the actual zero configuration of the zeta function (records of real and imaginary parts after height truncation) continuously or measurably into symbolic records over a finite alphabet, and proving that safety and tail-violation antecedent patterns are preserved under the coding, has not been established. Theorems 2.1–5.3 of SG 19 hold only for this coding and do not hold directly for the zeta function.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit finite-alphabet continuous or measurable coding of the height-truncated zeta zero configuration that preserves low-segment records, maps safety to a clopen condition and tail violation to an open pattern, with proof.",
+      "acceptance_sha256": "f91dd2a1dccbbc750de02c8766e5a0992bd287ffd7ad7e223d0efa4a1b7a3e4e",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0539.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0540/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0540",
+      "title": "第八篇的桥接条件 (B1)、(B2)——实际零点构形属于抽象空间，且植入的违背可在容许构形的开集中实现——仍各自独立未解。SG 19 的测度与拓扑定理不蕴含此桥接，也不依赖它成立；它们回答的是符号律空间本身的结构。",
+      "statement_en": "The bridging conditions (B1), (B2) of the eighth paper — that the actual zero configuration belongs to the abstract space, and that implanted violations can be realised in an open set of admissible configurations — remain independently unresolved. The measure and topological theorems of SG 19 do not imply this bridge and do not depend on it; they answer the structure of the symbolic law space itself.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that both bridging conditions (B1) and (B2) hold for the zeta zero configuration (or a precise proof that the transfer fails), including the map from actual zeros into the abstract admissible space and the open-set realisation of implanted violations.",
+      "acceptance_sha256": "0c3d204fd34602f6316a71336a240c62925405a36803ce8b85c85c46223a660c",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0540.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0541/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0541",
+      "title": "SG 19 的测度定理对任意给定乘积测度或有限 Markov 测度成立；目前没有公认的 ζ 零点构形上的“自然”概率测度使其坐标独立或有限 Markov。Theorems 4.1–4.4 不声称关于零点统计分布的任何结论。问题是否有这样的自然测度，并使测度结论可转移到 ζ 零点统",
+      "statement_en": "The measure theorems of SG 19 hold for any given product measure or finite Markov measure. There is no agreed “natural” probability measure on the zeta-zero configuration making its coordinates independent or finite Markov; Theorems 4.1–4.4 do not claim any conclusion about the statistical distribution of the zeros. Does such a natural measure exist and transfer the measure conclusions to zeta-zero statistics?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A construction of a canonical probability measure on the zeta-zero configuration compatible with its coordinates and either product or finite-Markov structure, with transfer of the SG 19 measure theorems; or a proof that no such natural measure exists.",
+      "acceptance_sha256": "f600d2a24675e4c61d6c7c812d037ca5673b038affac0ec1c5452e5593d412de",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0541.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0542/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0542",
+      "title": "SG 19 Theorems 5.1–5.3 假设树可递归编码且模式族递归可枚举。判定解析零点位置涉及区间算术、零点计数与显式公式；能否归约为递归树与递归可枚举模式族尚未证明。若不能，Σ⁰₂-完备性只提供上界模型，不构成解析问题的不可判定结论。",
+      "statement_en": "Theorems 5.1–5.3 of SG 19 assume the tree is recursively codable and the pattern family recursively enumerable. Deciding analytic zero positions involves interval arithmetic, zero counting and explicit formulas; whether it can be reduced to a recursive tree and a recursively enumerable pattern family is unproved. If it cannot, the Σ⁰₂-completeness provides only an upper-bound model and does not constitute an undecidability conclusion for the analytic problem.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof that the zeta-zero decision/pattern structure is recursively codable and recursively enumerable (or a proof that it is not), with exact complexity consequences for Σ⁰₂-completeness.",
+      "acceptance_sha256": "db1129a08794150e03c642d709093d457416416c857d7fcb1de0d65078e42f3a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0542.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0543/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0543",
+      "title": "用有限型子移位或有限 Markov 链逼近解析律空间，并证明内点、测度与复杂度性质在逼近下稳定，目前没有定量估计；第八篇 §6.3 所需的三道缺口（零点排除的一致化、短区间余项控制、统计向个体对象的转移）仍未填补，SG 19 的符号模型不填这些缺口。",
+      "statement_en": "Approximating the analytic law space by finite-type subshifts or finite Markov chains, and proving that the interior, measure and complexity properties are stable under approximation, has no quantitative estimate yet; the three gaps required by Section 6.3 of the eighth paper — uniformization of zero exclusion, short-interval remainder control, and transfer of statistics to individual objects — still remain, and the symbolic models of SG 19 do not fill them.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A quantitative finite-type/finite-Markov approximation theorem for the analytic law space with stability of interior, measure and complexity properties under approximation, including explicit bounds for the three named gaps.",
+      "acceptance_sha256": "ca324a229d4d89ba1aaf324ffcc0dd179bbcc0552884d667c9ddf56b1f1076c7",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0543.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0544/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0544",
+      "title": "对每个有限偏序 P，是否都有 e(P) ≥ 2^{δ(P)} w(P)!，其中 e(P) 为线性扩张数、w(P) 为宽度、r(P) 为严格序矩阵在 F₂ 上的秩、d(P)=n−r(P)、δ(P)=d(P)−w(P)？GB L 已在广义冠族、反链序和族、rank-one 族及其 ⊔",
+      "statement_en": "For every finite poset P, does e(P) ≥ 2^{δ(P)} w(P)! hold, where e(P) is the number of linear extensions, w(P) the width, r(P) the F₂-rank of the strict order matrix, d(P)=n−r(P) and δ(P)=d(P)−w(P)? GB L proves it on the generalized crown, antichain ordinal-sum and rank-one families and their ⊔/⊕ closures, with zero counterexamples among the 130,023 labelled posets on n≤6 and 374 family instances; the general case lacks a tool controlling a maximum antichain and the kernel space simultaneously, and the smallest possible counterexample is at n≥7.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Either a proof of e(P) ≥ 2^{δ(P)} w(P)! for all finite posets P (for example by decomposing the kernel space into interlevel blocks compatible with a maximum antichain), or an explicit finite poset P with n≥7, e(P), w(P), r(P), d(P), δ(P) computed exactly, and e(P) < 2^{δ(P)} w(P)!; the counterexample refutes the conjecture.",
+      "acceptance_sha256": "767381de27c54d52fc6d35fef829a4ab09a4c5798414df9335372a406c4c6c17",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0544.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0545/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0545",
+      "title": "把广义冠族的参数轴推广到任意 F₂ 对角缺失模式：对每个指标子集 S，删除 (u_i,v_i)（i∈S），考察 e 与 δ 是否只依赖 |S|。若是，Theorems 4.1/4.2 的线性 r-依赖可推广为集合依赖；若否，第一个反例给出新的边界对象。",
+      "statement_en": "Extend the parameter axis of the generalized crown to arbitrary F₂ diagonal-missing patterns: for each index subset S delete (u_i,v_i) for i∈S, and examine whether e and δ depend only on |S|. If yes, the linear r-dependence of Theorems 4.1 and 4.2 extends to set dependence; if no, the first counterexample gives a new boundary object.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Either a proof that for every index subset S, e and δ of the diagonal-deleted generalized crown depend only on |S| (with closed forms), or an explicit pair S,T with |S|=|T| but different e or δ, verified by exact enumeration.",
+      "acceptance_sha256": "390199a9f9f59cd0159c99e9bab4d99b79677d922bb766ee9c22f425c945c7fe",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0545.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0546/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0546",
+      "title": "二元奇偶平台来自 q−2=0 的奇偶不可解性。q=3,4 的小维读数严格递减，但 GB M 只证明 Equations (6.3)、(6.6)，未证明对一般 q≥3 且 d≤min(n,2t) 时 I_{q,d} 严格递减。若成立可沿 Theorem 4.3 得到 q 元分层界；",
+      "statement_en": "The binary parity plateau comes from the parity insolubility caused by q−2=0. Small-dimension readings for q=3,4 decrease strictly, but GB M proves only Equations (6.3) and (6.6) and does not prove that I_{q,d} is strictly decreasing for d≤min(n,2t) for general q≥3. If true, q-ary stratified bounds follow along Theorem 4.3; if false, the plateau conditions must be located.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of strict decrease of I_{q,d} for all q≥3 and d≤min(n,2t), or an explicit counterexample (q,n,t,d) with equal consecutive overlap values, with exact computation.",
+      "acceptance_sha256": "f74aa3fad09f08f278483bbebd714b0abad8d54739973aec0867ccadf8f3be14",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0546.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0547/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0547",
+      "title": "GB M Theorem 3.1 给出不依赖几何的纯重数下界；把 m3 或更高矩与三球公共交叠及码字距离结构联系起来的几何下界尚未建立。Theorem 4.3 只对 m2=W 给出距离分解；j≥3 的公共交叠不仅依赖两两距离，还需要新的多体不变量。",
+      "statement_en": "Theorem 3.1 of GB M gives a pure multiplicity lower bound independent of geometry; a geometric lower bound linking m3 or higher moments to the common overlap of three balls and the codeword distance structure has not been established. Theorem 4.3 gives a distance decomposition only for m2=W; for j≥3 the common overlap depends not only on pairwise distances but needs new many-body invariants.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proved geometric lower bound on m_j (j≥3) in terms of codeword distances and k-wise ball-overlap invariants, with tight examples; or a construction showing no such bound follows from the stated invariants.",
+      "acceptance_sha256": "104fa647e8f8759a3be2e4f92444566027980032625a784080a9d3e3964e4cfd",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0547.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0548/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0548",
+      "title": "对一般 n 与 M，刻画 g(n,1,M)=0 的充要条件。已知零间隙族包括 n=3 的全部 M=2,…,8（附录 G）、n=4 的 M∈{4,8,12,14,15,16}、所有存在 uniform r-fold cover 的参数（Theorem 8.3(i)）以及 t=n−1",
+      "statement_en": "For general n and M, characterise the necessary and sufficient condition for g(n,1,M)=0. Known zero-gap families include all M=2,…,8 for n=3 (complete table in Appendix G); M∈{4,8,12,14,15,16} for n=4; every parameter admitting a uniform r-fold cover (Theorem 8.3(i)); and all M≥2 for t=n−1 (Theorem 8.3(iii)). Perfect codes are only one source; the zero-gap points M=8,12,14 for n=4 are not perfect codes, so the classification must accommodate non-uniform two-value balanced structures.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A necessary-and-sufficient characterisation of feasible triples with g(n,1,M)=0 for general n,M, encompassing the listed non-perfect zero-gap points; or an explicit feasible triple where the proposed criterion fails.",
+      "acceptance_sha256": "a42e423e70a679e3b307e464be3b96ed3e55fa5d74954e4f695ee1e87921a147",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0548.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0549/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0549",
+      "title": "在所有已计算的 n≤5 三元组中最大 g 为 2；据此问是否存在绝对常数 C 使所有可行 (n,t,M) 都有 g(n,t,M)≤C？若 C=2 成立，称有限间隙假设；其可证伪判据是一个可行三元组使 g≥3。GB M 既未证明 C=2，也未找到 g=3 的例子。",
+      "statement_en": "Among all computed triples with n≤5, the largest g is 2; on this basis ask whether there is an absolute constant C such that all feasible (n,t,M) satisfy g(n,t,M)≤C. If C=2 holds, call it the finite-gap hypothesis; its refutable criterion is a feasible triple with g≥3. GB M has neither proved C=2 nor found an example with g=3.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "A proof of an absolute upper bound g(n,t,M)≤C for all feasible triples, or an explicit feasible triple (n,t,M) with g≥3 verified by exact enumeration and an explicit covering code attaining it.",
+      "acceptance_sha256": "056e7f1a324a846b5968c89231c4034ccd0dcd1c127b7bfa440d0d6eae8b235b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0549.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0550/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0550",
+      "title": "若 Problem 8.2 的有限上界不成立，则 g 必沿某参数序列趋于无穷；此时需构造显式覆盖码参数族使 g→∞ 并给出下界证明。可证伪判据有两面：g→∞ 的族否定有限间隙假设，而绝对上界的证明否定无界分支。",
+      "statement_en": "If the finite upper bound of Problem 8.2 fails, then g must tend to infinity along some parameter sequence; in that case construct an explicit covering-code parameter family with g→∞ and give a lower-bound proof. The refutable criterion has two sides: a family with g→∞ negates the finite-gap hypothesis, and a proof of an absolute upper bound negates the unbounded branch.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An explicit infinite parameter family of feasible covering-code triples with a proved lower bound g(n,t,M)→∞, or a proof of an absolute upper bound on g for all feasible triples.",
+      "acceptance_sha256": "50fbd9b6507801819600e86d21018fd4a5ba2f8751d863b6aca333e6d798adaa",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0550.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0551/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0551",
+      "title": "奇偶障碍只解释了奇数 W_min 的间隙；M=6,n=4 与 M=7,n=5 的间隙 2 发生在偶数 W_min 上。是否存在第二障碍（与球系统的线性相关、覆盖重数模 2、码字距离奇偶性有关），能在不枚举的情况下给出 g≥2 的解析判据，仍未知。",
+      "statement_en": "The parity obstruction explains only the gap of odd W_min; the gap 2 at M=6,n=4 and M=7,n=5 occurs on even W_min. Whether there is a second obstruction — related to linear dependence of the ball system, covering multiplicity modulo 2, or parity of codeword distances — that gives an analytic criterion g≥2 without enumeration remains unknown.",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "An analytic criterion (algebraic or linear-algebraic over F₂ and distance parity) that forces g(n,t,M)≥2 without enumeration, covering the even-W_min gaps at (n=4,M=6) and (n=5,M=7); or a counterexample showing no such criterion holds.",
+      "acceptance_sha256": "157c36ed8fd57d2c9ec6a78c4e451e985769227bdeac8890a6e505c042238d6b",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0551.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 507
+  "count": 535
 }
