@@ -17599,7 +17599,337 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0552/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0552",
+      "title": "V 卷的有限状态 Markov 核四块 Hellinger 分解与路径二分已证，但无限状态 Markov 核仍缺一致谱隙与紧性控制；V 将 Foster–Lyapunov 函数与本质谱半径估计列为强制对象。在何种明确假设下，有限状态的路径 Hellinger 绝对连续/奇异/混合",
+      "statement_en": "Post-Bayesian V proves the four-block path Hellinger decomposition and classification for finite-state kernels only. For infinite-state Markov kernels without compactness or a uniform spectral gap, the source leaves a Foster–Lyapunov function and an essential spectral-radius estimate as forced objects. Does the finite-state absolute-continuity/singularity/mixed classification and exponential rate extend under explicit Foster–Lyapunov drift and essential-spectrum hypotheses, or is there an infinite-state counterexample where it fails?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a theorem extending the path Hellinger absolute-continuity / singularity / mixed-block classification and exponential rate to an explicitly specified class of infinite-state Markov kernels, with named Foster–Lyapunov and essential-spectrum hypotheses and a complete proof; or (ii) an explicit infinite-state kernel pair and initial distribution for which the finite-state classification or exponential-rate conclusion fails, with exact verification. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "6c4f23a5f81d01028dcf29220cdbe465591c495a5c8dab831dc6ee6bb32b035a",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0552.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0553/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0553",
+      "title": "V 卷的连续时间 Hellinger 半群方法依赖有限状态跳核的矩阵半群 B；连续时间扩散没有该矩阵半群，V 明确留下扩散系数的平方根算子与 carré du champ 作为强制对象。能否在这些对象上建立扩散路径的 Hellinger 亲和度、长时分类与指数率，或者存在扩散反例",
+      "statement_en": "Post-Bayesian V constructs the continuous-time Hellinger semigroup from a finite-state jump kernel via the matrix semigroup B. A continuous-time diffusion has no such matrix semigroup; the source leaves the square-root operator of the diffusion coefficient and the carré du champ as forced objects. Can the path Hellinger affinity, long-time classification and exponential rate be established for diffusions via those objects, or is there a diffusion counterexample where the finite-state dichotomy/rate fails?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a theorem for an explicitly specified class of continuous-time diffusions proving the path Hellinger affinity / absolute-continuity-singularity-mixed classification and exponential rate via the square-root diffusion coefficient and carré du champ, with all regularity assumptions and proof; or (ii) an explicit diffusion process with exact path-measure computation showing the finite-state classification or rate fails. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "6735712dc92be1b2df2d5a7bf77a5a91b46dd28b44d7f359a875124b85ad5909",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0553.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0554/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0554",
+      "title": "V 卷在确定性时变参数下证明了停止阈值保持单区间、Snell 最优性与有限停止；对依赖历史或随机的停止参数，V 要求把状态扩张到路径信息域或隐藏状态。该扩张能否保持单区间阈值与 Snell 最优性并可证明有限停止？还是存在历史依赖/随机参数使继续域分裂为多个区间或阈值最优性失败？",
+      "statement_en": "Post-Bayesian V proves the single-interval threshold, Snell optimality and finite stopping for deterministic time-varying stopping parameters. For history-dependent or random stopping parameters the source requires enlarging the state to a path filtration or hidden state. Does the enlarged-state problem preserve a single threshold interval and Snell optimality with finite stopping, or is there a history-dependent/random parameter stopping problem whose continuation region splits or whose threshold rule fails?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a theorem in which the state is explicitly enlarged to a path filtration or hidden Markov state, proving a single interval threshold, Snell optimality and finite stopping under stated integrability/regularity conditions; or (ii) an explicit history-dependent or random stopping model with computed posterior odds showing a disconnected continuation region or failure of the single-threshold Snell rule. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "6e5c992c400dc4719661c6389aa42e658b9741d6f862f87895dd48162deffb47",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0554.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0555/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0555",
+      "title": "V 卷把在线自适应策略列为开放边界，强制对象是一个控制博弈与遗憾界。若策略可依据已观察历史在线调整，单阈值 Snell 规则能否在合适的控制博弈中保留？自适应策略相对最佳阈值策略的遗憾界能否得到证明？还是存在自适应策略问题使最优策略非阈值型或相对固定阈值策略的遗憾无界？",
+      "statement_en": "Post-Bayesian V lists online adaptive strategies as an open boundary, with a control game and a regret bound as forced objects. If a policy may adapt online to observed history, does a single-threshold Snell rule survive in a suitable control game, and what regret bound separates adaptive policies from the best fixed threshold policy? Or is there an adaptive stopping problem with a non-threshold optimum or unbounded regret?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) an explicit online control-game formulation and a theorem that a single-threshold policy is optimal (or attains a stated regret bound against the best threshold policy) under named assumptions; or (ii) an explicit online adaptive stopping instance whose optimal policy is not single-threshold, or whose regret against the best fixed threshold policy is unbounded, with proof. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "b41cc264b5d079381762f734ed7798d03f3764a06ce1854177f37eb7f5dd79bb",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0555.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0556/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0556",
+      "title": "V 卷指出状态依赖成本 c_t(x) 会破坏 (1+O) 因子分解，并把二维状态与联合凹成本列为强制对象。能否在显式联合凹性与二维状态假设下恢复因子分解、区间阈值与 Snell 最优性？还是存在状态依赖成本反例使继续域不是单区间？",
+      "statement_en": "Post-Bayesian V states that state-dependent costs c_t(x) break the (1+O) factorization, with a two-dimensional state and a jointly concave cost as forced objects. Can the factorization, threshold interval and Snell optimality be recovered under explicit joint-concavity and two-dimensional-state hypotheses, or does a state-dependent cost example force a non-interval continuation region?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a theorem with explicit two-dimensional state and joint-concavity conditions proving the factorization, single-interval threshold and Snell optimality for state-dependent costs; or (ii) an explicit state-dependent cost and transition model with computed odds/thresholds whose continuation set has at least two disjoint intervals or violates the threshold characterization. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "fed8ce9a0af9e012f31cc54583b95618cd2801c293e092272647c2cff87a8212",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0556.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0557/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0557",
+      "title": "V 卷指出 β>1 或时变 β_t=1 使压缩论证失效，并把加权范数或有限时域截断列为强制对象。在这些情形下，能否用加权范数或有限时域截断恢复 Snell 最优性、阈值界与有限停止？还是存在参数序列使值函数发散/无不动点或有限时域近似失败？",
+      "statement_en": "Post-Bayesian V records that β>1 or time-varying β_t=1 makes contraction fail, with a weighted norm or finite-horizon truncation as forced objects. Can a weighted norm or finite-horizon truncation recover Snell optimality, a threshold bound and finite stopping in these regimes, or is there a parameter sequence with a divergent value sequence/no fixed point or failed finite-horizon approximation?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a theorem using an explicit weighted norm or finite-horizon truncation that proves Snell optimality, a threshold bound and finite stopping for β>1 or time-varying β_t=1 under named boundedness conditions; or (ii) an explicit parameter sequence and odds/stopping model whose value sequence diverges, lacks a fixed point, or whose finite-horizon approximations fail to converge, with proof. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "4bc67876dfc424e41b7c4b8d200a920c78cbf40467f2b6fd42f634de7819012f",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0557.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0558/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0558",
+      "title": "V 卷指出当成本 c_t→0 且无正下界时，停止时间可能不有限；强制对象是 Σc_t 的发散或 KL 漂移的下界。Σc_t 发散、KL 漂移下界与几乎必然有限停止之间的必要/充分条件是什么？缺少这些条件时，是否存在正概率永不停止的显式例？",
+      "statement_en": "Post-Bayesian V notes that when costs c_t tend to zero with no positive lower bound, the stopping time may fail to be finite; the forced objects are divergence of Σc_t or a lower bound on the KL drift. What necessary-and-sufficient conditions on Σc_t and the KL drift give almost-sure finite stopping, and can a positive probability of never stopping occur when they fail?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a theorem proving almost-sure finite stopping iff explicit conditions on Σc_t and/or a lower bound on the KL drift hold (with all assumptions and proof); or (ii) an explicit probability/odds model with c_t→0, no positive lower bound, and a proof that the stopping time is infinite with positive probability. Restating the boundary does not satisfy the predicate.",
+      "acceptance_sha256": "2929413c1c34ab5438e6566215b36de406e4a8113de09bb0d80df39f82f21029",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0558.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0559/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0559",
+      "title": "A 卷的条件循环排除命题在冻结窗口评估机制下成立；对带增长缓冲的在线学习，该命题只“模去一个留待未来工作的单调性引理”成立。这个单调性引理是否成立？或者增长缓冲下是否存在显式轨迹/参数设置使单调性破坏或出现循环？",
+      "statement_en": "Post-Bayesian A states conditional cycle exclusion under the frozen-window evaluation regime; for online learning with a growing buffer it holds only modulo a monotonicity lemma left for future work. Does such a monotonicity lemma hold for the growing-buffer update dynamics, or does the enlarged buffer admit an explicit trajectory/parameter regime exhibiting a cycle or a monotonicity violation?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a stated monotonicity functional and a complete proof that it is nonincreasing (or strictly decreases) along growing-buffer online-learning updates, implying the conditional cycle-exclusion proposition without the frozen-window assumption; or (ii) an explicit growing-buffer initial state, update sequence and parameter values where the proposed monotonicity fails or a cycle occurs, with reproducible calculation. Restating the remark does not satisfy the predicate.",
+      "acceptance_sha256": "75a084e75ae2f1d4d9751c1afff2202e513c427afee7f7edd3757a16ebbe7b99",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0559.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0560/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0560",
+      "title": "A 卷把结构将要失败时信息效率 η 的统计性质留待更精细的随机分析：η 的方差结构、它与 Fisher 信息矩阵特征值谱的关系，以及临界慢化。能否在明确的随机微分方程/首达时模型中证明方差或弛豫时间相对最小 Fisher 特征值的标度律？或者存在 Fisher 信息退化而方差/弛",
+      "statement_en": "Post-Bayesian A leaves the near-failure statistical properties of information efficiency η to finer stochastic analysis: its variance structure, its relation to the eigenvalue spectrum of the Fisher information matrix, and critical slowing down. Can a precise scaling law for variance/relaxation time versus the smallest Fisher eigenvalue be proved in a named SDE/first-passage model, or is there a family where Fisher information degenerates while variance/relaxation time stays bounded?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a precise theorem deriving the asymptotic scaling of Var(η) and/or relaxation time as a stated function of the smallest Fisher-information eigenvalue, in an explicitly specified SDE/first-passage model with full assumptions and proof; or (ii) an explicit model family in which the smallest Fisher eigenvalue tends to zero while Var(η) and relaxation time remain bounded, with verification. Restating the remark does not satisfy the predicate.",
+      "acceptance_sha256": "8318932607bd0053176ebe470810ba908a515fc7b213f5ea8bc2324ee66d4ed3",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0560.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "ROW-2026-0561/A1-artifact",
+      "register": "math",
+      "kind": "certificate",
+      "row_id": "ROW-2026-0561",
+      "title": "A 卷猜想结构层跃迁对应精度矩阵的秩跃迁：当参数层无法靠调整既有精度结构吸收持续预测误差时，精度矩阵的有效秩不足，结构跃迁引入新状态维度并提高精度矩阵秩；但严谨证明需要 Fisher 信息矩阵零空间结构与预测编码层级架构之间的精确映射。该映射能否构造并证明/反驳该猜想？或者存在持",
+      "statement_en": "Post-Bayesian A conjectures that a structure-layer transition corresponds to a rank transition of the precision matrix: when the parameter layer cannot absorb persistent prediction errors by adjusting the existing precision structure, the effective rank of the precision matrix is insufficient and the transition adds state dimensions, increasing its rank; a rigorous proof requires a precise mapping between the nullspace structure of the Fisher information matrix and the predictive-coding hierarchy. Can such a mapping be constructed and the conjecture proved or refuted, or is there an explicit construction with persistent unabsorbed error but no effective-rank transition (or a rank increase without a structure transition)?",
+      "class": "S",
+      "t_seconds": null,
+      "command": null,
+      "artifact_form": "written proof, classification, explicit witness/counterexample, or obstruction proof with a reproducible check",
+      "acceptance_mode": "proof_or_witness_artifact",
+      "acceptance_predicate": "Provide either (i) a formal definition of the precision matrix/Fisher-information nullspace and predictive-coding hierarchy, a precise structural-transition predicate, and a theorem proving the proposed rank-transition equivalence under stated assumptions; or (ii) an explicit construction where persistent unabsorbed prediction error occurs with no effective-rank increase, or the effective rank increases with no structural transition, with verification. Restating the conjecture does not satisfy the predicate.",
+      "acceptance_sha256": "9d6dadd1da12a21117df328ff32acbfbffe589339e32da95f3ce2570efb28c25",
+      "expected_output": null,
+      "state": "ARTIFACT_OPEN",
+      "missing": [],
+      "read": "rows/ROW-2026-0561.json",
+      "residual_code": null,
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 535
+  "count": 545
 }

@@ -1646,7 +1646,103 @@
         "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
       },
       "width_class": null
+    },
+    {
+      "card_id": "FAL-0036/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0036",
+      "title": "Post-Bayesian O（ATT-19，not_run）：预注册行为裁决框架在观察数据前固定了顺序效应的代数判据（T1：AB(x)=BA(x) 对所有 x）。未来独立预注册行为实验若定位到状态 x 使 AB(x)≠BA(x)，且顺序差异在控制权重差异后仍存在，则记为 SUR",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate: a future completed preregistered behavioral test reports a located state x with AB(x) != BA(x) and an order-effect difference that survives unequal-weight control. A located positive difference => SURVIVED receipt (not universal proof); only an order effect fully explained by unequal weights, or no located state, in a completed preregistered test => FALSIFIED. Five sigma is the court booking convention, not the paper threshold; O prints no numeric alpha and supplies no behavioral dataset. | pending: no post-Bayesian O threshold receipt yet",
+      "recompute_script": "pending: no post-Bayesian O behavioral data or threshold receipt yet",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "external-literature-watch",
+      "missions": "Post-Bayesian O behavioral adjudication of noncommutative cognitive dynamics (order effects, structural plasticity, Fano nonassociativity)",
+      "observation_window": "future independent preregistered behavioral test under Post-Bayesian O; no data collected and no completion date stated at registration",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "a completed preregistered experiment locates x with AB(x) != BA(x) and order difference surviving unequal-weight control => SURVIVED receipt, not proof of the framework",
+        "a completed preregistered experiment reports only order effects fully explained by unequal weights, or finds no located state with AB(x) != BA(x) => FALSIFIED at the registered reading",
+        "no completed preregistered experiment at reading time => AWAITING_DATA, no verdict",
+        "the design, state x, or stopping rule chosen after observing outcomes => REVERSAL"
+      ],
+      "read": "rows/FAL-0036.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
+    },
+    {
+      "card_id": "FAL-0037/verdict",
+      "register": "falsification",
+      "kind": "verdict",
+      "row_id": "FAL-0037",
+      "title": "Post-Bayesian P（ATT-20，P-R-1.0，not_run）：在冻结规则 P-R-1.0 下，10 个预注册结构断裂事件中，primary endpoint X（事件后 72 小时内 τ 超过 97.5 百分位且 VIX 低于其 90 百分位）≥9 记为 PAS",
+      "threshold_sigma": 5.0,
+      "threshold_definition": "primary binary predicate from P-R-1.0: X = number of the 10 preregistered event windows in which tau exceeds the 97.5 percentile and VIX is below the 90th percentile within a 72-hour window; X >= 9 => PASS/SURVIVED; X = 8 => indeterminate (independent-sample recheck required); X <= 7 => FALSIFIED. Exact one-sided binomial tail probabilities are 11/1024, 56/1024 and at least 176/1024. Five sigma is the court booking convention, not the paper threshold; no threshold recompute script or test data exist at registration. | pending: event table L04-L10 placeholders must be fixed under a new version key before unblinding",
+      "recompute_script": "pending: no post-Bayesian P test-period data or threshold receipt yet",
+      "command": "python tools/threshold_recompute.py --self-test",
+      "expected_output": "FUZZ_ALL_OK",
+      "receipt": {
+        "exit_code": 0,
+        "matched": "FUZZ_ALL_OK",
+        "trace_sha256": "d52451874b57a0dd199200380c6dcf00001458d3d98f79d5f8fdd2d488c91b53",
+        "script_sha256": "86be22a826304ad77ac1b5d24bd35aecf2ceb1c58d3d0c1080eb193af7a2b4cc"
+      },
+      "channel": "external-literature-watch",
+      "missions": "Post-Bayesian P preregistered topological adjudication of market structural breaks under frozen rulebook P-R-1.0",
+      "observation_window": "10 preregistered structural-break event windows under frozen rule P-R-1.0; test-period data not read at registration; L04-L10 event dates are placeholders and must be fixed under a new version key before unblinding",
+      "data_release_status": "AWAITING_DATA",
+      "verdict_state": "AWAITING_DATA",
+      "state": "AWAITING_DATA",
+      "missing": [
+        "observation data not released"
+      ],
+      "refutation_shape": [
+        "X >= 9 of 10 under the frozen event list => PASS/SURVIVED receipt, not universal proof",
+        "X = 8 => indeterminate; independent-sample recheck required, no verdict",
+        "X <= 7 => FALSIFIED (death certificate)",
+        "any event date, threshold, or event-list change after seeing test data, or L04-L10 left unfixed before unblinding => NO CERTIFICATE / REVERSAL"
+      ],
+      "read": "rows/FAL-0037.json",
+      "residual_code": "NO_DATA",
+      "premise_account": {
+        "tier": null,
+        "closure_admissible": false
+      },
+      "length_account": {
+        "t_seconds": null,
+        "eta_minutes": null
+      },
+      "strength_account": {
+        "class": "UNMEASURED",
+        "based_on": "A_13 定理C; A_14 定理A; A_07 定理E"
+      },
+      "width_class": null
     }
   ],
-  "count": 35
+  "count": 37
 }
